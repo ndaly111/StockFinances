@@ -1,35 +1,57 @@
 {
  "ticker": "WMT",
- "updated": "2026-10-29T19:51Z",
+ "updated": "2026-11-19T21:27Z",
  "last": {
-  "date": "2026-08-20",
+  "date": "2026-11-19",
   "timing": "pre",
-  "move_pct": -9.2,
+  "move_pct": -1.0,
   "basis": "close",
-  "verdict": "Beat and raise, but weak U.S. sales and soft guidance disappointed investors.",
-  "reasons": [
+  "verdict": "Walmart raised its full-year outlook again, but U.S. sales growth slowed to 2.9%, and fuel costs of over $2 billion are squeezing profit.",
+  "takeaways": [
    {
-    "label": "U.S. sales slowed",
-    "text": "U.S. same-store sales rose 2.6%, well short of the roughly 3.7% expected."
+    "label": "Outlook raised again",
+    "text": "Full-year earnings per share guidance rose to $2.84\u2013$2.89 from $2.80\u2013$2.87, and sales growth to 4.9%\u20135.2%. The fourth quarter earnings guide is $0.73\u2013$0.78."
    },
    {
-    "label": "Profit outlook too low",
-    "text": "Full-year EPS guide of $2.80\u2013$2.87 trailed the roughly $2.90 Wall Street expected."
+    "label": "U.S. growth cooling",
+    "text": "U.S. same-store sales rose 2.9% (excluding fuel), down from 4.5% a year ago, as the average shopper ticket growth fell to 1.4% from 2.7%."
    },
    {
-    "label": "Weak next-quarter forecast",
-    "text": "Q3 EPS guide of $0.62\u2013$0.64 barely tops last year's $0.62, signaling slowing growth."
+    "label": "Fuel costs bite",
+    "text": "Diesel and transportation add over $2 billion of extra cost this year. Walmart says it will keep prices low, using about 7,700 price rollbacks."
+   },
+   {
+    "label": "Online and ads carry growth",
+    "text": "U.S. e-commerce grew 23% and U.S. advertising 37%, helping adjusted operating income rise 5.5%. Adjusted EPS of $0.65 beat the $0.64 expected."
    }
   ],
+  "transcript_read": true,
   "sources": [
-   "https://www.tikr.com/blog/walmart-wmt-stock-tumbles-weak-sales-growth-soft-outlook",
-   "https://www.tradingpedia.com/2026/08/20/walmart-shares-drop-as-sales-growth-lags-earnings-beat/",
-   "https://finviz.com/news/384218/walmart-stock-slips-as-raised-outlook-disappoints",
-   "https://www.zacks.com/commentary/2924547/walmart-posts-q1-beat-stock-sags-as-bar-was-already-sky-high",
-   "https://www.briefing.com/story-stocks/archive/2026/2/19/walmart-bags-solid-q4-results-30-bln-buyback-offsets-conservative-guidance-(wmt)",
-   "https://xtb.com/en/market-analysis/walmart-shares-jump-on-strong-q3-results-raised-guidance"
+   "https://www.cnbc.com/2026/11/19/walmart-wmt-q3-2026-earnings.html",
+   "https://finance.yahoo.com/markets/stocks/articles/walmart-wmt-said-q3-earnings-161628504.html",
+   "https://finance.yahoo.com/markets/stocks/article/walmart-beats-q3-earnings-expectations-raises-2026-outlook-again-120803355.html",
+   "https://www.sec.gov/Archives/edgar/data/104169/000010416926000168/earningsreleasefy27q3.htm"
   ]
  },
- "story": "Walmart has beaten estimates for several quarters, but the stock has stopped rewarding it. November 2025's raised outlook lifted shares. In February and May 2026, cautious guidance and fuel costs hurt the stock, and August's slowing U.S. sales added to the selloff.",
- "history": []
+ "history": [
+  {
+   "date": "2026-08-20",
+   "move_pct": -9.2,
+   "verdict": "Beat and raise, but weak U.S. sales and soft guidance disappointed investors.",
+   "reasons": [
+    {
+     "label": "U.S. sales slowed",
+     "text": "U.S. same-store sales rose 2.6%, well short of the roughly 3.7% expected."
+    },
+    {
+     "label": "Profit outlook too low",
+     "text": "Full-year EPS guide of $2.80\u2013$2.87 trailed the roughly $2.90 Wall Street expected."
+    },
+    {
+     "label": "Weak next-quarter forecast",
+     "text": "Q3 EPS guide of $0.62\u2013$0.64 barely tops last year's $0.62, signaling slowing growth."
+    }
+   ]
+  }
+ ]
 }

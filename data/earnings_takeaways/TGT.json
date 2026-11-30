@@ -1,35 +1,57 @@
 {
  "ticker": "TGT",
- "updated": "2026-10-29T19:44Z",
+ "updated": "2026-11-18T21:23Z",
  "last": {
-  "date": "2026-08-19",
+  "date": "2026-11-18",
   "timing": "pre",
-  "move_pct": 4.3,
+  "move_pct": 4.0,
   "basis": "close",
-  "verdict": "Investors cheered strong sales and a raised full-year outlook, shrugging off one-time tariff refunds.",
-  "reasons": [
+  "verdict": "Target's sales and shopper traffic jumped, but tariff refunds still account for much of the raised profit outlook.",
+  "takeaways": [
    {
-    "label": "Sales beat, more shoppers",
-    "text": "Sales rose 5.3% to $26.5B, above forecasts, with customer traffic up 3.6%."
+    "label": "Broad demand rebound",
+    "text": "Comparable sales rose 5.6% against the 3.8% analysts expected, driven by a 5.0% rise in shoppers. Full-year sales growth guidance rose to about 6%, up one point."
    },
    {
-    "label": "Raised full-year outlook",
-    "text": "Sales growth now seen near 5%, a point higher. Profit guidance excluding refunds rose $0.75 at the midpoint."
+    "label": "Refunds inflate profit",
+    "text": "Tariff refunds added $0.50 to the quarter's $2.65 EPS and about $2.14 to the $10.65\u2013$11.40 full-year range. Excluding refunds, EPS rose 21%."
    },
    {
-    "label": "Tariff refund flattered profit",
-    "text": "A $994M tariff refund added $1.65 per share; excluding it, earnings rose 20%."
+    "label": "Apparel still lagging",
+    "text": "Apparel sales fell to $3.69B from $3.84B, while trading-card-driven Fun 101 grew about 27%. Management blamed women's fashion and shoes, and plans about 20% fewer styles."
+   },
+   {
+    "label": "Bigger spending ahead",
+    "text": "Target plans $5\u20136B of capital spending in 2027, up from about $3.8B this year, mostly on remodels and new stores. November sales were in line with expectations after an October slowdown."
    }
   ],
+  "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/27419/000002741926000034/a2026q2ex-99.htm",
-   "https://stocktwits.com/news-articles/markets/equity/target-reports-upbeat-q2-revenue-improves-guidance-retail-eyes-potential-for-pe-multiple-re-rating-in-coming-times/cZYdLVxRJkz",
-   "https://www.rttnews.com/3682086/target-lifts-fy26-outlook-after-q2-profit-growth-on-tariff-benefit-comps.aspx?type=corp",
-   "https://www.marketscreener.com/news/wall-street-punishes-target-despite-earnings-beat-ce7f5ad9dd89f020",
-   "https://finance.yahoo.com/markets/stocks/articles/target-q1-2026-earnings-beat-115009086.html",
-   "https://www.nasdaq.com/articles/target-sees-earnings-net-sales-growth-fy26-update"
+   "https://www.sec.gov/Archives/edgar/data/27419/000002741926000051/a2026q3ex-99.htm",
+   "https://www.fool.com/earnings/call-transcripts/2026/11/18/target-tgt-q3-2026-earnings-call-transcript/",
+   "https://www.cnbc.com/2026/11/18/target-tgt-q3-2026-earnings.html",
+   "https://www.newsquawk.com/headlines/target-tgt-q3-usd-adj-eps-265-exp-207-revenue-271bln-exp-2649bln"
   ]
  },
- "story": "Target's sales fell through late 2025 (comparable sales down 2.7% in the fall, 2.5% in the winter). Growth returned in 2026, with comparable sales up 5.6% in spring and 3.8% now, and outlooks rose each time. The stock jumped after the March report but fell about 6% in May despite the beat.",
- "history": []
+ "history": [
+  {
+   "date": "2026-08-19",
+   "move_pct": 4.3,
+   "verdict": "Investors cheered strong sales and a raised full-year outlook, shrugging off one-time tariff refunds.",
+   "reasons": [
+    {
+     "label": "Sales beat, more shoppers",
+     "text": "Sales rose 5.3% to $26.5B, above forecasts, with customer traffic up 3.6%."
+    },
+    {
+     "label": "Raised full-year outlook",
+     "text": "Sales growth now seen near 5%, a point higher. Profit guidance excluding refunds rose $0.75 at the midpoint."
+    },
+    {
+     "label": "Tariff refund flattered profit",
+     "text": "A $994M tariff refund added $1.65 per share; excluding it, earnings rose 20%."
+    }
+   ]
+  }
+ ]
 }

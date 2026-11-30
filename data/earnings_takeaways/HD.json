@@ -1,33 +1,62 @@
 {
  "ticker": "HD",
- "updated": "2026-10-29T19:13Z",
+ "updated": "2026-11-18T09:36Z",
  "last": {
-  "date": "2026-08-18",
+  "date": "2026-11-17",
   "timing": "pre",
-  "move_pct": -0.1,
+  "move_pct": -2.4,
   "basis": "close",
-  "verdict": "Solid beat, but unchanged guidance left shares flat after an early pop.",
-  "reasons": [
+  "verdict": "Home Depot posted its best sales growth in four years, but cut its margin outlook, so profit growth stays near 2%.",
+  "takeaways": [
    {
-    "label": "Guidance only reaffirmed",
-    "text": "Home Depot beat estimates but kept its full-year outlook; the CFO cited a frozen housing market."
+    "label": "Best comps in years",
+    "text": "Comparable sales rose 2.2%, the strongest in four years, beating the 1.8% expected. About half of the 3.0% higher average ticket was inflation, and customer transactions fell 0.5%.",
+    "sources": []
    },
    {
-    "label": "Beat helped by refunds",
-    "text": "EPS of $4.92 topped $4.73 expected, aided by tariff refunds that offset higher fuel and input costs."
+    "label": "Margins slipping",
+    "text": "Full-year operating margin guidance is about 12.4%. Third-quarter gross margin fell about 0.6 points to 32.8%. Management pointed to product mix and acquisitions such as the SRS HVAC build-out, plus fuel and metals costs.",
+    "sources": []
    },
    {
-    "label": "Small projects, weak traffic",
-    "text": "Comparable sales rose 1.7%, but customer transactions fell 1.0% as big-project demand stayed soft."
+    "label": "Housing still stuck",
+    "text": "Management said housing turnover hasn't moved in four years. Early November matched guidance, and a 3% comp is still the 'fulcrum' for a real pickup. Management credits share gains, not a recovery.",
+    "sources": []
+   },
+   {
+    "label": "New CEO, roofing drag",
+    "text": "CFO Richard McPhail becomes CEO on Nov. 23, with Ted Decker staying as chairman. Weak storm seasons have trimmed SRS to low-single-digit organic growth.",
+    "sources": []
    }
   ],
+  "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/354950/000035495026000145/hd_exhibit991x08022026.htm",
-   "https://stocktwits.com/news-articles/markets/equity/hd-stock-gains-on-q2-beat-home-depot-guidance-cfo-tariff-refunds-help-maintain-value/cZYcaSVRJjP",
-   "https://www.sec.gov/Archives/edgar/data/0000354950/000035495026000101/hd_exhibit991x05032026.htm",
-   "https://corporate.homedepot.com/news/earnings/home-depot-announces-fourth-quarter-2025-earnings"
+   "https://www.sec.gov/Archives/edgar/data/354950/000035495026000184/hd_exhibit991x11012026.htm",
+   "https://www.investing.com/news/transcripts/earnings-call-transcript-home-depot-tops-q3-2026-estimates-shares-slip-93CH-5033430",
+   "https://www.cnbc.com/2026/11/17/home-depot-hd-q3-earnings-2026.html",
+   "https://finance.biggo.com/news/US_HD_2026-11-17",
+   "https://www.tradingview.com/news/marketbeat:0cd726fac094b:0-what-home-depot-hd-said-on-its-q3-earnings-call/"
   ]
  },
- "story": "Home Depot has kept guiding to little or no growth. Comparable sales were 0.4% last winter, 0.6% in spring and 1.7% now. Results have beaten estimates, but a stuck housing market and reaffirmed guidance keep the stock muted, down about 15% over 12 months.",
- "history": []
+ "history": [
+  {
+   "date": "2026-08-18",
+   "move_pct": -0.1,
+   "verdict": "Solid beat, but unchanged guidance left shares flat after an early pop.",
+   "reasons": [
+    {
+     "label": "Guidance only reaffirmed",
+     "text": "Home Depot beat estimates but kept its full-year outlook; the CFO cited a frozen housing market."
+    },
+    {
+     "label": "Beat helped by refunds",
+     "text": "EPS of $4.92 topped $4.73 expected, aided by tariff refunds that offset higher fuel and input costs."
+    },
+    {
+     "label": "Small projects, weak traffic",
+     "text": "Comparable sales rose 1.7%, but customer transactions fell 1.0% as big-project demand stayed soft."
+    }
+   ]
+  }
+ ]
 }

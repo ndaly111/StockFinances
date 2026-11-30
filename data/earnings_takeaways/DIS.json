@@ -1,34 +1,56 @@
 {
  "ticker": "DIS",
- "updated": "2026-10-29T18:56Z",
+ "updated": "2026-11-18T13:43Z",
  "last": {
-  "date": "2026-08-05",
+  "date": "2026-11-17",
   "timing": "pre",
-  "move_pct": 3.6,
+  "move_pct": -1.5,
   "basis": "close",
-  "verdict": "Investors liked the profit beat and bigger buyback, shrugging off a slight revenue miss.",
-  "reasons": [
+  "verdict": "Disney beat estimates and kept double-digit profit growth guidance, but 2027 means heavier spending and a back-half slowdown.",
+  "takeaways": [
    {
-    "label": "Big profit beat",
-    "text": "Adjusted EPS of $2.06 beat the roughly $1.85 expected and rose from $1.61."
+    "label": "Clean beat",
+    "text": "Adjusted EPS of $1.77 topped the roughly $1.68 expected. Revenue rose 16% to $25.9B, helped by an extra week. Without it, full-year EPS grew 16%."
    },
    {
-    "label": "Parks and cruises strong",
-    "text": "Parks and cruise revenue rose 10%; profit up 20%, helped by a $100M tariff refund."
+    "label": "Front-loaded 2027",
+    "text": "Operating profit is guided up about 8%, with most growth in the first half. Parks profit is expected to be flat in the second half."
    },
    {
-    "label": "Bigger buyback, guidance held",
-    "text": "Share repurchases raised to at least $9 billion; full-year earnings growth outlook reiterated."
+    "label": "More spending, less streaming detail",
+    "text": "Content spending rises 9% to about $26B in fiscal 2027. Disney will also stop reporting streaming profit, which was $824M this quarter."
+   },
+   {
+    "label": "Asia parks weakening",
+    "text": "Hong Kong and Shanghai attendance worsened, and Disney expects that pressure to continue through fiscal 2027. Disneyland Paris and domestic parks offset it."
    }
   ],
+  "transcript_read": true,
   "sources": [
-   "https://www.tikr.com/blog/disney-stock-rises-theme-park-revenue-q3-fiscal-2026-earnings-beat",
-   "https://www.webull.com/news/15350262722421760",
-   "https://www.fool.com/investing/2026/05/06/why-walt-disney-stock-jumped-86-today/",
-   "https://www.tikr.com/blog/disney-stock-jumps-7-after-q2-revenue-and-eps-both-beat-expectations",
-   "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000056/fy2026_q3xerxex991.htm"
+   "https://www.sec.gov/Archives/edgar/data/1744489/000174448926000065/fy2026_q4xerxex991.htm",
+   "https://in.investing.com/news/stock-market-news/earnings-call-transcript-disney-beats-q4-2026-estimates-but-shares-slip-premarket-93CH-5710155",
+   "https://www.screendaily.com/news/disney-to-grow-content-spend-in-fiscal-2027-to-26bn/5222497.article"
   ]
  },
- "story": "Disney has delivered steady profit beats under new CEO Josh D'Amaro while holding its growth targets. Streaming profit and parks have driven results. The stock jumped about 7% after the May report on streaming strength and rose again now.",
- "history": []
+ "history": [
+  {
+   "date": "2026-08-05",
+   "move_pct": 3.6,
+   "verdict": "Investors liked the profit beat and bigger buyback, shrugging off a slight revenue miss.",
+   "reasons": [
+    {
+     "label": "Big profit beat",
+     "text": "Adjusted EPS of $2.06 beat the roughly $1.85 expected and rose from $1.61."
+    },
+    {
+     "label": "Parks and cruises strong",
+     "text": "Parks and cruise revenue rose 10%; profit up 20%, helped by a $100M tariff refund."
+    },
+    {
+     "label": "Bigger buyback, guidance held",
+     "text": "Share repurchases raised to at least $9 billion; full-year earnings growth outlook reiterated."
+    }
+   ]
+  }
+ ]
 }

@@ -1,32 +1,58 @@
 {
  "ticker": "GTIM",
- "updated": "2026-10-29T19:11Z",
+ "updated": "2026-11-30T01:03Z",
  "last": {
-  "date": "2020-02-11",
+  "date": "2026-08-06",
   "timing": "post",
-  "move_pct": 8.7,
+  "move_pct": 3.5,
   "basis": "close",
-  "verdict": "Investors liked the raised profit outlook and the improving margins despite weak Bad Daddy's sales.",
-  "reasons": [
+  "verdict": "Good Times burgers turned positive on a $2 deal while Bad Daddy's keeps shrinking, but cost cuts still lifted profit.",
+  "takeaways": [
    {
-    "label": "Profit outlook raised",
-    "text": "Full-year adjusted EBITDA guidance rose to $6.3-6.5 million from $6.0-6.2 million in December."
+    "label": "Good Times turns positive",
+    "text": "Same-store sales rose 0.6% after the $2 Bambino deal went systemwide in June. Management says the gain continued into the fourth quarter, after a 1.0% year-to-date decline."
    },
    {
-    "label": "Margins recovering",
-    "text": "Management said the year-over-year margin gap narrowed through the quarter, with more progress expected."
+    "label": "Bad Daddy's still sliding",
+    "text": "Same-store sales fell 2.3% (down 1.5% year-to-date) on weak traffic. Management is testing value promotions and plans new menu items, including a sampler platter and an ahi tuna bowl."
    },
    {
-    "label": "Burger sales growth",
-    "text": "Revenue rose 21.5% to $30.8 million, helped by new restaurants and an extra week."
+    "label": "Profit up on lower costs",
+    "text": "Revenue fell 5% to $35.2 million, with fewer restaurants and weeks. Adjusted EBITDA still rose to $2.5 million from $2.1 million on lower labor, food and overhead costs. Part of the net income gain came from a $0.5 million lease-termination gain."
+   },
+   {
+    "label": "Q4 profit expected higher",
+    "text": "Management expects fourth-quarter profit to beat last year's, citing cost control and Good Times sales. Ground beef costs are expected to stay high. Cash is $3.6 million against $0.3 million of debt."
    }
   ],
+  "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/825324/000121465920001175/ex99_1.htm",
-   "https://www.sec.gov/Archives/edgar/data/825324/000121465919007703/ex99_1.htm",
-   "https://www.franchising.com/news/20191213_good_times_restaurants_reports_results_for_the_fis.html"
+   "https://www.webull.com/news/15398317736469504",
+   "https://www.sec.gov/Archives/edgar/data/825324/000121465926009728/ex99_1.htm",
+   "https://secure.businesswire.com/news/home/20260806997302/en/Good-Times-Restaurants-Reports-Results-for-the-Fiscal-2026-Third-Quarter-Ended-June-30-2026",
+   "https://longbridge.com/en/news/295142513",
+   "https://quartr.com/events/good-times-restaurants-inc-gtim-q3-2026_oCytpkj3"
   ]
  },
- "story": "Fiscal 2019 ended with falling margins, weak Bad Daddy's sales, and the CEO leaving in October 2019. In December, the acting CEO guided to flat Bad Daddy's sales and stabilizing margins. This report added a raised profit outlook.",
- "history": []
+ "history": [
+  {
+   "date": "2020-02-11",
+   "move_pct": 8.7,
+   "verdict": "Investors liked the raised profit outlook and the improving margins despite weak Bad Daddy's sales.",
+   "reasons": [
+    {
+     "label": "Profit outlook raised",
+     "text": "Full-year adjusted EBITDA guidance rose to $6.3-6.5 million from $6.0-6.2 million in December."
+    },
+    {
+     "label": "Margins recovering",
+     "text": "Management said the year-over-year margin gap narrowed through the quarter, with more progress expected."
+    },
+    {
+     "label": "Burger sales growth",
+     "text": "Revenue rose 21.5% to $30.8 million, helped by new restaurants and an extra week."
+    }
+   ]
+  }
+ ]
 }
