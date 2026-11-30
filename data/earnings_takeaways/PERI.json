@@ -1,34 +1,55 @@
 {
  "ticker": "PERI",
- "updated": "2026-10-29T19:30Z",
+ "updated": "2026-11-20T09:38Z",
  "last": {
-  "date": "2026-08-10",
+  "date": "2026-11-16",
   "timing": "pre",
-  "move_pct": 0.0,
+  "move_pct": -2.3,
   "basis": "close",
-  "verdict": "Cut top end of guidance and weaker profit left investors unmoved, with shares flat.",
-  "reasons": [
+  "verdict": "Perion is being sold to Affle for $11.70 a share in cash; sales fell 18% and guidance was withdrawn, so the deal now drives the stock.",
+  "takeaways": [
    {
-    "label": "Guidance range trimmed",
-    "text": "2026 contribution ex-TAC outlook cut to $215\u2013225M from $215\u2013235M; profit target held near $52M."
+    "label": "Sale to Affle",
+    "text": "Affle agreed Nov. 1 to buy Perion for $11.70 a share in cash, about $420M. Other bidders can still step in until Dec. 11; close expected early 2027."
    },
    {
-    "label": "Big deals slipped",
-    "text": "Two large agency agreements slipped; material contribution now expected late Q3, not Q2."
+    "label": "Sales fell sharply",
+    "text": "Revenue dropped 18% to $90.8M and contribution ex-TAC (revenue after ad-buying costs) fell 22% to $39.5M, mainly from weakness in the Web channel. Analysts had expected about $119.7M."
    },
    {
-    "label": "Profit fell sharply",
-    "text": "Adjusted EBITDA fell 61% to $2.8M as promotions cut margins and search shrank 30%."
+    "label": "Guidance pulled, no call",
+    "text": "All 2026 targets, including contribution ex-TAC of $215\u2013225M, were withdrawn, and no earnings call was held. Perion also paused its share buyback."
+   },
+   {
+    "label": "Profit mixed, writedown coming",
+    "text": "Adjusted EBITDA slipped 10% to $10.9M, but the GAAP net loss widened to $9.9M. A non-cash goodwill writedown is expected, since the sale price is below book value."
    }
   ],
+  "transcript_read": false,
   "sources": [
-   "https://ppc.land/perion-ebitda-drops-61-to-2-8m-as-open-web-pulls-revenue-down-5/",
-   "https://www.barchart.com/story/news/3752414/perion-reports-second-quarter-2026-results",
-   "https://www.stocktaper.com/earningsCallSummary/PERI/2026/Q2",
-   "https://stocktwits.com/news-articles/Markets/Equity/peri-stock-clocks-worst-session-in-nearly-two-years-q1-earnings/cZXxPGpRen0",
-   "https://www.aol.com/articles/perion-peri-q4-2025-earnings-220247658.html"
+   "https://ppc.land/perion-revenue-drops-18-in-its-first-results-since-the-affle-deal/",
+   "https://finviz.com/news/419201/perion-must-prove-its-margin-rebound-after-buying-growth-with-price-cuts"
   ]
  },
- "story": "Perion guided 2026 growth in February and repeated it in May, promising a second-half ramp. May's results sent shares to their worst day in nearly two years. August's trimmed outlook and delayed deals left shares flat.",
- "history": []
+ "history": [
+  {
+   "date": "2026-08-10",
+   "move_pct": 0.0,
+   "verdict": "Cut top end of guidance and weaker profit left investors unmoved, with shares flat.",
+   "reasons": [
+    {
+     "label": "Guidance range trimmed",
+     "text": "2026 contribution ex-TAC outlook cut to $215\u2013225M from $215\u2013235M; profit target held near $52M."
+    },
+    {
+     "label": "Big deals slipped",
+     "text": "Two large agency agreements slipped; material contribution now expected late Q3, not Q2."
+    },
+    {
+     "label": "Profit fell sharply",
+     "text": "Adjusted EBITDA fell 61% to $2.8M as promotions cut margins and search shrank 30%."
+    }
+   ]
+  }
+ ]
 }
