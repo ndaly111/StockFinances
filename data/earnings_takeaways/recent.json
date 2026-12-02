@@ -1,4 +1,30 @@
 {
- "updated": "2026-12-02T16:43Z",
- "reports": []
+ "updated": "2026-12-02T21:19Z",
+ "reports": [
+  {
+   "ticker": "CRM",
+   "date": "2026-12-02",
+   "move_pct": -10.6,
+   "basis": "after hours",
+   "verdict": "Salesforce beat estimates and nudged up its full-year outlook, but guided next quarter's contracted revenue growth down to about 9% from 14%.",
+   "takeaways": [
+    {
+     "label": "Growth guided to slow",
+     "text": "Backlog due within 12 months grew 14% this quarter, but Q4 is guided to about 9% (10% excluding currency). Q4 revenue growth is guided to 8-10%, down from 13%."
+    },
+    {
+     "label": "Small raise",
+     "text": "Full-year revenue guidance rises only $75M at the midpoint, to $46.25-46.40B. A stronger dollar caused much of the gap, since the raise is $175M excluding currency."
+    },
+    {
+     "label": "Beat helped by gains",
+     "text": "Adjusted EPS of $4.14 beat the $3.45 expected, and revenue of $11.63B beat roughly $11.46B. About $0.47 of the EPS came from investment gains."
+    },
+    {
+     "label": "Cash flow falling",
+     "text": "Free cash flow dropped 33% to $1.5B. Interest expense jumped to $467M from $67M after the debt-funded $25B buyback, and cash flow growth guidance stays at 4-5%."
+    }
+   ]
+  }
+ ]
 }
