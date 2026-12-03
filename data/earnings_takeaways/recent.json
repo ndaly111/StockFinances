@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-03T16:42Z",
+ "updated": "2026-12-03T21:26Z",
  "reports": [
   {
    "ticker": "CRM",
    "date": "2026-12-02",
-   "move_pct": -10.7,
-   "basis": "after hours",
-   "verdict": "Salesforce beat and raised its full-year forecast, but the next-quarter outlook shows growth slowing as the Informatica acquisition boost fades.",
+   "move_pct": -4.9,
+   "basis": "close",
+   "verdict": "Salesforce beat and raised for the year, but guiding fourth-quarter contracted growth down to about 9% undercuts the reacceleration story.",
    "takeaways": [
     {
-     "label": "Soft next-quarter outlook",
-     "text": "Fourth-quarter revenue is guided to $12.14\u201312.29B, up 8\u201310% and below the $12.34B analysts expected. Contracted backlog due within a year is guided to about 9% growth, down from 14%."
+     "label": "Growth guided to slow",
+     "text": "Backlog due within 12 months grew 14% this quarter. Salesforce guides about 9% next quarter (10% constant currency), citing Informatica comparisons, early-renewal timing and a shift to usage-based pricing."
     },
     {
-     "label": "Beat leans on acquisition",
-     "text": "Revenue rose 13% to $11.6B and adjusted EPS rose 27% to $4.14, versus $3.44 expected. Informatica supplied $470M of revenue, about 3 points of full-year growth."
-    },
-    {
-     "label": "Cash flow fell",
-     "text": "Free cash flow dropped 33% to $1.5B, below the roughly $1.9B expected. Interest expense hit $467M after the debt-funded buyback and deals; full-year cash flow growth of 4\u20135% was kept."
+     "label": "Beat and raised",
+     "text": "Revenue was $11.6B, up 13%, including $470M from Informatica. Adjusted EPS of $4.14 beat the $3.43 consensus. Full-year revenue guidance rose to $46.25\u201346.40B."
     },
     {
      "label": "AI demand building",
-     "text": "Premium license mix, driven by built-in AI, rose nearly 30% from last quarter. Deals over $10M grew 167% and AI agent work units reached 7.2B, up from 4B."
+     "text": "AI product bookings rose 180%. Customers with new bookings over $10M grew 167% to eight. Slackbot passed 2 million monthly users, up 75% from last quarter."
+    },
+    {
+     "label": "Debt weighs on cash",
+     "text": "Free cash flow fell 33% to $1.5B after the first interest payment on debt that funded the $25B buyback. Debt is now $39.3B, up from $14.4B."
     }
    ]
   }
