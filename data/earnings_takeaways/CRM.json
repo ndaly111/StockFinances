@@ -1,36 +1,57 @@
 {
  "ticker": "CRM",
- "updated": "2026-10-29T18:52Z",
+ "updated": "2026-12-03T05:34Z",
  "last": {
-  "date": "2026-08-26",
+  "date": "2026-12-02",
   "timing": "post",
-  "move_pct": 22.6,
-  "basis": "close",
-  "verdict": "Investors cheered faster backlog growth, a raised outlook, and fading fears that AI hurts Salesforce.",
-  "reasons": [
+  "move_pct": -10.7,
+  "basis": "after hours",
+  "verdict": "Salesforce beat and raised its full-year forecast, but the next-quarter outlook shows growth slowing as the Informatica acquisition boost fades.",
+  "takeaways": [
    {
-    "label": "Faster contracted growth",
-    "text": "Backlog due within 12 months grew 14%, speeding up, with the same 14% guided for next quarter."
+    "label": "Soft next-quarter outlook",
+    "text": "Fourth-quarter revenue is guided to $12.14\u201312.29B, up 8\u201310% and below the $12.34B analysts expected. Contracted backlog due within a year is guided to about 9% growth, down from 14%."
    },
    {
-    "label": "AI fears eased",
-    "text": "AI products topped $1.5B in yearly sales, up over 240%, easing worries AI threatens Salesforce."
+    "label": "Beat leans on acquisition",
+    "text": "Revenue rose 13% to $11.6B and adjusted EPS rose 27% to $4.14, versus $3.44 expected. Informatica supplied $470M of revenue, about 3 points of full-year growth."
    },
    {
-    "label": "Raised outlook, cash surge",
-    "text": "Full-year revenue forecast raised to $46.1\u201346.4B; free cash flow jumped 81% to $1.1B."
+    "label": "Cash flow fell",
+    "text": "Free cash flow dropped 33% to $1.5B, below the roughly $1.9B expected. Interest expense hit $467M after the debt-funded buyback and deals; full-year cash flow growth of 4\u20135% was kept."
+   },
+   {
+    "label": "AI demand building",
+    "text": "Premium license mix, driven by built-in AI, rose nearly 30% from last quarter. Deals over $10M grew 167% and AI agent work units reached 7.2B, up from 4B."
    }
   ],
+  "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000187/crm-q2fy27xexhibit991.htm",
-   "https://www.fool.com/investing/2026/09/08/why-salesforce-stock-skyrocketed-40-last-month/",
-   "https://www.salesforceben.com/salesforce-stock-shoots-up-14-after-strong-q2-earnings/",
-   "https://finance.yahoo.com/markets/stocks/articles/salesforce-q1-fy2027-earnings-beat-114153377.html",
-   "https://www.zacks.com/stock/news/2943846/salesforce-crm-down-14-8-since-last-earnings-report-can-it-rebound",
-   "https://daytraders.com/news/2025/12/04/these-analysts-cut-their-forecasts-on-salesforce-after-q3-results",
-   "https://www.metatradingclub.com/?p=21090"
+   "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
+   "https://finance.yahoo.com/markets/stocks/articles/salesforce-crm-said-q3-earnings-011257027.html",
+   "https://www.cnbc.com/investingclub/2026/12/02/were-cutting-our-salesforce-price-target-after-good-but-not-perfect-guidance.html",
+   "https://www.moomoo.com/news/post/1006476005/salesforce-crmus-q3-revenue-and-eps-beat-expectations-but-still"
   ]
  },
- "story": "Salesforce has beaten profit estimates for several quarters, but stock reactions swung from a small gain in December to a drop after cautious guidance in February and May. Growth stuck near 11% and AI worries weighed until this report.",
- "history": []
+ "history": [
+  {
+   "date": "2026-08-26",
+   "move_pct": 22.6,
+   "verdict": "Investors cheered faster backlog growth, a raised outlook, and fading fears that AI hurts Salesforce.",
+   "reasons": [
+    {
+     "label": "Faster contracted growth",
+     "text": "Backlog due within 12 months grew 14%, speeding up, with the same 14% guided for next quarter."
+    },
+    {
+     "label": "AI fears eased",
+     "text": "AI products topped $1.5B in yearly sales, up over 240%, easing worries AI threatens Salesforce."
+    },
+    {
+     "label": "Raised outlook, cash surge",
+     "text": "Full-year revenue forecast raised to $46.1\u201346.4B; free cash flow jumped 81% to $1.1B."
+    }
+   ]
+  }
+ ]
 }

@@ -1,4 +1,30 @@
 {
- "updated": "2026-12-02T16:43Z",
- "reports": []
+ "updated": "2026-12-03T09:34Z",
+ "reports": [
+  {
+   "ticker": "CRM",
+   "date": "2026-12-02",
+   "move_pct": -10.7,
+   "basis": "after hours",
+   "verdict": "Salesforce beat and raised its full-year forecast, but the next-quarter outlook shows growth slowing as the Informatica acquisition boost fades.",
+   "takeaways": [
+    {
+     "label": "Soft next-quarter outlook",
+     "text": "Fourth-quarter revenue is guided to $12.14\u201312.29B, up 8\u201310% and below the $12.34B analysts expected. Contracted backlog due within a year is guided to about 9% growth, down from 14%."
+    },
+    {
+     "label": "Beat leans on acquisition",
+     "text": "Revenue rose 13% to $11.6B and adjusted EPS rose 27% to $4.14, versus $3.44 expected. Informatica supplied $470M of revenue, about 3 points of full-year growth."
+    },
+    {
+     "label": "Cash flow fell",
+     "text": "Free cash flow dropped 33% to $1.5B, below the roughly $1.9B expected. Interest expense hit $467M after the debt-funded buyback and deals; full-year cash flow growth of 4\u20135% was kept."
+    },
+    {
+     "label": "AI demand building",
+     "text": "Premium license mix, driven by built-in AI, rose nearly 30% from last quarter. Deals over $10M grew 167% and AI agent work units reached 7.2B, up from 4B."
+    }
+   ]
+  }
+ ]
 }
