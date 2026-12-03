@@ -1,34 +1,33 @@
 {
  "ticker": "CRM",
- "updated": "2026-12-02T21:18Z",
+ "updated": "2026-12-03T01:03Z",
  "last": {
   "date": "2026-12-02",
   "timing": "post",
-  "move_pct": -10.6,
+  "move_pct": -11.7,
   "basis": "after hours",
-  "verdict": "Salesforce beat estimates and nudged up its full-year outlook, but guided next quarter's contracted revenue growth down to about 9% from 14%.",
+  "verdict": "Salesforce posted record revenue up 13%, but its fourth-quarter outlook slows to 8\u201310% growth and free cash flow fell by a third.",
   "takeaways": [
    {
-    "label": "Growth guided to slow",
-    "text": "Backlog due within 12 months grew 14% this quarter, but Q4 is guided to about 9% (10% excluding currency). Q4 revenue growth is guided to 8-10%, down from 13%."
+    "label": "Growth set to slow",
+    "text": "Q4 revenue is guided to $12.14\u201312.29B, up 8\u201310%, versus 13% this quarter. Forward contracted revenue growth is guided to about 9%, down from 14% now."
    },
    {
-    "label": "Small raise",
-    "text": "Full-year revenue guidance rises only $75M at the midpoint, to $46.25-46.40B. A stronger dollar caused much of the gap, since the raise is $175M excluding currency."
+    "label": "Guidance raise is small",
+    "text": "The full-year revenue midpoint rises only $75M to $46.25\u201346.40B. A stronger dollar trimmed the boost from currency, and the company kept its profit margin and cash flow targets unchanged."
    },
    {
-    "label": "Beat helped by gains",
-    "text": "Adjusted EPS of $4.14 beat the $3.45 expected, and revenue of $11.63B beat roughly $11.46B. About $0.47 of the EPS came from investment gains."
+    "label": "Cash flow fell",
+    "text": "Free cash flow dropped 33% to $1.5B. Interest expense jumped to $467M from $67M, and debt now totals about $39B after the $25B share buyback and acquisitions."
    },
    {
-    "label": "Cash flow falling",
-    "text": "Free cash flow dropped 33% to $1.5B. Interest expense jumped to $467M from $67M after the debt-funded $25B buyback, and cash flow growth guidance stays at 4-5%."
+    "label": "Acquisition props up growth",
+    "text": "Informatica added $470M of revenue; full-year growth includes just over 3 points from it. Profit per share rose 27% (non-GAAP), helped by a 14% smaller share count."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm",
-   "https://www.salesforce.com/news/press-releases/2026/12/02/fy27-q3-earnings/"
+   "https://www.sec.gov/Archives/edgar/data/1108524/000110852426000258/crm-q3fy27xexhibit991.htm"
   ]
  },
  "history": [
