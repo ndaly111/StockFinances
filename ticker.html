@@ -361,6 +361,20 @@
     border-top:1px solid var(--gray-shade);
   }
 
+  .range-row.compact .range-btn{ min-width:0; padding:5px 9px 6px }
+  .range-row.compact .range-btn:active{ padding:6px 8px 5px 10px }
+  #sect-price-scale{ border-top:none; padding-top:0 }
+  @media (max-width:480px){
+    #sect-price-scale .range-btn{ flex:0 0 auto; padding:5px 12px 6px }
+    .range-row.compact{ gap:3px; padding:8px 2px }
+    .range-row.compact .range-btn{ padding:5px 5px 6px; font-size:11px; flex:1 1 0 }
+    .range-row.compact .range-btn:active{ padding:6px 4px 5px 6px }
+  }
+  .px-chg{ text-align:center; padding:4px 6px 0; font-family:"Courier New",monospace;
+    font-size:13px; font-weight:700 }
+  .px-chg.up{ color:var(--tick-up) } .px-chg.down{ color:var(--tick-down) }
+  .px-chg .px-span{ color:#555; font-weight:400 }
+
   /* Chart card — bevel with white inset */
   .chart-card{ padding:6px 4px 4px; background:#FFFFFF }
 
@@ -495,6 +509,29 @@
   </div>
 
   <!-- All section containers, hidden until populated -->
+  <div class="data-table" id="sect-price-card" style="display:none">
+    <h2>Share Price</h2>
+    <div class="chart-card">
+      <div class="px-chg" id="sect-price-chg"></div>
+      <div id="chart-price" style="height:300px"></div>
+      <div class="range-row compact" id="sect-price-buttons">
+        <button class="range-btn" data-range="1M">1M</button>
+        <button class="range-btn" data-range="3M">3M</button>
+        <button class="range-btn" data-range="6M">6M</button>
+        <button class="range-btn" data-range="YTD">YTD</button>
+        <button class="range-btn active" data-range="1Y">1Y</button>
+        <button class="range-btn" data-range="5Y">5Y</button>
+        <button class="range-btn" data-range="10Y">10Y</button>
+        <button class="range-btn" data-range="MAX">MAX</button>
+      </div>
+      <div class="range-row compact" id="sect-price-scale">
+        <button class="range-btn active" data-scale="linear">LINEAR</button>
+        <button class="range-btn" data-scale="log">LOG</button>
+      </div>
+    </div>
+    <p class="m-footnote">Daily close, split-adjusted (Yahoo Finance); weekly before the last 3 years.</p>
+  </div>
+
   <div class="data-table headlines-card" id="sect-headlines-card" style="display:none">
     <h2>Latest Headlines</h2>
     <div class="hl-list" id="sect-headlines"></div>
@@ -764,6 +801,7 @@
       });
 
     if(d.financial_meta) wireRangeButtons(d.financial_meta);
+    if(figs['chart-price']) wirePriceButtons();
     wireFinancialTableToggle();
   }
 
@@ -790,6 +828,70 @@
     buttons.forEach(function(b){
       b.addEventListener('click', function(){ setRange(parseInt(b.dataset.years, 10)); });
     });
+  }
+
+  // Share-price chart: range buttons re-fit both axes to the visible span
+  // (Plotly won't re-autorange y on an x change) and show the % change,
+  // coloring the line ticker-green / ticker-red to match.
+  function wirePriceButtons(){
+    var chart = $('chart-price');
+    if(!chart || !chart.data || !chart.data[0]) return;
+    var xs = chart.data[0].x, ys = chart.data[0].y, n = xs.length;
+    if(!n) return;
+    var buttons = document.querySelectorAll('#sect-price-buttons .range-btn');
+    var scaleBtns = document.querySelectorAll('#sect-price-scale .range-btn');
+    var scale = 'linear', cur = '1Y';
+    var chg = $('sect-price-chg');
+    var lastDate = new Date(xs[n-1] + 'T00:00:00');
+    function iso(d){ return d.toISOString().slice(0,10); }
+    function startFor(r){
+      var d = new Date(lastDate.getTime());
+      if(r === 'MAX') return xs[0];
+      if(r === 'YTD') return lastDate.getFullYear() + '-01-01';
+      var m = {'1M':1,'3M':3,'6M':6,'1Y':12,'5Y':60,'10Y':120}[r];
+      d.setMonth(d.getMonth() - m);
+      var s = iso(d);
+      return s < xs[0] ? xs[0] : s;
+    }
+    function setRange(r){
+      var start = startFor(r), i0 = 0;
+      while(i0 < n - 1 && xs[i0] < start) i0++;
+      // Anchor the % change on the last close at/before the window start
+      var base = i0 > 0 && xs[i0] > start ? ys[i0-1] : ys[i0];
+      var lo = Infinity, hi = -Infinity;
+      for(var i = i0; i < n; i++){ if(ys[i] < lo) lo = ys[i]; if(ys[i] > hi) hi = ys[i]; }
+      var yr;
+      if(scale === 'log'){
+        var l0 = Math.log10(lo), l1 = Math.log10(hi), lp = (l1 - l0) * 0.06 || 0.02;
+        yr = [l0 - lp, l1 + lp];
+      } else {
+        var pad = (hi - lo) * 0.06 || hi * 0.05;
+        yr = [Math.max(0, lo - pad), hi + pad];
+      }
+      var pct = base ? (ys[n-1] / base - 1) * 100 : 0;
+      var up = pct >= 0, col = up ? '#008000' : '#CC0000';
+      Plotly.update(chart,
+        {'line.color': col, 'fillcolor': up ? 'rgba(0,128,0,0.08)' : 'rgba(204,0,0,0.08)'},
+        {'xaxis.range': [start, xs[n-1]], 'yaxis.type': scale, 'yaxis.range': yr});
+      cur = r;
+      if(chg){
+        chg.className = 'px-chg ' + (up ? 'up' : 'down');
+        chg.innerHTML = (up ? '▲ +' : '▼ ') + pct.toFixed(1) + '% ' +
+          '<span class="px-span">' + (r === 'MAX' ? 'since ' + xs[0].slice(0,4) : r) + '</span>';
+      }
+      buttons.forEach(function(b){ b.classList.toggle('active', b.dataset.range === r); });
+    }
+    buttons.forEach(function(b){
+      b.addEventListener('click', function(){ setRange(b.dataset.range); });
+    });
+    scaleBtns.forEach(function(b){
+      b.addEventListener('click', function(){
+        scale = b.dataset.scale;
+        scaleBtns.forEach(function(x){ x.classList.toggle('active', x === b); });
+        setRange(cur);
+      });
+    });
+    setRange('1Y');
   }
 
   function wireFinancialTableToggle(){
