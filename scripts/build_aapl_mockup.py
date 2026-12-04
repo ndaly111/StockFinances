@@ -658,8 +658,62 @@ def main() -> int:
         "staticPlot": False,
     }, div_id="aapl-chart")
 
+    # ---------------------- share-price history chart --------------------
+    # Daily split-adjusted close (auto_adjust=False -> "Close" is adjusted
+    # for splits only, so the last point matches the Close Price tile).
+    # Daily for the last 3 years, weekly before that keeps the JSON small
+    # while MAX still spans the full listing history. The ticker.html shell
+    # adds 1M..MAX range buttons that re-fit the y-axis to the visible span.
+    price_html = ""
+    try:
+        ph = tk.history(period="max", interval="1d", auto_adjust=False)["Close"].dropna()
+        if getattr(ph.index, "tz", None) is not None:
+            ph.index = ph.index.tz_localize(None)
+        ph = ph[ph > 0]
+        if len(ph) >= 2:
+            cutoff = ph.index[-1] - pd.DateOffset(years=3)
+            old, recent = ph[ph.index < cutoff], ph[ph.index >= cutoff]
+            if not old.empty:
+                old = old.groupby(old.index.to_period("W")).tail(1)
+            ph = pd.concat([old, recent])
+            last_px = float(ph.iloc[-1])
+            dec = 2 if last_px >= 1 else 4
+            px_x = [d.strftime("%Y-%m-%d") for d in ph.index]
+            px_y = [round(float(v), dec) for v in ph.values]
+            px_fig = go.Figure(go.Scatter(
+                x=px_x, y=px_y, mode="lines", name="Close",
+                line=dict(color="#000080", width=1.6),
+                fill="tozeroy", fillcolor="rgba(0,0,128,0.08)",
+                hovertemplate="%{x|%b %d, %Y}<br><b>$%{y:,.2f}</b><extra></extra>",
+            ))
+            start_1y = max(ph.index[0], ph.index[-1] - pd.DateOffset(years=1))
+            vis = ph[ph.index >= start_1y]
+            pad = (vis.max() - vis.min()) * 0.06 or vis.max() * 0.05
+            px_fig.update_layout(
+                height=300, margin=dict(l=10, r=10, t=8, b=10),
+                plot_bgcolor="white", paper_bgcolor="white",
+                showlegend=False, dragmode=False, hovermode="x unified",
+            )
+            px_fig.update_xaxes(fixedrange=True, showgrid=False, tickfont=dict(size=11),
+                                range=[start_1y.strftime("%Y-%m-%d"), px_x[-1]])
+            px_fig.update_yaxes(fixedrange=True, showgrid=True, gridcolor="#eee",
+                                tickprefix="$", tickfont=dict(size=11),
+                                range=[max(0.0, float(vis.min() - pad)), float(vis.max() + pad)])
+            price_chart = px_fig.to_html(include_plotlyjs=False, full_html=False, config={
+                "displayModeBar": False, "responsive": True, "scrollZoom": False,
+                "doubleClick": False, "showAxisDragHandles": False, "staticPlot": False,
+            }, div_id="aapl-price-chart")
+            price_html = (
+                '<div class="data-table"><h2>Share Price</h2>'
+                f'<div class="chart-card">{price_chart}</div>'
+                '<p class="m-footnote">Daily close, split-adjusted (Yahoo Finance). Default view: 1 year.</p>'
+                '</div>'
+            )
+    except Exception as e:  # noqa: BLE001 — price chart is optional
+        print(f"  price history unavailable: {e}")
+
     # ---------------------- assemble final HTML --------------------------
-    yoy_fmt = lambda v: f"<span style='color:{'#0a7' if (v or 0) > 0 else '#c33'}'>{v:+.1f}%</span>" if v is not None else "—"
+    yoy_fmt =lambda v: f"<span style='color:{'#0a7' if (v or 0) > 0 else '#c33'}'>{v:+.1f}%</span>" if v is not None else "—"
     fmt_num   = lambda v, d=2: f"{v:.{d}f}" if isinstance(v, (int, float)) else "—"
     fmt_pct   = lambda v, d=1: f"{v*100:.{d}f}%" if isinstance(v, (int, float)) else "—"
     fmt_money = lambda v, d=2: f"${v:,.{d}f}" if isinstance(v, (int, float)) else "—"
@@ -2245,7 +2299,7 @@ def main() -> int:
   .expand-btn:active{{background:var(--highlight);color:white;border-color:var(--highlight)}}
   .chart-card{{background:white;border:1px solid #d0d8ea;border-radius:12px;padding:8px;margin-bottom:12px}}
   /* Stop page scroll being captured by Plotly drag inside any chart */
-  #aapl-chart,#aapl-forecast-chart,#aapl-yoy-chart,#aapl-expenses-chart,#aapl-segments-prod-chart,#aapl-segments-geo-chart,#aapl-fwd-est-chart,#aapl-balance-chart,#aapl-epsdiv-chart,#aapl-valuation-chart,#aapl-impliedgrowth-chart{{touch-action:pan-y; -webkit-user-select:none; user-select:none}}
+  #aapl-chart,#aapl-price-chart,#aapl-forecast-chart,#aapl-yoy-chart,#aapl-expenses-chart,#aapl-segments-prod-chart,#aapl-segments-geo-chart,#aapl-fwd-est-chart,#aapl-balance-chart,#aapl-epsdiv-chart,#aapl-valuation-chart,#aapl-impliedgrowth-chart{{touch-action:pan-y; -webkit-user-select:none; user-select:none}}
   /* Segments custom HTML legend strip (per chart) */
   .seg-strip{{display:flex;flex-wrap:wrap;gap:8px 12px;justify-content:center;
     font-size:11px;color:var(--frame);margin:6px 0 0;font-weight:600}}
@@ -2304,6 +2358,8 @@ def main() -> int:
     </div>
     <p class="m-footnote">* Implied growth = (P/E ÷ 10)<sup>0.1</sup> + 10Y yield − 1, using 10Y = {fmt_pct(ten_yr, 2)}.{" No reported financials yet — this company has not filed its first quarterly report. History sections populate automatically once it does." if NO_FUNDAMENTALS else ""}{" Financial history from the company's IPO prospectus / annual report (via Yahoo Finance) — SEC structured data pending." if FUNDAMENTALS_SOURCE == "yahoo" else ""}</p>
   </div>
+
+  {price_html}
 
   {headlines_html}
 

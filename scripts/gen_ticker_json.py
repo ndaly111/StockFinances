@@ -42,6 +42,7 @@ def patched_build(ticker: str, cik: str) -> dict:
     # the bare "aapl-chart" (main financial chart) to "chart-financial".
     chart_id_map = {
         "aapl-chart":                "chart-financial",
+        "aapl-price-chart":          "chart-price",
         "aapl-forecast-chart":       "chart-forecast",
         "aapl-yoy-chart":            "chart-yoy",
         "aapl-expenses-chart":       "chart-expenses",
@@ -372,7 +373,7 @@ def _apply_pre_ipo(tk: str, d: dict) -> None:
     if not meta:
         return
     figs, html = d.get("figures", {}), d.get("html", {})
-    for k in [k for k in figs if k in ("chart-valuation", "chart-impliedgrowth")]:
+    for k in [k for k in figs if k in ("chart-price", "chart-valuation", "chart-impliedgrowth")]:
         del figs[k]
     for k in [k for k in html if k.startswith(("valuation_", "impliedgrowth_"))]:
         del html[k]
