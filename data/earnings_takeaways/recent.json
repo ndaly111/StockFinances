@@ -1,30 +1,4 @@
 {
- "updated": "2026-12-07T01:08Z",
- "reports": [
-  {
-   "ticker": "CRM",
-   "date": "2026-12-02",
-   "move_pct": -4.9,
-   "basis": "close",
-   "verdict": "Salesforce beat and raised for the year, but guiding fourth-quarter contracted growth down to about 9% undercuts the reacceleration story.",
-   "takeaways": [
-    {
-     "label": "Growth guided to slow",
-     "text": "Backlog due within 12 months grew 14% this quarter. Salesforce guides about 9% next quarter (10% constant currency), citing Informatica comparisons, early-renewal timing and a shift to usage-based pricing."
-    },
-    {
-     "label": "Beat and raised",
-     "text": "Revenue was $11.6B, up 13%, including $470M from Informatica. Adjusted EPS of $4.14 beat the $3.43 consensus. Full-year revenue guidance rose to $46.25\u201346.40B."
-    },
-    {
-     "label": "AI demand building",
-     "text": "AI product bookings rose 180%. Customers with new bookings over $10M grew 167% to eight. Slackbot passed 2 million monthly users, up 75% from last quarter."
-    },
-    {
-     "label": "Debt weighs on cash",
-     "text": "Free cash flow fell 33% to $1.5B after the first interest payment on debt that funded the $25B buyback. Debt is now $39.3B, up from $14.4B."
-    }
-   ]
-  }
- ]
+ "updated": "2026-12-07T05:32Z",
+ "reports": []
 }
