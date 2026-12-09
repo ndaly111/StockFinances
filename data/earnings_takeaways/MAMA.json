@@ -1,28 +1,28 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-09T16:45Z",
+ "updated": "2026-12-09T21:18Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -30.5,
-  "basis": "intraday",
-  "verdict": "Sales grew 14%, but a botched plant expansion cut gross margin to 15.1% from 23.6% and pushed the company to a loss.",
+  "move_pct": -23.8,
+  "basis": "close",
+  "verdict": "Sales grew 14%, but a botched factory labor and construction period cut gross margin to 15.1%, so the quarter now hinges on a promised fourth-quarter rebound.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year ago. Overtime and temporary labor at the East Rutherford plant ran far above plan during construction without adding output."
+    "text": "Gross margin fell to 15.1% from 23.6% a year earlier, so gross profit dropped 27% to $8.2M on 14% higher sales. Adjusted EBITDA was a $0.5M loss versus $3.8M profit."
    },
    {
-    "label": "Swing to loss",
-    "text": "Net loss was $1.4M versus $0.5M profit a year ago. Adjusted EBITDA was a $0.5M loss versus $3.8M profit. Interest on the new cash softened the operating loss of $3.2M."
+    "label": "Self-inflicted, claimed fixable",
+    "text": "Overtime and temporary labor at East Rutherford ran far above plan during construction without matching output. Management changed plant leadership, added daily labor tracking, expects a material Q4 margin gain, and keeps its margin target."
    },
    {
-    "label": "Fix promised, unproven",
-    "text": "Management cites new plant management, advance approval of overtime and daily labor tracking. It expects a material margin improvement in Q4 and keeps its long-term target, after a similar Farmingdale dip recovered to 27.0%."
+    "label": "Loss hides a worse core",
+    "text": "The $1.4M net loss was cushioned by $1.2M of interest income on the new cash pile and a tax benefit. The operating loss was $3.2M, versus a $0.8M profit last year."
    },
    {
     "label": "Demand and cash intact",
-    "text": "Revenue rose to $53.9M, with about $2M of orders delayed into November. A Kroger launch and a Costco mailer run through Q4. Cash is $137.4M against $4.5M of debt. COO is retiring."
+    "text": "About $2M of orders slipped into November, and a Costco mailer, a first Kroger banner launch and other placements are underway. Cash is $137.4M against $4.5M of debt. The COO is retiring."
    }
   ],
   "transcript_read": false,

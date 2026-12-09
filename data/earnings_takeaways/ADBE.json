@@ -1,34 +1,57 @@
 {
  "ticker": "ADBE",
- "updated": "2026-10-29T05:33Z",
+ "updated": "2026-12-09T21:15Z",
  "last": {
-  "date": "2026-09-10",
+  "date": "2026-12-09",
   "timing": "post",
-  "move_pct": 1.4,
-  "basis": "close",
-  "verdict": "Record quarter and a raised outlook, offset by a soft Q4 forecast and a CEO change.",
-  "reasons": [
+  "move_pct": -6.9,
+  "basis": "after hours",
+  "verdict": "Adobe beat Q4 targets, but its 2027 forecast shows growth slowing sharply, with ending annual recurring revenue up only about 3% and its core Creativity business flat.",
+  "takeaways": [
    {
-    "label": "Soft Q4 forecast",
-    "text": "Q4 revenue guide of $6.80\u20136.85B had a midpoint just under the $6.85B analysts expected."
+    "label": "Growth slows sharply",
+    "text": "Adobe expects 2027 revenue of $27.9\u201328.1B, about 5% growth including a $520M extra week, versus roughly $29.0B analysts expected before the report. Recurring revenue is guided up only 3%, from 9.5%."
    },
    {
-    "label": "Beat and raised year",
-    "text": "Revenue rose 13% to $6.76B, and the full-year outlook was raised to $26.58\u201326.63B."
+    "label": "Core Creativity stalls",
+    "text": "Creativity, Adobe's largest segment at $3.01B in Q4 (up 6%), is guided to roughly flat revenue in 2027. Productivity should grow high single digits and the enterprise marketing business (CXO) low double digits."
    },
    {
-    "label": "New CEO surprise",
-    "text": "Anil Chakravarthy replaces Shantanu Narayen on Dec. 1; he ran a much smaller unit."
+    "label": "AI revenue still small",
+    "text": "AI-first revenue more than tripled to over $450M in FY26, but that is under 2% of the $26.64B total. It is not yet offsetting the Creativity slowdown."
+   },
+   {
+    "label": "Q4 solid, profits strong",
+    "text": "Q4 revenue of $6.87B and earnings of $6.38 a share beat Adobe's own targets ($6.80\u20136.85B and $6.30\u20136.35). 2027 cash flow is targeted near $11B, up from $10.45B."
    }
   ],
+  "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/796343/000079634326000147/adbeex991q326.htm",
-   "https://stocktwits.com/news-articles/markets/equity/adbe-stock-falls-after-strong-q3-why-are-investors-still-worried/cZta8JzRJ6V",
-   "https://247wallst.com/investing/2026/09/11/adobe-pulls-back-then-recovers-as-ceo-handoff-meets-soft-q4-outlook-intuit-and-servicenow-hold-steady/",
-   "https://sherwood.news/markets/adobe-beats-on-q2-earnings-revenue-cfo-to-step-down/",
-   "https://finance.yahoo.com/news/adobe-slides-5-q1-beat-173926268.html"
+   "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
+   "https://finance.yahoo.com/markets/stocks/articles/price-prediction-adobe-price-target-173321520.html",
+   "https://ca.finance.yahoo.com/news/adobe-faces-cautious-2027-outlook-181500722.html",
+   "https://www.stocktitan.net/news/ADBE/adobe-closes-fy26-with-record-revenue-and-operating-cash-zrmileilfxql.html"
   ]
  },
- "story": "Adobe has beaten estimates and raised its outlook for three straight reports, yet fear of AI competition keeps weighing on the stock. It fell about 5\u20138% after the March report, when the CEO announced he would leave, and again in June after the CFO's exit. This time it ended up 1.4%.",
- "history": []
+ "history": [
+  {
+   "date": "2026-09-10",
+   "move_pct": 1.4,
+   "verdict": "Record quarter and a raised outlook, offset by a soft Q4 forecast and a CEO change.",
+   "reasons": [
+    {
+     "label": "Soft Q4 forecast",
+     "text": "Q4 revenue guide of $6.80\u20136.85B had a midpoint just under the $6.85B analysts expected."
+    },
+    {
+     "label": "Beat and raised year",
+     "text": "Revenue rose 13% to $6.76B, and the full-year outlook was raised to $26.58\u201326.63B."
+    },
+    {
+     "label": "New CEO surprise",
+     "text": "Anil Chakravarthy replaces Shantanu Narayen on Dec. 1; he ran a much smaller unit."
+    }
+   ]
+  }
+ ]
 }

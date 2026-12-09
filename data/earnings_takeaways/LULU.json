@@ -1,36 +1,33 @@
 {
  "ticker": "LULU",
- "updated": "2026-12-09T16:45Z",
+ "updated": "2026-12-09T21:18Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -0.8,
-  "basis": "intraday",
-  "verdict": "Lululemon's U.S. business is still shrinking fast, forcing another full-year cut and an exit from footwear, with no sign of a turnaround yet.",
+  "move_pct": 3.7,
+  "basis": "close",
+  "verdict": "Lululemon's U.S. business is still shrinking fast, and tariff refunds are propping up profit while the company cuts its outlook and quits footwear.",
   "takeaways": [
    {
-    "label": "U.S. demand keeps worsening",
-    "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. Weak Cyber Five sales led management to cut the full-year outlook again."
+    "label": "U.S. demand keeps falling",
+    "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. International revenue rose 8% (3% excluding currency effects), so growth abroad is not offsetting the U.S. drop."
    },
    {
-    "label": "Holiday quarter guided very weak",
-    "text": "Q4 revenue is forecast down 14% to 17%, reportedly below the lowest analyst estimate. Full-year sales are now seen down 7% to 8%, versus down 5% to 7% before."
+    "label": "Profit flattered by refunds",
+    "text": "EPS of $1.74 includes $0.56 from tariff refunds. Operating margin fell to 11.4% from 17.0%, as spending rose to 45.7% of sales from 38.5%."
    },
    {
-    "label": "Profit propped up by refunds",
-    "text": "EPS of $1.74 includes $0.56 from one-time tariff refunds. Operating margin fell to 11.4% from 17.0%, and operating income dropped 39%."
+    "label": "Outlook cut again",
+    "text": "Full-year sales are now seen down 7\u20138% (previously 5\u20137%) and EPS $9.34\u2013$9.59 (previously $9.48\u2013$9.73). Q4 revenue is guided down 14\u201317%, citing softer Cyber Five sales."
    },
    {
-    "label": "Footwear exit",
-    "text": "Footwear sales stop in the first half of 2027, with $30 million to $35 million of charges in Q4. A new $1 billion buyback was also added."
+    "label": "Exiting footwear",
+    "text": "Lululemon will stop selling footwear in the first half of 2027, taking roughly $30\u201335 million of charges in Q4. It also added $1 billion to its buyback authorization."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
-   "https://www.investing.com/news/stock-market-news/lululemon-shares-tumble-as-new-ceos-warning-stokes-worries-about-lengthy-turnaround-5076179",
-   "https://kalkine.com/news/earnings/why-did-lululemon-sink-about-6-to-8-after-hours-on-an-outlook-cut-and-a-footwear-exit-and-what-does-it-mean-for-lululemon-athletica-nasdaqlulu",
-   "https://piqmarkets.com/story/lululemon-cuts-fiscal-2026-revenue-forecast-exits-footwear-shares-fall-9"
+   "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm"
   ]
  },
  "history": [
