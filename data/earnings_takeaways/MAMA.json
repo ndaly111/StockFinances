@@ -1,28 +1,28 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-09T05:34Z",
+ "updated": "2026-12-09T09:35Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -17.2,
+  "move_pct": -19.6,
   "basis": "after hours",
-  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on overspending at one plant. Management promises a Q4 fix, unproven.",
+  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on labor overruns, leaving the quarter a loss; management promises a fourth-quarter fix.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year earlier, turning a $0.5M profit into a $1.4M loss. Adjusted EBITDA swung from +$3.8M to -$0.5M."
+    "text": "Gross margin fell to 15.1% from 23.6% a year ago. Overtime and temporary labor during plant construction ran far above plan. Operating profit turned into a $3.2M loss."
    },
    {
-    "label": "Plant labor overspending",
-    "text": "Temporary labor and overtime at East Rutherford ran far above plan during construction without producing more output. About $2M of orders slipped into November."
+    "label": "Loss flattered by interest",
+    "text": "The net loss was $1.4M, or $0.03 a share. Interest on the new cash pile ($1.2M) and a tax benefit cushioned an operating loss of $3.2M."
    },
    {
-    "label": "Fix promised, not shown",
-    "text": "New plant management and advance approval of overtime are in place. Management expects 'material' margin improvement in Q4 and keeps its margin targets, citing a similar recovery after an earlier Farmingdale dip."
+    "label": "Fix is a promise",
+    "text": "New plant management, advance approval of overtime and daily labor-versus-output tracking are in place. Management expects 'material' fourth-quarter margin improvement and says its long-term margin target is unchanged. No figure was given."
    },
    {
-    "label": "Cash cushion, COO exit",
-    "text": "Cash is $137.4M with $4.5M of debt, after a July stock sale. COO Skip Tappan is retiring after the fiscal year ends. Interest income of $1.2M softened the loss."
+    "label": "Demand intact, leadership change",
+    "text": "Revenue rose 14% to $53.9M, and another $2M of orders slipped into November. New Kroger and Costco promotions are coming. The chief operating officer is retiring."
    }
   ],
   "transcript_read": false,
