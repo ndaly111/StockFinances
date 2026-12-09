@@ -1,28 +1,32 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-09T09:35Z",
+ "updated": "2026-12-09T13:43Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -19.6,
+  "move_pct": -18.8,
   "basis": "after hours",
-  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on labor overruns, leaving the quarter a loss; management promises a fourth-quarter fix.",
+  "verdict": "A construction-driven labor overrun crushed Mama's margins into a loss; the promised Q4 rebound, with a new plant team, is now the whole story.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year ago. Overtime and temporary labor during plant construction ran far above plan. Operating profit turned into a $3.2M loss."
+    "text": "Gross margin fell to 15.1% from 23.6% a year ago, turning a profit into a $1.4M loss. Adjusted EBITDA swung to a $0.5M loss from $3.8M profit.",
+    "sources": []
    },
    {
-    "label": "Loss flattered by interest",
-    "text": "The net loss was $1.4M, or $0.03 a share. Interest on the new cash pile ($1.2M) and a tax benefit cushioned an operating loss of $3.2M."
+    "label": "Self-inflicted, but unproven fix",
+    "text": "Overtime and temporary labor at the East Rutherford plant ran far above plan during expansion work. Plant managers were replaced and labor spending now needs advance approval. Management expects a 'material' Q4 improvement, with no figure given.",
+    "sources": []
    },
    {
-    "label": "Fix is a promise",
-    "text": "New plant management, advance approval of overtime and daily labor-versus-output tracking are in place. Management expects 'material' fourth-quarter margin improvement and says its long-term margin target is unchanged. No figure was given."
+    "label": "Growth intact, $2M slipped",
+    "text": "Revenue rose 14% to $53.9M, a slowdown from 50% a year earlier. About $2M of orders shipped in November because production lagged. Kroger and Costco promotions support Q4.",
+    "sources": []
    },
    {
-    "label": "Demand intact, leadership change",
-    "text": "Revenue rose 14% to $53.9M, and another $2M of orders slipped into November. New Kroger and Costco promotions are coming. The chief operating officer is retiring."
+    "label": "Cash cushion, executive exit",
+    "text": "Cash is $137.4M against $4.5M debt after a July stock sale. The Q3 loss was cushioned by $1.2M of interest income. The COO is retiring.",
+    "sources": []
    }
   ],
   "transcript_read": false,

@@ -1,36 +1,36 @@
 {
  "ticker": "LULU",
- "updated": "2026-12-09T09:34Z",
+ "updated": "2026-12-09T13:42Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -8.6,
+  "move_pct": -5.3,
   "basis": "after hours",
-  "verdict": "Lululemon is quitting footwear and cutting its forecast for a third time, as U.S. sales keep falling sharply and profits are propped up by tariff refunds.",
+  "verdict": "Lululemon cut its full-year forecast for the third time, with U.S. sales still falling sharply. It is also quitting footwear, and a tariff refund propped up the quarter.",
   "takeaways": [
    {
-    "label": "U.S. demand keeps sliding",
-    "text": "Sales fell 9% to $2.3 billion. Americas comparable sales dropped 19%, while international sales rose 8%, so the U.S. problem is dragging the whole company."
+    "label": "U.S. still shrinking",
+    "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. Management said softer holiday-weekend sales (Black Friday to Cyber Monday) forced the outlook cut."
    },
    {
-    "label": "Forecast cut again",
-    "text": "Full-year sales are now seen down 7\u20138%, versus 5\u20137% before. Management blamed softer Black Friday-to-Cyber Monday sales. Fourth-quarter sales are guided down 14\u201317%, a steeper drop than this quarter's."
+    "label": "Outlook cut again",
+    "text": "Full-year sales are now seen down 7\u20138%, versus 5\u20137% before. Q4 revenue is guided down 14\u201317%, and full-year EPS is $9.34\u2013$9.59, down from $9.48\u2013$9.73."
    },
    {
-    "label": "Profit flattered by refunds",
-    "text": "EPS fell to $1.74 from $2.59, even with $0.56 of tariff refunds. Operating margin dropped to 11.4% from 17.0% as spending rose faster than sales."
+    "label": "Profit propped by refund",
+    "text": "EPS of $1.74 includes $0.56 from tariff refunds. Operating margin fell to 11.4% from 17.0%, and the refunds added 3.6 points to that figure."
    },
    {
-    "label": "Exiting footwear",
-    "text": "Footwear sales stop in the first half of 2027. Charges of about $30\u201335 million hit the fourth quarter, a retreat to the core apparel business under new CEO Heidi O'Neill."
+    "label": "Footwear exit",
+    "text": "New CEO Heidi O'Neill's team will stop selling footwear in the first half of 2027, with about $30\u201335 million of charges expected in Q4."
    }
   ],
   "transcript_read": false,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm",
-   "https://www.cp24.com/news/money/2026/12/08/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business/",
    "https://www.investing.com/news/stock-market-news/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business-5074693",
-   "https://www.ctvnews.ca/business/article/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business/"
+   "https://www.cp24.com/news/money/2026/12/08/lululemon-cuts-annual-revenue-forecast-to-exit-footwear-business/",
+   "https://stockanalysis.com/news/lulu-q3-fy2026-earnings-footwear-exit/"
   ]
  },
  "history": [

@@ -1,78 +1,82 @@
 {
- "updated": "2026-12-09T09:35Z",
+ "updated": "2026-12-09T13:44Z",
  "reports": [
   {
    "ticker": "MAMA",
    "date": "2026-12-08",
-   "move_pct": -19.6,
+   "move_pct": -18.8,
    "basis": "after hours",
-   "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on labor overruns, leaving the quarter a loss; management promises a fourth-quarter fix.",
+   "verdict": "A construction-driven labor overrun crushed Mama's margins into a loss; the promised Q4 rebound, with a new plant team, is now the whole story.",
    "takeaways": [
     {
      "label": "Margin collapse",
-     "text": "Gross margin fell to 15.1% from 23.6% a year ago. Overtime and temporary labor during plant construction ran far above plan. Operating profit turned into a $3.2M loss."
+     "text": "Gross margin fell to 15.1% from 23.6% a year ago, turning a profit into a $1.4M loss. Adjusted EBITDA swung to a $0.5M loss from $3.8M profit.",
+     "sources": []
     },
     {
-     "label": "Loss flattered by interest",
-     "text": "The net loss was $1.4M, or $0.03 a share. Interest on the new cash pile ($1.2M) and a tax benefit cushioned an operating loss of $3.2M."
+     "label": "Self-inflicted, but unproven fix",
+     "text": "Overtime and temporary labor at the East Rutherford plant ran far above plan during expansion work. Plant managers were replaced and labor spending now needs advance approval. Management expects a 'material' Q4 improvement, with no figure given.",
+     "sources": []
     },
     {
-     "label": "Fix is a promise",
-     "text": "New plant management, advance approval of overtime and daily labor-versus-output tracking are in place. Management expects 'material' fourth-quarter margin improvement and says its long-term margin target is unchanged. No figure was given."
+     "label": "Growth intact, $2M slipped",
+     "text": "Revenue rose 14% to $53.9M, a slowdown from 50% a year earlier. About $2M of orders shipped in November because production lagged. Kroger and Costco promotions support Q4.",
+     "sources": []
     },
     {
-     "label": "Demand intact, leadership change",
-     "text": "Revenue rose 14% to $53.9M, and another $2M of orders slipped into November. New Kroger and Costco promotions are coming. The chief operating officer is retiring."
-    }
-   ]
-  },
-  {
-   "ticker": "LULU",
-   "date": "2026-12-08",
-   "move_pct": -8.6,
-   "basis": "after hours",
-   "verdict": "Lululemon is quitting footwear and cutting its forecast for a third time, as U.S. sales keep falling sharply and profits are propped up by tariff refunds.",
-   "takeaways": [
-    {
-     "label": "U.S. demand keeps sliding",
-     "text": "Sales fell 9% to $2.3 billion. Americas comparable sales dropped 19%, while international sales rose 8%, so the U.S. problem is dragging the whole company."
-    },
-    {
-     "label": "Forecast cut again",
-     "text": "Full-year sales are now seen down 7\u20138%, versus 5\u20137% before. Management blamed softer Black Friday-to-Cyber Monday sales. Fourth-quarter sales are guided down 14\u201317%, a steeper drop than this quarter's."
-    },
-    {
-     "label": "Profit flattered by refunds",
-     "text": "EPS fell to $1.74 from $2.59, even with $0.56 of tariff refunds. Operating margin dropped to 11.4% from 17.0% as spending rose faster than sales."
-    },
-    {
-     "label": "Exiting footwear",
-     "text": "Footwear sales stop in the first half of 2027. Charges of about $30\u201335 million hit the fourth quarter, a retreat to the core apparel business under new CEO Heidi O'Neill."
+     "label": "Cash cushion, executive exit",
+     "text": "Cash is $137.4M against $4.5M debt after a July stock sale. The Q3 loss was cushioned by $1.2M of interest income. The COO is retiring.",
+     "sources": []
     }
    ]
   },
   {
    "ticker": "GME",
    "date": "2026-12-08",
-   "move_pct": -4.8,
+   "move_pct": -5.7,
    "basis": "after hours",
-   "verdict": "GameStop shrank but got far more profitable: operating income hit a third-quarter record of $163.7M as collectibles passed half of sales.",
+   "verdict": "GameStop posted record operating profit of $163.7M on far higher margins, but sales fell 9.1%, missing forecasts, and it gave no outlook.",
    "takeaways": [
     {
-     "label": "Profit surge, sales shrink",
-     "text": "Sales fell 9.1% to $746.0M on store closures and the sale of the French business. Operating income still rose to $163.7M from $41.3M."
+     "label": "Margins transformed",
+     "text": "Operating income jumped to $163.7M from $41.3M. Gross margin rose to 45.9% from 33.3% and overhead fell 19%, so profit grew while sales shrank."
     },
     {
-     "label": "Collectibles now the core",
-     "text": "Collectibles sales jumped 47% to $376.6M, just over half of all sales. U.S. sales grew 3.7% to $639.6M while Europe dropped to zero."
+     "label": "Sales miss",
+     "text": "Revenue fell 9.1% to $746.0M, below the roughly $811M analysts expected. Store closures and the sale of the French business drove the drop; U.S. sales rose 3.7%."
     },
     {
-     "label": "Headline profit is noisy",
-     "text": "Net income fell to $33.3M from $77.1M. A $430.5M loss on a convertible note exchange outweighed a $330.7M eBay share gain. Adjusted net income rose to $175.3M."
+     "label": "Collectibles now half",
+     "text": "Collectibles sales grew 47% to $376.6M, just over half of all sales. Video game sales fell to $214.3M from $372.6M."
     },
     {
-     "label": "Huge eBay stake, buyback idle",
-     "text": "GameStop holds 43.4M eBay shares worth $5.3B plus $5.2B in cash and short-term debt securities. It had not used its new $2.0B buyback by quarter-end."
+     "label": "Messy bottom line",
+     "text": "Net income fell to $33.3M from $77.1M on a $430.5M loss from a convertible debt exchange and higher taxes. Adjusted EPS of $0.30 beat the $0.29 consensus."
+    }
+   ]
+  },
+  {
+   "ticker": "LULU",
+   "date": "2026-12-08",
+   "move_pct": -5.3,
+   "basis": "after hours",
+   "verdict": "Lululemon cut its full-year forecast for the third time, with U.S. sales still falling sharply. It is also quitting footwear, and a tariff refund propped up the quarter.",
+   "takeaways": [
+    {
+     "label": "U.S. still shrinking",
+     "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. Management said softer holiday-weekend sales (Black Friday to Cyber Monday) forced the outlook cut."
+    },
+    {
+     "label": "Outlook cut again",
+     "text": "Full-year sales are now seen down 7\u20138%, versus 5\u20137% before. Q4 revenue is guided down 14\u201317%, and full-year EPS is $9.34\u2013$9.59, down from $9.48\u2013$9.73."
+    },
+    {
+     "label": "Profit propped by refund",
+     "text": "EPS of $1.74 includes $0.56 from tariff refunds. Operating margin fell to 11.4% from 17.0%, and the refunds added 3.6 points to that figure."
+    },
+    {
+     "label": "Footwear exit",
+     "text": "New CEO Heidi O'Neill's team will stop selling footwear in the first half of 2027, with about $30\u201335 million of charges expected in Q4."
     }
    ]
   }
