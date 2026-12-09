@@ -1,28 +1,28 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-09T01:04Z",
+ "updated": "2026-12-09T05:34Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -14.4,
+  "move_pct": -17.2,
   "basis": "after hours",
-  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% on plant labor overruns, so the stock now rests on a promised fourth-quarter fix.",
+  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on overspending at one plant. Management promises a Q4 fix, unproven.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year ago, turning adjusted EBITDA from a $3.8M profit into a $0.5M loss despite higher sales."
+    "text": "Gross margin fell to 15.1% from 23.6% a year earlier, turning a $0.5M profit into a $1.4M loss. Adjusted EBITDA swung from +$3.8M to -$0.5M."
    },
    {
-    "label": "Self-inflicted cause",
-    "text": "Temporary labor and overtime at East Rutherford ran far above plan during construction and didn't raise output. Management replaced plant leadership and now pre-approves overtime. It expects a material fourth-quarter margin rebound."
+    "label": "Plant labor overspending",
+    "text": "Temporary labor and overtime at East Rutherford ran far above plan during construction without producing more output. About $2M of orders slipped into November."
    },
    {
-    "label": "Demand still intact",
-    "text": "Revenue rose 14% to $53.9M, and about $2M of orders slipped into November because of production delays. New Kroger items and a national Costco promotion should help the fourth quarter."
+    "label": "Fix promised, not shown",
+    "text": "New plant management and advance approval of overtime are in place. Management expects 'material' margin improvement in Q4 and keeps its margin targets, citing a similar recovery after an earlier Farmingdale dip."
    },
    {
     "label": "Cash cushion, COO exit",
-    "text": "Cash is $137.4M against $4.5M of debt, after July's share sale. Interest on it helped cover an operating loss of $3.2M. The COO is retiring."
+    "text": "Cash is $137.4M with $4.5M of debt, after a July stock sale. COO Skip Tappan is retiring after the fiscal year ends. Interest income of $1.2M softened the loss."
    }
   ],
   "transcript_read": false,

@@ -1,78 +1,74 @@
 {
- "updated": "2026-12-09T01:05Z",
+ "updated": "2026-12-09T05:35Z",
  "reports": [
   {
    "ticker": "MAMA",
    "date": "2026-12-08",
-   "move_pct": -14.4,
+   "move_pct": -17.2,
    "basis": "after hours",
-   "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% on plant labor overruns, so the stock now rests on a promised fourth-quarter fix.",
+   "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on overspending at one plant. Management promises a Q4 fix, unproven.",
    "takeaways": [
     {
      "label": "Margin collapse",
-     "text": "Gross margin fell to 15.1% from 23.6% a year ago, turning adjusted EBITDA from a $3.8M profit into a $0.5M loss despite higher sales."
+     "text": "Gross margin fell to 15.1% from 23.6% a year earlier, turning a $0.5M profit into a $1.4M loss. Adjusted EBITDA swung from +$3.8M to -$0.5M."
     },
     {
-     "label": "Self-inflicted cause",
-     "text": "Temporary labor and overtime at East Rutherford ran far above plan during construction and didn't raise output. Management replaced plant leadership and now pre-approves overtime. It expects a material fourth-quarter margin rebound."
+     "label": "Plant labor overspending",
+     "text": "Temporary labor and overtime at East Rutherford ran far above plan during construction without producing more output. About $2M of orders slipped into November."
     },
     {
-     "label": "Demand still intact",
-     "text": "Revenue rose 14% to $53.9M, and about $2M of orders slipped into November because of production delays. New Kroger items and a national Costco promotion should help the fourth quarter."
+     "label": "Fix promised, not shown",
+     "text": "New plant management and advance approval of overtime are in place. Management expects 'material' margin improvement in Q4 and keeps its margin targets, citing a similar recovery after an earlier Farmingdale dip."
     },
     {
      "label": "Cash cushion, COO exit",
-     "text": "Cash is $137.4M against $4.5M of debt, after July's share sale. Interest on it helped cover an operating loss of $3.2M. The COO is retiring."
+     "text": "Cash is $137.4M with $4.5M of debt, after a July stock sale. COO Skip Tappan is retiring after the fiscal year ends. Interest income of $1.2M softened the loss."
     }
    ]
   },
   {
    "ticker": "LULU",
    "date": "2026-12-08",
-   "move_pct": -8.0,
+   "move_pct": -7.2,
    "basis": "after hours",
-   "verdict": "Lululemon's U.S. sales slump deepened and it cut its forecast again. Tariff refunds hid how weak profit was, and it will exit footwear.",
+   "verdict": "Lululemon's U.S. business keeps shrinking and it is quitting footwear. Sales guidance was cut again, and a one-time tariff refund propped up profit.",
    "takeaways": [
     {
-     "label": "U.S. demand keeps worsening",
-     "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. International held up, with revenue up 8%, but it is too small to offset the U.S."
+     "label": "U.S. demand still falling",
+     "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. International sales rose 8%, but China and the rest of the world could not offset the U.S. drop."
     },
     {
-     "label": "Forecast cut again",
-     "text": "Full-year sales are now seen down 7\u20138% (previously 5\u20137%) and EPS $9.34\u2013$9.59 (previously $9.48\u2013$9.73). Q4 revenue is guided down 14\u201317%, with softer Cyber Five trends cited."
+     "label": "Profit propped up by refund",
+     "text": "Operating margin fell to 11.4% from 17.0%, even with an $85.5 million tariff refund that added 3.6 points. Earnings per share were $1.74 versus $2.59 a year earlier."
     },
     {
-     "label": "Profit weaker than headline",
-     "text": "EPS of $1.74 includes $0.56 of tariff refunds, so about $1.18 without them. Operating margin fell to 11.4% from 17.0% as spending rose to 45.7% of sales."
+     "label": "Outlook cut again",
+     "text": "Holiday sales were softer than hoped. Fourth-quarter revenue is guided down 14\u201317%, to $3.03\u20133.13 billion. Full-year earnings guidance fell to $9.34\u20139.59 per share from $9.48\u20139.73."
     },
     {
-     "label": "Exiting footwear",
-     "text": "Lululemon will stop selling shoes in the first half of 2027, taking about $30\u201335 million of charges in Q4. It also added $1.0 billion to its share buyback."
+     "label": "Footwear exit",
+     "text": "Lululemon will stop selling shoes in the first half of 2027 to refocus on apparel. It expects $30\u201335 million of charges in the fourth quarter."
     }
    ]
   },
   {
    "ticker": "GME",
    "date": "2026-12-08",
-   "move_pct": -6.0,
+   "move_pct": -5.0,
    "basis": "after hours",
-   "verdict": "GameStop's shrinking sales are now far more profitable, as collectibles replaced video games, but a $5.3 billion eBay stake increasingly drives the headline results.",
+   "verdict": "Sales fell 9%, but operating profit nearly quadrupled as higher-margin collectibles, mainly trading cards, grew to half of sales.",
    "takeaways": [
     {
-     "label": "Record operating profit",
-     "text": "Operating income hit a third-quarter record $163.7M, up from $41.3M, on sales that fell 9.1% to $746.0M. Operating margin rose to 21.9% from 5.0%."
+     "label": "Mix shift drives profit",
+     "text": "Collectibles rose 47% to $376.6M, over half of sales, while video games fell 42.5%. Gross margin hit 45.9% versus 33.3%, and operating income was $163.7M versus $41.3M."
     },
     {
-     "label": "Collectibles over games",
-     "text": "Collectibles are now 50.5% of sales (up 47%) while video games fell to $214.3M from $372.6M. Gross margin jumped to 45.9% from 33.3%, and overhead costs fell 19%."
+     "label": "Net income fell anyway",
+     "text": "Net income dropped to $33.3M from $77.1M, mainly from a $430.5M loss on exchanging convertible notes and $130.8M of taxes. A $330.7M gain on the eBay stake offset part of it."
     },
     {
-     "label": "Headline profit misleads",
-     "text": "Net income fell to $33.3M from $77.1M. A $430.5M loss on exchanging convertible debt and a $130.8M tax bill outweighed a $330.7M eBay stock gain."
-    },
-    {
-     "label": "eBay and cash pile",
-     "text": "GameStop holds 43.4M eBay shares worth $5.3B plus $5.2B in cash and short-term securities. No outlook was given, and the release describes a stake, not a takeover."
+     "label": "eBay stake and cash",
+     "text": "GameStop holds about 9.9% of eBay (worth $5.3B) after its board rejected a $125 per share bid. Cash is $5.2B, and no binding deal is in place."
     }
    ]
   }
