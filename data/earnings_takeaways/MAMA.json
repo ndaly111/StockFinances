@@ -1,32 +1,28 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-09T13:43Z",
+ "updated": "2026-12-09T16:45Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -18.8,
-  "basis": "after hours",
-  "verdict": "A construction-driven labor overrun crushed Mama's margins into a loss; the promised Q4 rebound, with a new plant team, is now the whole story.",
+  "move_pct": -30.5,
+  "basis": "intraday",
+  "verdict": "Sales grew 14%, but a botched plant expansion cut gross margin to 15.1% from 23.6% and pushed the company to a loss.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year ago, turning a profit into a $1.4M loss. Adjusted EBITDA swung to a $0.5M loss from $3.8M profit.",
-    "sources": []
+    "text": "Gross margin fell to 15.1% from 23.6% a year ago. Overtime and temporary labor at the East Rutherford plant ran far above plan during construction without adding output."
    },
    {
-    "label": "Self-inflicted, but unproven fix",
-    "text": "Overtime and temporary labor at the East Rutherford plant ran far above plan during expansion work. Plant managers were replaced and labor spending now needs advance approval. Management expects a 'material' Q4 improvement, with no figure given.",
-    "sources": []
+    "label": "Swing to loss",
+    "text": "Net loss was $1.4M versus $0.5M profit a year ago. Adjusted EBITDA was a $0.5M loss versus $3.8M profit. Interest on the new cash softened the operating loss of $3.2M."
    },
    {
-    "label": "Growth intact, $2M slipped",
-    "text": "Revenue rose 14% to $53.9M, a slowdown from 50% a year earlier. About $2M of orders shipped in November because production lagged. Kroger and Costco promotions support Q4.",
-    "sources": []
+    "label": "Fix promised, unproven",
+    "text": "Management cites new plant management, advance approval of overtime and daily labor tracking. It expects a material margin improvement in Q4 and keeps its long-term target, after a similar Farmingdale dip recovered to 27.0%."
    },
    {
-    "label": "Cash cushion, executive exit",
-    "text": "Cash is $137.4M against $4.5M debt after a July stock sale. The Q3 loss was cushioned by $1.2M of interest income. The COO is retiring.",
-    "sources": []
+    "label": "Demand and cash intact",
+    "text": "Revenue rose to $53.9M, with about $2M of orders delayed into November. A Kroger launch and a Costco mailer run through Q4. Cash is $137.4M against $4.5M of debt. COO is retiring."
    }
   ],
   "transcript_read": false,
