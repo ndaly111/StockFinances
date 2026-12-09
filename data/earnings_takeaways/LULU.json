@@ -1,33 +1,54 @@
 {
  "ticker": "LULU",
- "updated": "2026-10-29T19:18Z",
+ "updated": "2026-12-09T01:03Z",
  "last": {
-  "date": "2026-09-03",
+  "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -17.4,
-  "basis": "close",
-  "verdict": "Another full-year forecast cut and falling U.S. sales sent the stock sharply lower.",
-  "reasons": [
+  "move_pct": -8.0,
+  "basis": "after hours",
+  "verdict": "Lululemon's U.S. sales slump deepened and it cut its forecast again. Tariff refunds hid how weak profit was, and it will exit footwear.",
+  "takeaways": [
+   {
+    "label": "U.S. demand keeps worsening",
+    "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. International held up, with revenue up 8%, but it is too small to offset the U.S."
+   },
    {
     "label": "Forecast cut again",
-    "text": "Full-year EPS guidance fell to $9.48\u2013$9.73 from $10.95\u2013$11.15; sales now seen down 5\u20137%."
+    "text": "Full-year sales are now seen down 7\u20138% (previously 5\u20137%) and EPS $9.34\u2013$9.59 (previously $9.48\u2013$9.73). Q4 revenue is guided down 14\u201317%, with softer Cyber Five trends cited."
    },
    {
-    "label": "U.S. sales sliding",
-    "text": "Americas comparable sales fell 12%, and total revenue missed expectations at about $2.42 billion."
+    "label": "Profit weaker than headline",
+    "text": "EPS of $1.74 includes $0.56 of tariff refunds, so about $1.18 without them. Operating margin fell to 11.4% from 17.0% as spending rose to 45.7% of sales."
    },
    {
-    "label": "Earnings flattered by refund",
-    "text": "$2.92 EPS included $0.86 of tariff refunds; Q3 sales are guided down 10\u201311%."
+    "label": "Exiting footwear",
+    "text": "Lululemon will stop selling shoes in the first half of 2027, taking about $30\u201335 million of charges in Q4. It also added $1.0 billion to its share buyback."
    }
   ],
+  "transcript_read": false,
   "sources": [
-   "https://www.tikr.com/blog/lululemon-stock-crashed-17-on-friday-the-guidance-cut-was-the-real-story",
-   "https://www.xtb.com/int/market-analysis/news-and-research/lululemon-athletica-slumps-14-after-earnings-amid-weak-north-america-sales",
-   "https://fashionunited.uk/news/business/lululemon-ceo-calvin-mcdonald-to-step-down-amid-u-s-challenges/2025121285318",
-   "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000126/lulu-20260802xex991.htm"
+   "https://www.sec.gov/Archives/edgar/data/1397187/000139718726000149/lulu-20261101xex991.htm"
   ]
  },
- "story": "Lululemon has slid from growth to shrinking sales, with U.S. demand weak and market share lost to rivals. Its CEO left in December, and the June report brought a first big guidance cut and a 12\u201314% drop. September's second cut hit harder.",
- "history": []
+ "history": [
+  {
+   "date": "2026-09-03",
+   "move_pct": -17.4,
+   "verdict": "Another full-year forecast cut and falling U.S. sales sent the stock sharply lower.",
+   "reasons": [
+    {
+     "label": "Forecast cut again",
+     "text": "Full-year EPS guidance fell to $9.48\u2013$9.73 from $10.95\u2013$11.15; sales now seen down 5\u20137%."
+    },
+    {
+     "label": "U.S. sales sliding",
+     "text": "Americas comparable sales fell 12%, and total revenue missed expectations at about $2.42 billion."
+    },
+    {
+     "label": "Earnings flattered by refund",
+     "text": "$2.92 EPS included $0.86 of tariff refunds; Q3 sales are guided down 10\u201311%."
+    }
+   ]
+  }
+ ]
 }

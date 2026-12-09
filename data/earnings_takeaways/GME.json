@@ -1,31 +1,56 @@
 {
  "ticker": "GME",
- "updated": "2026-10-29T19:07Z",
+ "updated": "2026-12-09T01:02Z",
  "last": {
-  "date": "2026-09-08",
-  "timing": "pre",
-  "move_pct": -1.4,
-  "basis": "close",
-  "verdict": "Shrinking sales outweighed higher profit and a raised outlook, so shares slipped slightly.",
-  "reasons": [
+  "date": "2026-12-08",
+  "timing": "post",
+  "move_pct": -6.0,
+  "basis": "after hours",
+  "verdict": "GameStop's shrinking sales are now far more profitable, as collectibles replaced video games, but a $5.3 billion eBay stake increasingly drives the headline results.",
+  "takeaways": [
    {
-    "label": "Sales fell sharply",
-    "text": "Revenue dropped to $790.2M from $972.2M, hurt by last year's Switch 2 launch and store closures."
+    "label": "Record operating profit",
+    "text": "Operating income hit a third-quarter record $163.7M, up from $41.3M, on sales that fell 9.1% to $746.0M. Operating margin rose to 21.9% from 5.0%."
    },
    {
-    "label": "Profit jumped",
-    "text": "Net income rose to $298.7M from $168.6M; adjusted EPS of $0.27 matched expectations."
+    "label": "Collectibles over games",
+    "text": "Collectibles are now 50.5% of sales (up 47%) while video games fell to $214.3M from $372.6M. Gross margin jumped to 45.9% from 33.3%, and overhead costs fell 19%."
    },
    {
-    "label": "Outlook nudged up",
-    "text": "Full-year adjusted EBITDA forecast raised to over $650M from over $600M."
+    "label": "Headline profit misleads",
+    "text": "Net income fell to $33.3M from $77.1M. A $430.5M loss on exchanging convertible debt and a $130.8M tax bill outweighed a $330.7M eBay stock gain."
+   },
+   {
+    "label": "eBay and cash pile",
+    "text": "GameStop holds 43.4M eBay shares worth $5.3B plus $5.2B in cash and short-term securities. No outlook was given, and the release describes a stake, not a takeover."
    }
   ],
+  "transcript_read": false,
   "sources": [
-   "https://247wallst.com/investing/2026/09/08/gamestops-next-big-move-could-matter-more-than-its-earnings/",
-   "https://goldesel.de/aktien/news/gamestop-ceo-ryan-cohen-kauft-1-million-aktien-fur-204-mio-us-dollar"
+   "https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000074/a991-fy26q3earningsrelease.htm",
+   "https://wtop.com/national/2026/12/gamestop-fiscal-q3-earnings-snapshot",
+   "https://www.gurufocus.com/news/9245865/gamestop-gme-q3-fy2026-earnings-eps-006-misses-022-estimate-revenue-7460m-misses-77162m-estimate"
   ]
  },
- "story": "Recent reports have beaten estimates, with Q1 sales up 14% to $835.3M, wider margins and a $2B buyback. Yet the average first-day reaction has been about -1%. Investors keep watching the proposed eBay acquisition more than the quarterly numbers.",
- "history": []
+ "history": [
+  {
+   "date": "2026-09-08",
+   "move_pct": -1.4,
+   "verdict": "Shrinking sales outweighed higher profit and a raised outlook, so shares slipped slightly.",
+   "reasons": [
+    {
+     "label": "Sales fell sharply",
+     "text": "Revenue dropped to $790.2M from $972.2M, hurt by last year's Switch 2 launch and store closures."
+    },
+    {
+     "label": "Profit jumped",
+     "text": "Net income rose to $298.7M from $168.6M; adjusted EPS of $0.27 matched expectations."
+    },
+    {
+     "label": "Outlook nudged up",
+     "text": "Full-year adjusted EBITDA forecast raised to over $650M from over $600M."
+    }
+   ]
+  }
+ ]
 }
