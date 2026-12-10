@@ -1,33 +1,36 @@
 {
  "ticker": "GME",
- "updated": "2026-12-10T05:35Z",
+ "updated": "2026-12-10T09:34Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -0.3,
   "basis": "close",
-  "verdict": "GameStop's core business hit a record operating profit on collectibles, even as sales fell; its large eBay stake and cash now dominate the story.",
+  "verdict": "Sales fell 9% to $746M, but cost cuts and a richer product mix lifted operating profit fourfold to a third-quarter record of $163.7M.",
   "takeaways": [
    {
-    "label": "Record operating profit",
-    "text": "Operating income hit a third-quarter record of $163.7M, up from $41.3M a year earlier, even though net sales fell 9.1% to $746.0M."
+    "label": "Profit surge, sales shrink",
+    "text": "Operating income rose to $163.7M from $41.3M as gross margin jumped to 45.9% from 33.3% and overhead fell 19%. Revenue missed estimates of about $811M."
    },
    {
     "label": "Collectibles now the core",
-    "text": "Collectibles sales rose 47% to $376.6M, just over half of revenue. Store closures and the sale of the French business drove the overall sales decline."
+    "text": "Collectibles sales rose 47% to $376.6M, over half of all sales. Video games fell about 42% to $214.3M and pre-owned fell about 19%."
    },
    {
-    "label": "Net income masked by deal items",
-    "text": "Reported net income fell to $33.3M from $77.1M after a $430.5M loss on a convertible note exchange. Adjusted net income rose to $175.3M."
+    "label": "Shrinking footprint",
+    "text": "Sales fell on store closures and the sale of the French business, so Europe went to zero. U.S. sales still grew 3.7% to $639.6M."
    },
    {
-    "label": "Cash and eBay stake",
-    "text": "GameStop held $5.2B in cash and short-term securities plus eBay stock worth $5.3B at quarter end, a large cushion relative to its operations."
+    "label": "Balance sheet bets",
+    "text": "About $5.2B in cash plus a $5.3B eBay stake. A $430.5M loss on a convertible-debt exchange cut net income to $33.3M, and no outlook was given."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000074/a991-fy26q3earningsrelease.htm"
+   "https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000074/a991-fy26q3earningsrelease.htm",
+   "https://ca.investing.com/news/earnings/gamestop-stock-slips-on-revenue-miss-despite-record-q3-operating-income-5002810",
+   "https://www.nasdaq.com/articles/gamestop-corp-reports-third-quarter-2026-operating-income-1637-million",
+   "https://www.gurufocus.com/news/9245865/gamestop-gme-q3-fy2026-earnings-eps-006-misses-022-estimate-revenue-7460m-misses-77162m-estimate"
   ]
  },
  "history": [
