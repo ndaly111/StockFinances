@@ -1,34 +1,33 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-10T01:08Z",
+ "updated": "2026-12-10T05:36Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -24.4,
-  "basis": "after hours",
-  "verdict": "Sales grew 14% but gross margin collapsed to 15.1% from 23.6% on overtime and labor waste, so the Q4 recovery promise decides the stock.",
+  "move_pct": -23.8,
+  "basis": "close",
+  "verdict": "Sales grew 14%, but gross margin fell to 15.1% because of plant labor overruns. Management promises a rebound next quarter, with no figure given.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year ago. Gross profit dropped 27% to $8.2M on higher sales, turning a profit into a $1.4M net loss."
+    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M on 14% higher sales, turning a $0.5M profit into a $1.4M loss."
    },
    {
     "label": "Self-inflicted, fixable?",
-    "text": "Management blames overtime and temporary labor at East Rutherford during plant expansion that produced too little output. It has replaced plant management and now approves overtime in advance. It expects a material Q4 margin rebound and kept long-term margin targets."
+    "text": "Management blames overtime and temporary labor at East Rutherford during construction that added freezer and cooler space. It has replaced plant managers and now approves all overtime in advance. It cites a similar fix two years ago."
    },
    {
-    "label": "Demand still healthy",
-    "text": "Revenue rose 14% to $53.9M, and about $2M of orders slipped into November because of production delays. New placements include Kroger and a Costco mailer running through Q4."
+    "label": "Recovery unquantified",
+    "text": "Management expects a \"material\" Q4 margin improvement and keeps its long-term margin target, but gave no Q4 number. About $2M of orders slipped from Q3 into November."
    },
    {
     "label": "Cash cushion, COO exit",
-    "text": "Cash is $137.4M against $4.5M debt after July's stock sale, but the Chief Operating Officer is retiring, with a handoff through the second quarter."
+    "text": "Cash is $137.4M against $4.5M of debt, and interest on it padded pre-tax results by about $1.2M. The chief operating officer is retiring, which adds leadership change mid-fix."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm",
-   "https://finviz.com/news/428720/mamas-creations-must-prove-its-margin-turn-is-real-as-stock-slides-toward-lows"
+   "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm"
   ]
  },
  "history": [
