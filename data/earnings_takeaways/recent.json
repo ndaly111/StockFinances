@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T05:37Z",
+ "updated": "2026-12-10T09:36Z",
  "reports": [
   {
    "ticker": "AVGO",
@@ -56,23 +56,23 @@
    "date": "2026-12-08",
    "move_pct": -23.8,
    "basis": "close",
-   "verdict": "Sales grew 14%, but gross margin fell to 15.1% because of plant labor overruns. Management promises a rebound next quarter, with no figure given.",
+   "verdict": "Mama's Creations grew sales 14% but gross margin collapsed to 15.1% on labor overruns, leaving a loss until a promised fourth-quarter fix.",
    "takeaways": [
     {
      "label": "Margin collapse",
-     "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M on 14% higher sales, turning a $0.5M profit into a $1.4M loss."
+     "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M even though revenue rose 14% to $53.9M. The adjusted EBITDA loss was $0.5M."
     },
     {
-     "label": "Self-inflicted, fixable?",
-     "text": "Management blames overtime and temporary labor at East Rutherford during construction that added freezer and cooler space. It has replaced plant managers and now approves all overtime in advance. It cites a similar fix two years ago."
+     "label": "Self-inflicted, fix promised",
+     "text": "Management blamed overtime and temporary labor during plant construction, mostly at East Rutherford. It replaced plant management and promises a 'material' fourth-quarter margin gain. Its long-term margin target is unchanged, with no number given."
     },
     {
-     "label": "Recovery unquantified",
-     "text": "Management expects a \"material\" Q4 margin improvement and keeps its long-term margin target, but gave no Q4 number. About $2M of orders slipped from Q3 into November."
+     "label": "Loss masked by interest",
+     "text": "The operating loss was $3.2M. Interest on the $137.4M cash pile from July's stock sale added $1.2M, and a tax benefit trimmed the net loss to $1.4M."
     },
     {
-     "label": "Cash cushion, COO exit",
-     "text": "Cash is $137.4M against $4.5M of debt, and interest on it padded pre-tax results by about $1.2M. The chief operating officer is retiring, which adds leadership change mid-fix."
+     "label": "Growth and leadership",
+     "text": "About $2M of orders slipped into November because production was delayed. Kroger and a Costco-wide promotion support Q4 sales. The COO is retiring at fiscal year-end."
     }
    ]
   },
@@ -81,23 +81,23 @@
    "date": "2026-12-08",
    "move_pct": 3.7,
    "basis": "close",
-   "verdict": "Lululemon's U.S. sales are still falling fast, the full-year forecast was cut again, and the company is quitting footwear after another weak quarter.",
+   "verdict": "Lululemon's U.S. business keeps shrinking, so it is quitting footwear and cutting its outlook again, with tariff refunds propping up profit.",
    "takeaways": [
     {
-     "label": "U.S. demand keeps sliding",
-     "text": "Comparable sales fell 13% and fell 19% in the Americas. Management blamed softer sales over the Cyber Five shopping stretch, and fourth-quarter revenue is guided down 14% to 17%."
+     "label": "U.S. demand still falling",
+     "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. International held up better, with revenue up 8% (3% excluding currency)."
     },
     {
-     "label": "Profit is worse than it looks",
-     "text": "EPS of $1.74 included $0.56 of tariff refunds, so it was about $1.18 without them, against $2.59 a year ago. Operating margin fell to 11.4% from 17.0%."
+     "label": "Profit flattered by refunds",
+     "text": "EPS of $1.74 includes $0.56 from tariff refunds, so underlying EPS was about $1.18, versus $2.59 a year earlier. Operating margin fell to 11.4% from 17.0%."
     },
     {
      "label": "Outlook cut again",
-     "text": "Full-year revenue is now seen down 7% to 8%, versus 5% to 7% before. EPS guidance is $9.34\u2013$9.59, down from $9.48\u2013$9.73 and including $1.43 of tariff refunds."
+     "text": "Full-year EPS guidance is now $9.34\u2013$9.59, down from $9.48\u2013$9.73, and sales are seen down 7\u20138%. Q4 revenue is guided down 14\u201317%, blamed on soft Cyber Five sales."
     },
     {
-     "label": "Footwear exit",
-     "text": "Lululemon will stop selling shoes in the first half of 2027, with about $30\u201335 million of charges in the fourth quarter. It also added $1 billion to its buyback."
+     "label": "Exiting footwear",
+     "text": "Lululemon will stop selling shoes in the first half of 2027, taking about $30\u201335 million of charges in Q4. It also added $1 billion to its buyback."
     }
    ]
   },
@@ -106,23 +106,23 @@
    "date": "2026-12-08",
    "move_pct": -0.3,
    "basis": "close",
-   "verdict": "GameStop's core business hit a record operating profit on collectibles, even as sales fell; its large eBay stake and cash now dominate the story.",
+   "verdict": "Sales fell 9% to $746M, but cost cuts and a richer product mix lifted operating profit fourfold to a third-quarter record of $163.7M.",
    "takeaways": [
     {
-     "label": "Record operating profit",
-     "text": "Operating income hit a third-quarter record of $163.7M, up from $41.3M a year earlier, even though net sales fell 9.1% to $746.0M."
+     "label": "Profit surge, sales shrink",
+     "text": "Operating income rose to $163.7M from $41.3M as gross margin jumped to 45.9% from 33.3% and overhead fell 19%. Revenue missed estimates of about $811M."
     },
     {
      "label": "Collectibles now the core",
-     "text": "Collectibles sales rose 47% to $376.6M, just over half of revenue. Store closures and the sale of the French business drove the overall sales decline."
+     "text": "Collectibles sales rose 47% to $376.6M, over half of all sales. Video games fell about 42% to $214.3M and pre-owned fell about 19%."
     },
     {
-     "label": "Net income masked by deal items",
-     "text": "Reported net income fell to $33.3M from $77.1M after a $430.5M loss on a convertible note exchange. Adjusted net income rose to $175.3M."
+     "label": "Shrinking footprint",
+     "text": "Sales fell on store closures and the sale of the French business, so Europe went to zero. U.S. sales still grew 3.7% to $639.6M."
     },
     {
-     "label": "Cash and eBay stake",
-     "text": "GameStop held $5.2B in cash and short-term securities plus eBay stock worth $5.3B at quarter end, a large cushion relative to its operations."
+     "label": "Balance sheet bets",
+     "text": "About $5.2B in cash plus a $5.3B eBay stake. A $430.5M loss on a convertible-debt exchange cut net income to $33.3M, and no outlook was given."
     }
    ]
   }

@@ -1,28 +1,28 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-10T05:36Z",
+ "updated": "2026-12-10T09:35Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -23.8,
   "basis": "close",
-  "verdict": "Sales grew 14%, but gross margin fell to 15.1% because of plant labor overruns. Management promises a rebound next quarter, with no figure given.",
+  "verdict": "Mama's Creations grew sales 14% but gross margin collapsed to 15.1% on labor overruns, leaving a loss until a promised fourth-quarter fix.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M on 14% higher sales, turning a $0.5M profit into a $1.4M loss."
+    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M even though revenue rose 14% to $53.9M. The adjusted EBITDA loss was $0.5M."
    },
    {
-    "label": "Self-inflicted, fixable?",
-    "text": "Management blames overtime and temporary labor at East Rutherford during construction that added freezer and cooler space. It has replaced plant managers and now approves all overtime in advance. It cites a similar fix two years ago."
+    "label": "Self-inflicted, fix promised",
+    "text": "Management blamed overtime and temporary labor during plant construction, mostly at East Rutherford. It replaced plant management and promises a 'material' fourth-quarter margin gain. Its long-term margin target is unchanged, with no number given."
    },
    {
-    "label": "Recovery unquantified",
-    "text": "Management expects a \"material\" Q4 margin improvement and keeps its long-term margin target, but gave no Q4 number. About $2M of orders slipped from Q3 into November."
+    "label": "Loss masked by interest",
+    "text": "The operating loss was $3.2M. Interest on the $137.4M cash pile from July's stock sale added $1.2M, and a tax benefit trimmed the net loss to $1.4M."
    },
    {
-    "label": "Cash cushion, COO exit",
-    "text": "Cash is $137.4M against $4.5M of debt, and interest on it padded pre-tax results by about $1.2M. The chief operating officer is retiring, which adds leadership change mid-fix."
+    "label": "Growth and leadership",
+    "text": "About $2M of orders slipped into November because production was delayed. Kroger and a Costco-wide promotion support Q4 sales. The COO is retiring at fiscal year-end."
    }
   ],
   "transcript_read": false,
