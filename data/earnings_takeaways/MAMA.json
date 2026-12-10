@@ -1,33 +1,34 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-09T05:34Z",
+ "updated": "2026-12-10T01:08Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -17.2,
+  "move_pct": -24.4,
   "basis": "after hours",
-  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on overspending at one plant. Management promises a Q4 fix, unproven.",
+  "verdict": "Sales grew 14% but gross margin collapsed to 15.1% from 23.6% on overtime and labor waste, so the Q4 recovery promise decides the stock.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year earlier, turning a $0.5M profit into a $1.4M loss. Adjusted EBITDA swung from +$3.8M to -$0.5M."
+    "text": "Gross margin fell to 15.1% from 23.6% a year ago. Gross profit dropped 27% to $8.2M on higher sales, turning a profit into a $1.4M net loss."
    },
    {
-    "label": "Plant labor overspending",
-    "text": "Temporary labor and overtime at East Rutherford ran far above plan during construction without producing more output. About $2M of orders slipped into November."
+    "label": "Self-inflicted, fixable?",
+    "text": "Management blames overtime and temporary labor at East Rutherford during plant expansion that produced too little output. It has replaced plant management and now approves overtime in advance. It expects a material Q4 margin rebound and kept long-term margin targets."
    },
    {
-    "label": "Fix promised, not shown",
-    "text": "New plant management and advance approval of overtime are in place. Management expects 'material' margin improvement in Q4 and keeps its margin targets, citing a similar recovery after an earlier Farmingdale dip."
+    "label": "Demand still healthy",
+    "text": "Revenue rose 14% to $53.9M, and about $2M of orders slipped into November because of production delays. New placements include Kroger and a Costco mailer running through Q4."
    },
    {
     "label": "Cash cushion, COO exit",
-    "text": "Cash is $137.4M with $4.5M of debt, after a July stock sale. COO Skip Tappan is retiring after the fiscal year ends. Interest income of $1.2M softened the loss."
+    "text": "Cash is $137.4M against $4.5M debt after July's stock sale, but the Chief Operating Officer is retiring, with a handoff through the second quarter."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm"
+   "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm",
+   "https://finviz.com/news/428720/mamas-creations-must-prove-its-margin-turn-is-real-as-stock-slides-toward-lows"
   ]
  },
  "history": [
