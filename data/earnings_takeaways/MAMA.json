@@ -1,33 +1,34 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-09T21:18Z",
+ "updated": "2026-12-10T01:08Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -23.8,
-  "basis": "close",
-  "verdict": "Sales grew 14%, but a botched factory labor and construction period cut gross margin to 15.1%, so the quarter now hinges on a promised fourth-quarter rebound.",
+  "move_pct": -24.4,
+  "basis": "after hours",
+  "verdict": "Sales grew 14% but gross margin collapsed to 15.1% from 23.6% on overtime and labor waste, so the Q4 recovery promise decides the stock.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year earlier, so gross profit dropped 27% to $8.2M on 14% higher sales. Adjusted EBITDA was a $0.5M loss versus $3.8M profit."
+    "text": "Gross margin fell to 15.1% from 23.6% a year ago. Gross profit dropped 27% to $8.2M on higher sales, turning a profit into a $1.4M net loss."
    },
    {
-    "label": "Self-inflicted, claimed fixable",
-    "text": "Overtime and temporary labor at East Rutherford ran far above plan during construction without matching output. Management changed plant leadership, added daily labor tracking, expects a material Q4 margin gain, and keeps its margin target."
+    "label": "Self-inflicted, fixable?",
+    "text": "Management blames overtime and temporary labor at East Rutherford during plant expansion that produced too little output. It has replaced plant management and now approves overtime in advance. It expects a material Q4 margin rebound and kept long-term margin targets."
    },
    {
-    "label": "Loss hides a worse core",
-    "text": "The $1.4M net loss was cushioned by $1.2M of interest income on the new cash pile and a tax benefit. The operating loss was $3.2M, versus a $0.8M profit last year."
+    "label": "Demand still healthy",
+    "text": "Revenue rose 14% to $53.9M, and about $2M of orders slipped into November because of production delays. New placements include Kroger and a Costco mailer running through Q4."
    },
    {
-    "label": "Demand and cash intact",
-    "text": "About $2M of orders slipped into November, and a Costco mailer, a first Kroger banner launch and other placements are underway. Cash is $137.4M against $4.5M of debt. The COO is retiring."
+    "label": "Cash cushion, COO exit",
+    "text": "Cash is $137.4M against $4.5M debt after July's stock sale, but the Chief Operating Officer is retiring, with a handoff through the second quarter."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm"
+   "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm",
+   "https://finviz.com/news/428720/mamas-creations-must-prove-its-margin-turn-is-real-as-stock-slides-toward-lows"
   ]
  },
  "history": [

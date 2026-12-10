@@ -1,33 +1,33 @@
 {
  "ticker": "GME",
- "updated": "2026-12-09T21:17Z",
+ "updated": "2026-12-10T01:06Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
-  "move_pct": -0.3,
-  "basis": "close",
-  "verdict": "GameStop's record operating profit came from collectibles and cost cuts, but sales fell 9.1% and large one-time eBay and debt items distort net income.",
+  "move_pct": -0.7,
+  "basis": "after hours",
+  "verdict": "GameStop's store business keeps shrinking, but record operating profit and a roughly $5.3 billion eBay stake now drive the story and its risks.",
   "takeaways": [
    {
-    "label": "Profit surged on margins",
-    "text": "Operating income hit a third-quarter record $163.7M, up from $41.3M. Gross margin rose to 45.9% from 33.3%, and overhead costs fell 19%."
+    "label": "Core profit up, sales down",
+    "text": "Sales fell 9.1% to $746.0M after store closures and the sale of the French business. Operating income hit a third-quarter record $163.7M, about four times last year's $41.3M."
    },
    {
-    "label": "Collectibles now half of sales",
-    "text": "Collectibles sales jumped 47% to $376.6M, over half of revenue. Video game sales fell to $214.3M from $372.6M, so the business keeps shifting away from games."
+    "label": "Collectibles now the majority",
+    "text": "Collectibles sales rose 47% and now make up more than half of revenue, so the company increasingly depends on trading cards and similar items rather than video games."
    },
    {
-    "label": "Sales shrinking",
-    "text": "Revenue fell 9.1% to $746.0M, mainly from store closures and the sale of the French business. U.S. sales still grew 3.7% to $639.6M."
+    "label": "eBay bet swings results",
+    "text": "Net income fell to $33.3M from $77.1M. A $330.7M unrealized eBay gain was more than offset by a $430.5M loss on a convertible note exchange, plus higher taxes."
    },
    {
-    "label": "Net income masked by one-offs",
-    "text": "Net income fell to $33.3M from $77.1M. A $430.5M loss on a convertible note exchange and $130.8M of taxes offset a $330.7M eBay stock gain. Adjusted EPS rose to $0.30."
+    "label": "Investment-company risk",
+    "text": "The 43.4M eBay shares, worth about $5.3B, push investments past 40% of assets. GameStop says it is not an investment company, but admits the SEC may disagree."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/0001326380/000132638026000074/a991-fy26q3earningsrelease.htm"
+   "https://fool.com/investing/2026/12/08/gamestop-s-ebay-bet-got-so-big-it-could-be-treated-like-an-investment-fund-should-shareholders-worry"
   ]
  },
  "history": [

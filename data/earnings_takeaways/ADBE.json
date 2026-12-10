@@ -1,36 +1,33 @@
 {
  "ticker": "ADBE",
- "updated": "2026-12-09T21:15Z",
+ "updated": "2026-12-10T01:02Z",
  "last": {
   "date": "2026-12-09",
   "timing": "post",
-  "move_pct": -6.9,
+  "move_pct": -9.1,
   "basis": "after hours",
-  "verdict": "Adobe beat Q4 targets, but its 2027 forecast shows growth slowing sharply, with ending annual recurring revenue up only about 3% and its core Creativity business flat.",
+  "verdict": "Adobe beat in Q4, but guided FY27 growth sharply lower: Creativity, its core business, is expected to stall and ARR growth to fall to about 3%.",
   "takeaways": [
    {
     "label": "Growth slows sharply",
-    "text": "Adobe expects 2027 revenue of $27.9\u201328.1B, about 5% growth including a $520M extra week, versus roughly $29.0B analysts expected before the report. Recurring revenue is guided up only 3%, from 9.5%."
+    "text": "FY27 revenue target is $27.9\u201328.1B, about 5% growth, and roughly 3% without the extra week worth $520M. Ending ARR is guided to rise only ~3%, versus 9.5% in FY26."
    },
    {
     "label": "Core Creativity stalls",
-    "text": "Creativity, Adobe's largest segment at $3.01B in Q4 (up 6%), is guided to roughly flat revenue in 2027. Productivity should grow high single digits and the enterprise marketing business (CXO) low double digits."
+    "text": "Creativity, the biggest segment at $11.89B, grew 6% in Q4 but is guided relatively flat for FY27. Productivity is guided to high single digits, CXO to low double digits."
+   },
+   {
+    "label": "Solid Q4 finish",
+    "text": "Q4 revenue rose 11% to $6.87B and non-GAAP EPS was $6.38. FY26 operating cash flow was a record $10.45B, with about $11B targeted for FY27."
    },
    {
     "label": "AI revenue still small",
-    "text": "AI-first revenue more than tripled to over $450M in FY26, but that is under 2% of the $26.64B total. It is not yet offsetting the Creativity slowdown."
-   },
-   {
-    "label": "Q4 solid, profits strong",
-    "text": "Q4 revenue of $6.87B and earnings of $6.38 a share beat Adobe's own targets ($6.80\u20136.85B and $6.30\u20136.35). 2027 cash flow is targeted near $11B, up from $10.45B."
+    "text": "AI-first revenue more than tripled to over $450M, against $26.64B in total FY26 revenue. FY27 margin is guided flat at about 45% as Adobe invests in AI."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
-   "https://finance.yahoo.com/markets/stocks/articles/price-prediction-adobe-price-target-173321520.html",
-   "https://ca.finance.yahoo.com/news/adobe-faces-cautious-2027-outlook-181500722.html",
-   "https://www.stocktitan.net/news/ADBE/adobe-closes-fy26-with-record-revenue-and-operating-cash-zrmileilfxql.html"
+   "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
   ]
  },
  "history": [
