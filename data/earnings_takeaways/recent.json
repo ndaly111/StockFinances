@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10T13:44Z",
+ "updated": "2026-12-10T16:46Z",
  "reports": [
   {
    "ticker": "AVGO",
@@ -56,23 +56,23 @@
    "date": "2026-12-08",
    "move_pct": -23.8,
    "basis": "close",
-   "verdict": "Growth held up, but a plant labor blunder cut gross margin to 15.1%, so the quarter lost money; management promises a fast fix.",
+   "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% on a labor overrun, so Q4 must show the promised sharp recovery.",
    "takeaways": [
     {
      "label": "Margin collapse",
-     "text": "Gross margin fell to 15.1% from 23.6% a year ago, turning adjusted EBITDA into a $0.5M loss versus $3.8M profit. Overtime and temporary labor at East Rutherford didn't raise output."
+     "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M on higher sales, and adjusted EBITDA swung to a $0.5M loss from $3.8M profit."
     },
     {
-     "label": "Recovery promise",
-     "text": "Management cites a similar construction hit two years ago that reversed the next quarter, and expects 'material' margin improvement in Q4. The long-term margin target is unchanged, but no number was given."
+     "label": "Self-inflicted cause",
+     "text": "Temporary labor and overtime at the East Rutherford plant ran far above plan during construction without producing more output. A further $2M of orders shipped late, in November. The company has changed plant management and added daily labor tracking."
     },
     {
-     "label": "Demand still healthy",
-     "text": "Revenue rose 14% to $53.9M, and another $2M of orders slipped into November because production lagged. New Kroger stores and a Costco mailer across all eight regions support Q4 sales."
+     "label": "Recovery promised, unquantified",
+     "text": "Management expects a material margin improvement in Q4 and says its long-term margin targets are unchanged, but gave no number. It cites a prior plant-construction dip that recovered the next quarter."
     },
     {
-     "label": "Cash and leadership",
-     "text": "Cash is $137.4M against $4.5M debt after July's stock sale. Interest on that cash narrowed the net loss to $1.4M; the operating loss was $3.2M. The COO is retiring."
+     "label": "Demand and cash intact",
+     "text": "Revenue growth continues, with new Kroger and Costco-wide promotions underway. Cash is $137.4M against $4.5M of debt. The COO is also retiring."
     }
    ]
   },
@@ -81,23 +81,24 @@
    "date": "2026-12-08",
    "move_pct": 3.7,
    "basis": "close",
-   "verdict": "Lululemon's U.S. business is still shrinking fast, forcing another forecast cut and an exit from footwear, with tariff refunds hiding the damage.",
+   "verdict": "Lululemon is quitting footwear, and U.S. sales are sliding faster than expected. Its full-year profit guidance holds up only because of tariff refunds.",
    "takeaways": [
     {
-     "label": "U.S. slump deepens",
-     "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. International comparable sales were flat, so the problem is concentrated in North America."
+     "label": "U.S. demand keeps worsening",
+     "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. The CFO said the holiday season \"has not started as expected,\" with U.S. sales softer than planned.",
+     "": ""
     },
     {
-     "label": "Profit weaker than it looks",
-     "text": "EPS of $1.74 includes $0.56 from tariff refunds; without them it was about $1.18, versus $2.59 a year earlier. Operating margin fell to 11.4% from 17.0%."
+     "label": "Holiday outlook cut hard",
+     "text": "Fourth-quarter revenue is guided down 14\u201317%, worse than the roughly 10.7% decline analysts expected. Full-year sales are now seen down 7\u20138%, versus 5\u20137% in September."
     },
     {
-     "label": "Outlook cut again",
-     "text": "Full-year EPS is now guided to $9.34\u2013$9.59, down from $9.48\u2013$9.73, and sales to fall 7\u20138%. Q4 revenue is guided down 14\u201317%, citing softer Cyber Five sales."
+     "label": "Profit propped by refunds",
+     "text": "Third-quarter EPS of $1.74 includes $0.56 from tariff refunds. Without them, profit would have been far lower. Selling and admin costs rose to 45.7% of sales from 38.5%, so operating margin fell to 11.4%."
     },
     {
      "label": "Footwear exit",
-     "text": "The company will stop selling shoes in the first half of 2027, taking about $30\u201335 million in charges in Q4. It also added $1 billion to its buyback."
+     "text": "The company will stop selling footwear in the first half of 2027, with $30\u201335 million of charges in the fourth quarter. The new CEO said it \"let our assortment get too broad.\""
     }
    ]
   },
@@ -106,35 +107,23 @@
    "date": "2026-12-08",
    "move_pct": -0.3,
    "basis": "close",
-   "verdict": "GameStop posted record third-quarter operating profit even as sales shrank, but its earnings now swing on one-off investment gains and losses.",
+   "verdict": "GameStop posted record operating profit as collectibles overtook video games, but sales shrank and one-off charges cut reported net income.",
    "takeaways": [
     {
-     "label": "Core profit surged",
-     "text": "Operating income hit a third-quarter record $163.7M, up from $41.3M a year earlier, even though sales fell 9.1% to $746.0M, below analyst estimates.",
-     "sources": [
-      "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx"
-     ]
+     "label": "Record profit, fatter margins",
+     "text": "Operating income hit a third-quarter record $163.7M, up from $41.3M. Gross margin rose to 45.9% from 33.3%, and overhead costs fell 19%."
     },
     {
-     "label": "Smaller, U.S.-focused",
-     "text": "The sales drop came from planned store closures and the sale of the French business. European sales went to zero from $93.8M, while U.S. sales rose 3.7% to $639.6M.",
-     "sources": [
-      "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx"
-     ]
+     "label": "Collectibles now the core",
+     "text": "Collectibles sales jumped 47% to $376.6M, just over half of revenue. Video games fell about 43% to $214.3M, and used and refurbished items fell 19%."
     },
     {
-     "label": "Headline profit distorted",
-     "text": "Net income fell to $33.3M ($0.06 a share) from $77.1M. A $430.5M loss on a convertible note exchange outweighed a $330.7M gain on eBay shares. Adjusted net income rose to $175.3M.",
-     "sources": [
-      "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx"
-     ]
+     "label": "Sales still shrinking",
+     "text": "Sales fell 9.1% to $746.0M on store closures and the sale of the French business. U.S. sales grew 3.7% to $639.6M."
     },
     {
-     "label": "Huge cash and eBay pile",
-     "text": "GameStop ended the quarter with $5.2B in cash and short-term securities, plus 43.4M eBay shares worth $5.3B. Its balance sheet now outweighs its store business.",
-     "sources": [
-      "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx"
-     ]
+     "label": "Reported profit hit by charges",
+     "text": "Net income fell to $33.3M from $77.1M after a $430.5M loss on a debt swap, partly offset by a $330.7M eBay share gain. No outlook was given."
     }
    ]
   }

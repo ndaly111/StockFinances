@@ -1,33 +1,34 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-10T13:44Z",
+ "updated": "2026-12-10T16:45Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -23.8,
   "basis": "close",
-  "verdict": "Growth held up, but a plant labor blunder cut gross margin to 15.1%, so the quarter lost money; management promises a fast fix.",
+  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% on a labor overrun, so Q4 must show the promised sharp recovery.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year ago, turning adjusted EBITDA into a $0.5M loss versus $3.8M profit. Overtime and temporary labor at East Rutherford didn't raise output."
+    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M on higher sales, and adjusted EBITDA swung to a $0.5M loss from $3.8M profit."
    },
    {
-    "label": "Recovery promise",
-    "text": "Management cites a similar construction hit two years ago that reversed the next quarter, and expects 'material' margin improvement in Q4. The long-term margin target is unchanged, but no number was given."
+    "label": "Self-inflicted cause",
+    "text": "Temporary labor and overtime at the East Rutherford plant ran far above plan during construction without producing more output. A further $2M of orders shipped late, in November. The company has changed plant management and added daily labor tracking."
    },
    {
-    "label": "Demand still healthy",
-    "text": "Revenue rose 14% to $53.9M, and another $2M of orders slipped into November because production lagged. New Kroger stores and a Costco mailer across all eight regions support Q4 sales."
+    "label": "Recovery promised, unquantified",
+    "text": "Management expects a material margin improvement in Q4 and says its long-term margin targets are unchanged, but gave no number. It cites a prior plant-construction dip that recovered the next quarter."
    },
    {
-    "label": "Cash and leadership",
-    "text": "Cash is $137.4M against $4.5M debt after July's stock sale. Interest on that cash narrowed the net loss to $1.4M; the operating loss was $3.2M. The COO is retiring."
+    "label": "Demand and cash intact",
+    "text": "Revenue growth continues, with new Kroger and Costco-wide promotions underway. Cash is $137.4M against $4.5M of debt. The COO is also retiring."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm"
+   "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm",
+   "https://www.panabee.com/news/mama-s-creations-earnings-q3-2027"
   ]
  },
  "history": [
