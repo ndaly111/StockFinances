@@ -1,28 +1,28 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-10T16:45Z",
+ "updated": "2026-12-10T21:19Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -23.8,
   "basis": "close",
-  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% on a labor overrun, so Q4 must show the promised sharp recovery.",
+  "verdict": "Plant labor overruns cut gross margin to 15.1% and swung the quarter to a loss; management promises a sharp Q4 rebound, but this is unproven.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M on higher sales, and adjusted EBITDA swung to a $0.5M loss from $3.8M profit."
+    "text": "Gross margin fell to 15.1% from 23.6% a year earlier, turning adjusted EBITDA from +$3.8M to a $0.5M loss despite 14% sales growth to $53.9M."
    },
    {
-    "label": "Self-inflicted cause",
-    "text": "Temporary labor and overtime at the East Rutherford plant ran far above plan during construction without producing more output. A further $2M of orders shipped late, in November. The company has changed plant management and added daily labor tracking."
+    "label": "Self-inflicted, with fix promised",
+    "text": "Overtime and temporary labor at the East Rutherford plant ran far above plan during expansion work. Management replaced plant leaders and expects a material Q4 rebound, with long-term margin targets unchanged."
    },
    {
-    "label": "Recovery promised, unquantified",
-    "text": "Management expects a material margin improvement in Q4 and says its long-term margin targets are unchanged, but gave no number. It cites a prior plant-construction dip that recovered the next quarter."
+    "label": "Growth intact",
+    "text": "About $2M of orders slipped into November because production lagged. Kroger launch and a Costco national promotion through Q4 should keep sales growing."
    },
    {
-    "label": "Demand and cash intact",
-    "text": "Revenue growth continues, with new Kroger and Costco-wide promotions underway. Cash is $137.4M against $4.5M of debt. The COO is also retiring."
+    "label": "Cash cushions the miss",
+    "text": "Cash is $137.4M against $4.5M of debt after the July stock sale. Interest income of $1.2M softened a $3.2M operating loss, and the COO is retiring."
    }
   ],
   "transcript_read": false,
