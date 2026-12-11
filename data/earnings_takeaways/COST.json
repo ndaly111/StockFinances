@@ -1,36 +1,37 @@
 {
  "ticker": "COST",
- "updated": "2026-12-11T09:35Z",
+ "updated": "2026-12-11T21:16Z",
  "last": {
   "date": "2026-12-10",
   "timing": "post",
-  "move_pct": 0.4,
-  "basis": "after hours",
-  "verdict": "Costco's real sales growth sped up, but about $0.73 of the $5.66 profit per share came from one-time tax and tariff-refund gains.",
+  "move_pct": -1.6,
+  "basis": "close",
+  "verdict": "Costco's $5.66 profit per share was inflated by one-time tax and tariff-refund gains; excluding them it was about $4.93, roughly matching forecasts.",
   "takeaways": [
    {
-    "label": "Strong underlying sales",
-    "text": "Sales at stores open a year rose 7.7% excluding gas and currency, up from 6.7% last quarter. Online sales grew 19.6%, and total sales rose 12.7% to $74.4B."
+    "label": "Headline profit flattered",
+    "text": "Tax breaks from the $30 special dividend ($0.34) and stock pay ($0.13), plus tariff refunds ($0.26), add up to $0.73. Stripping them out leaves about $4.93, near the $4.93\u20134.95 analysts expected."
    },
    {
-    "label": "Profit flattered by one-offs",
-    "text": "Earnings of $5.66 a share beat expectations of roughly $4.95. About $0.73 came from tax benefits ($0.47) and tariff refunds ($0.26). Without them, profit growth was about 14%."
+    "label": "Sales growth accelerating",
+    "text": "Sales at stores open over a year rose 7.7% excluding gasoline and currency, up from 6.7% last quarter. Online sales grew 19.6%, and operating income rose about 19% to $2.9 billion."
    },
    {
-    "label": "Special dividend costs income",
-    "text": "The $13.3B special dividend ($30 a share) will cut interest income by an estimated $420M\u2013$470M this fiscal year. That trims earnings $0.18\u2013$0.20 a share next quarter, rising to $0.31\u2013$0.34 by Q4."
+    "label": "Record $30 special dividend",
+    "text": "Costco paid roughly $13.3 billion, double its 2023 special payout of $15 a share. It still holds $22.3 billion in cash, though shareholders' equity fell from $35.8 billion to $23.9 billion."
    },
    {
-    "label": "Spending ramps up",
-    "text": "Spending on new and upgraded buildings and equipment jumped to $2.18B in the quarter from $1.53B a year earlier."
+    "label": "Spending ramping up",
+    "text": "Spending on new and upgraded buildings and equipment rose to $2.18 billion in the quarter from $1.53 billion a year ago, with 951 warehouses now open."
    }
   ],
-  "transcript_read": true,
+  "transcript_read": false,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
-   "https://www.fool.com/earnings/call-transcripts/2026/12/11/costco-cost-q1-2027-earnings-call-transcript/",
-   "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-cost-said-q1-011246264.html",
-   "https://www.investing.com/news/company-news/costco-q1-fy2027-slides-sales-surge-127-eps-beats-on-tax-gains-93CH-5080698"
+   "https://www.tipranks.com/news/costcos-cost-financial-results-beats-wall-streets-expectations",
+   "https://247wallst.com/investing/2026/12/10/costco-says-its-30-special-dividend-to-workers-401ks-cut-its-taxes-by-153-million-a-61-year-old-with-220-costco-shares-in-her-401k-got-6600/",
+   "https://247wallst.com/investing/2026/12/10/costco-just-handed-shareholders-five-years-of-dividends-in-one-30-check-at-52x-earnings-even-a-1200-bull-pulled-it-from-top-picks/",
+   "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Declares-30-Special-Cash-Dividend-and-Reauthorizes-Stock-Repurchase-Program/default.aspx"
   ]
  },
  "history": [
