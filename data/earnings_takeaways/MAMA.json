@@ -1,36 +1,37 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-11T13:43Z",
+ "updated": "2026-12-11T16:48Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -23.8,
   "basis": "close",
-  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% on a labor-cost blowup. Management promises a Q4 fix without giving a number.",
+  "verdict": "Sales grew 14%, but factory labor overruns cut gross margin to 15.1% and swung the company to a loss; management promises a Q4 fix.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year ago. Operating income swung to a $3.2M loss, and adjusted EBITDA to a $0.5M loss from $3.8M profit."
+    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Revenue rose 14% to $53.9M, but gross profit dropped 27% to $8.2M, leaving a $1.4M net loss."
    },
    {
-    "label": "Self-inflicted, but unproven fix",
-    "text": "Management blames overtime and temporary labor at East Rutherford during construction. It replaced plant management and added controls, but promised only a 'material' Q4 improvement, with no figure. Long-term margin targets are unchanged."
+    "label": "Self-inflicted cause",
+    "text": "Management blamed overtime and temporary labor at the East Rutherford plant during a storage expansion. It says the problem is not structural, with new plant management and daily labor tracking in place."
    },
    {
-    "label": "Demand still solid",
-    "text": "Revenue rose to $53.9M, and about $2M of orders slipped into November. Kroger launched in 100+ stores, and a Costco promotion runs across all eight regions through Q4."
+    "label": "Q4 rebound promised",
+    "text": "Management expects a material margin improvement in Q4 and kept its long-term margin target. It points to a past plant-construction dip, when margin recovered to 27.0% the next quarter."
    },
    {
-    "label": "Cash cushion, COO exit",
-    "text": "Cash is $137.4M against $4.5M of debt after the July stock sale. Interest income cushioned the net loss to $1.4M. COO Skip Tappan is retiring."
+    "label": "Missed expectations, big cash",
+    "text": "Results missed analyst estimates of a $0.06 profit and about $56M of revenue. About $2M of orders slipped into November. Cash of $137.4M gives a large cushion. The COO is retiring."
    }
   ],
   "transcript_read": false,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm",
-   "https://www.panabee.com/news/mama-s-creations-earnings-q3-2027",
-   "https://finviz.com/news/431416/mamas-creations-reports-third-quarter-fiscal-2027-financial-results",
-   "https://site.financialmodelingprep.com/market-news/mamas-creations-nasdaq-mama-reports-q3-loss-misses-estimates-expects-q4-improvement"
+   "https://www.earningswhispers.com/transcript/MAMA/Q32027",
+   "https://kalkine.com.au/news/consumer/why-did-gross-margin-fall-at-mamas-creations-nasdaqmama-despite-14-revenue-growth",
+   "https://site.financialmodelingprep.com/market-news/mamas-creations-nasdaq-mama-reports-q3-loss-misses-estimates-expects-q4-improvement",
+   "https://www.quiverquant.com/news/Mama's+Creations+(MAMA)+Stock+Falls+on+Q3+2027+Earnings"
   ]
  },
  "history": [

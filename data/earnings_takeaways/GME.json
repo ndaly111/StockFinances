@@ -1,34 +1,35 @@
 {
  "ticker": "GME",
- "updated": "2026-12-11T13:42Z",
+ "updated": "2026-12-11T16:44Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -0.3,
   "basis": "close",
-  "verdict": "GameStop's profit surged to a record as trading cards replaced video games, but sales shrank and European operations are now gone.",
+  "verdict": "GameStop's sales kept shrinking, but operating profit more than quadrupled to a record, and a $5.3B eBay stake now sits on its books.",
   "takeaways": [
    {
     "label": "Record operating profit",
-    "text": "Operating income hit a third-quarter record of $163.7M, up from $41.3M, as sales shifted to higher-margin products and overhead costs fell 19.1%."
+    "text": "Operating income hit a third-quarter record of $163.7M, up from $41.3M a year earlier, even as net sales fell 9.1% to $746.0M on store closures and the sale of the French business."
    },
    {
-    "label": "Now a trading-card business",
-    "text": "Collectibles, led by trading cards, jumped 47% to $376.6M and are about half of sales, up from 31% a year ago. Video games declined sharply."
+    "label": "Large eBay stake",
+    "text": "GameStop holds about 43.4M eBay shares worth roughly $5.3B, which produced a $330.7M unrealized gain in the quarter."
    },
    {
-    "label": "Sales shrinking",
-    "text": "Net sales fell 9.1% to $746.0M, a miss versus analyst estimates of roughly $772M. U.S. sales rose 3.7%, but Europe dropped to zero after the French sale."
+    "label": "Bitcoin sold, notes exchanged",
+    "text": "It sold about 3,858 Bitcoin for $328.7M and holds none now. It exchanged about $1.4B of convertible notes, booking a $430.5M loss."
    },
    {
-    "label": "Cash pile and eBay stake",
-    "text": "GameStop holds $5.2B in cash and securities plus 43.4M eBay shares worth about $5.3B, after eBay's board rejected its takeover proposal in May."
+    "label": "Reported profit fell",
+    "text": "Net income dropped to $33.3M from $77.1M because of the note-exchange loss and higher taxes, while adjusted net income rose to $175.3M from $139.3M."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://247wallst.com/cards/gamestop-q3-2026-earnings-gme-01m9btq4y74gfq905b755nmfv4",
-   "https://stocktwits.com/news-articles/markets/equity/gme-stock-drops-after-hours-as-collectibles-revenue-growth-fails-to-offset-european-operations-pullback-and-store-closures/cN5jWttR9vR",
+   "https://www.morningstar.com/news/business-wire/20261208514344/gamestop-discloses-third-quarter-2026-results",
+   "https://www.tradingview.com/news/tradingview:a9e286b264906:0-key-facts-gamestop-s-5-3b-ebay-stake-mixed-q3-income-bitcoin-sold/",
+   "https://chainstoreage.com/gamestop-posts-record-q3-operating-profit-sales-collectibles-surge",
    "https://www.shacknews.com/article/151578/gamestop-gme-q3-2026-earnings-results"
   ]
  },
