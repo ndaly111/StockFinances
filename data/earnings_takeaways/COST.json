@@ -1,33 +1,36 @@
 {
  "ticker": "COST",
- "updated": "2026-12-11T05:32Z",
+ "updated": "2026-12-11T09:35Z",
  "last": {
   "date": "2026-12-10",
   "timing": "post",
   "move_pct": 0.4,
   "basis": "after hours",
-  "verdict": "Costco's sales growth sped up and operating profit jumped 19%, though one-time tax and tariff-refund gains flatter the $5.66 per-share profit.",
+  "verdict": "Costco's real sales growth sped up, but about $0.73 of the $5.66 profit per share came from one-time tax and tariff-refund gains.",
   "takeaways": [
    {
-    "label": "Sales accelerating",
-    "text": "Sales at stores open a year rose 7.7% excluding gas and currency effects (U.S. 8.3%), up from 6.7% last quarter. Online sales grew 19.6%."
+    "label": "Strong underlying sales",
+    "text": "Sales at stores open a year rose 7.7% excluding gas and currency, up from 6.7% last quarter. Online sales grew 19.6%, and total sales rose 12.7% to $74.4B."
    },
    {
-    "label": "Profit quality",
-    "text": "EPS of $5.66 includes about $0.73 of one-time gains: $0.34 and $0.13 from tax items and $0.26 from tariff refunds. Without them, profit is roughly $4.93, still above last year's."
+    "label": "Profit flattered by one-offs",
+    "text": "Earnings of $5.66 a share beat expectations of roughly $4.95. About $0.73 came from tax benefits ($0.47) and tariff refunds ($0.26). Without them, profit growth was about 14%."
    },
    {
-    "label": "Real operating gain",
-    "text": "Operating income rose 19% to $2.92 billion on 12.7% sales growth, and operating margin widened to about 3.9% of revenue from 3.7%."
+    "label": "Special dividend costs income",
+    "text": "The $13.3B special dividend ($30 a share) will cut interest income by an estimated $420M\u2013$470M this fiscal year. That trims earnings $0.18\u2013$0.20 a share next quarter, rising to $0.31\u2013$0.34 by Q4."
    },
    {
-    "label": "$30 special dividend",
-    "text": "A $30-per-share special dividend leaves $13.3 billion owed to shareholders, cutting equity to $23.9 billion. Spending on new buildings and equipment also rose to $2.2 billion from $1.5 billion."
+    "label": "Spending ramps up",
+    "text": "Spending on new and upgraded buildings and equipment jumped to $2.18B in the quarter from $1.53B a year earlier."
    }
   ],
-  "transcript_read": false,
+  "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm"
+   "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+   "https://www.fool.com/earnings/call-transcripts/2026/12/11/costco-cost-q1-2027-earnings-call-transcript/",
+   "https://finance.yahoo.com/markets/stocks/articles/costco-wholesale-cost-said-q1-011246264.html",
+   "https://www.investing.com/news/company-news/costco-q1-fy2027-slides-sales-surge-127-eps-beats-on-tax-gains-93CH-5080698"
   ]
  },
  "history": [

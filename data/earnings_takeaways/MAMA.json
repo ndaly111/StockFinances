@@ -1,36 +1,36 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-11T05:34Z",
+ "updated": "2026-12-11T09:37Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -23.8,
   "basis": "close",
-  "verdict": "Sales grew 14%, but a labor-cost blowout at one plant cut gross margin to 15.1%, so the quarter was a loss and the fix is unproven.",
+  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on labor overruns; the promised fourth-quarter fix has no number attached.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M despite higher sales, producing a $1.4M net loss versus analysts' expected profit."
+    "text": "Gross margin fell to 15.1% from 23.6%, turning a year-ago profit into a $1.4M net loss. Adjusted EBITDA swung to a $0.5M loss from $3.8M."
    },
    {
-    "label": "Self-inflicted, fix promised",
-    "text": "Management blames excess temporary labor and overtime at East Rutherford during construction, and says new plant managers and approval controls are in place. It gave no Q4 margin number, only 'material improvement'."
+    "label": "Fix is unproven",
+    "text": "Management blames temporary construction-related labor and overtime at East Rutherford. It cites new plant management and tighter labor controls, expects a 'material' Q4 improvement, gives no figure, and keeps its long-term margin target."
    },
    {
-    "label": "Execution questions",
-    "text": "About $2M of orders slipped into November because production was delayed. The chief operating officer is also retiring, though he stays through year-end."
+    "label": "Execution slips",
+    "text": "About $2M of requested sales missed the quarter because production was delayed, and the chief operating officer is retiring. Both undercut the claim that this is a one-off."
    },
    {
-    "label": "Growth and cash intact",
-    "text": "New Kroger launch, a Costco mailer running all of Q4, and $137.4M cash with $4.5M debt give room to ride out the stumble."
+    "label": "Demand and cash intact",
+    "text": "New placements at BJ's, Sam's Club and Kroger, plus a national Costco promotion in Q4. Cash is $137.4M against $4.5M of debt, so the problem is operations rather than funding."
    }
   ],
   "transcript_read": false,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm",
-   "https://kalkine.com.au/news/consumer/why-did-gross-margin-fall-at-mamas-creations-nasdaqmama-despite-14-revenue-growth",
+   "https://finviz.com/news/431416/mamas-creations-reports-third-quarter-fiscal-2027-financial-results",
    "https://site.financialmodelingprep.com/market-news/mamas-creations-nasdaq-mama-reports-q3-loss-misses-estimates-expects-q4-improvement",
-   "https://www.quiverquant.com/news/Mama's+Creations+(MAMA)+Stock+Falls+on+Q3+2027+Earnings"
+   "https://www.panabee.com/news/mama-s-creations-earnings-q3-2027"
   ]
  },
  "history": [
