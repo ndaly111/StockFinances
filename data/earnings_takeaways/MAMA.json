@@ -1,34 +1,36 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-11T01:06Z",
+ "updated": "2026-12-11T05:34Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -23.8,
   "basis": "close",
-  "verdict": "Mama's Creations grew sales 14% but swung to a loss as labor overruns cut gross margin to 15.1%, so the fix is the thing to watch.",
+  "verdict": "Sales grew 14%, but a labor-cost blowout at one plant cut gross margin to 15.1%, so the quarter was a loss and the fix is unproven.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Adjusted EBITDA swung to a $0.5M loss from a $3.8M profit, and the net loss was $1.4M."
+    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M despite higher sales, producing a $1.4M net loss versus analysts' expected profit."
    },
    {
-    "label": "Self-inflicted, per management",
-    "text": "Temporary labor and overtime at the East Rutherford plant ran far above plan during construction without producing more output. New plant management and daily labor-to-output tracking are now in place."
+    "label": "Self-inflicted, fix promised",
+    "text": "Management blames excess temporary labor and overtime at East Rutherford during construction, and says new plant managers and approval controls are in place. It gave no Q4 margin number, only 'material improvement'."
    },
    {
-    "label": "Recovery promised, no number",
-    "text": "Management expects a 'material' margin improvement in Q4 and says its long-term margin targets are unchanged. It cites a 27.0% rebound after a similar Farmingdale dip two years ago."
+    "label": "Execution questions",
+    "text": "About $2M of orders slipped into November because production was delayed. The chief operating officer is also retiring, though he stays through year-end."
    },
    {
-    "label": "Demand and cash intact",
-    "text": "Revenue rose 14% to $53.9M, with about $2M of orders slipping into November. Kroger and a national Costco promotion are starting. Cash is $137.4M against $4.5M of debt. The COO is retiring."
+    "label": "Growth and cash intact",
+    "text": "New Kroger launch, a Costco mailer running all of Q4, and $137.4M cash with $4.5M debt give room to ride out the stumble."
    }
   ],
   "transcript_read": false,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm",
-   "https://www.panabee.com/news/mama-s-creations-earnings-q3-2027"
+   "https://kalkine.com.au/news/consumer/why-did-gross-margin-fall-at-mamas-creations-nasdaqmama-despite-14-revenue-growth",
+   "https://site.financialmodelingprep.com/market-news/mamas-creations-nasdaq-mama-reports-q3-loss-misses-estimates-expects-q4-improvement",
+   "https://www.quiverquant.com/news/Mama's+Creations+(MAMA)+Stock+Falls+on+Q3+2027+Earnings"
   ]
  },
  "history": [
