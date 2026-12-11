@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-10T21:20Z",
+ "updated": "2026-12-11T01:07Z",
  "reports": [
+  {
+   "ticker": "COST",
+   "date": "2026-12-10",
+   "move_pct": -1.0,
+   "basis": "after hours",
+   "verdict": "Costco's underlying sales growth was strong, but the headline profit jump came mostly from one-time tax and tariff-refund gains, not better operations.",
+   "takeaways": [
+    {
+     "label": "Profit flattered by one-offs",
+     "text": "Earnings of $5.66 a share include $0.73 of one-time gains from tax breaks and tariff refunds. Without them, a report put EPS at $4.93, in line with forecasts."
+    },
+    {
+     "label": "Shoppers still coming",
+     "text": "Sales at stores open a year rose 7.7% excluding gas and currency, with U.S. up 8.3%. One report put traffic up 4.5% and average ticket up 6.2%."
+    },
+    {
+     "label": "Online growing fast",
+     "text": "Digitally-enabled sales rose 19.6%, and total revenue of $75.8 billion was about $0.75 billion above the $75.0 billion analysts expected, per one report."
+    },
+    {
+     "label": "Heavy spending, huge payout",
+     "text": "Capital spending jumped to $2.18 billion from $1.53 billion a year ago. A $13.3 billion special dividend ($30 a share) sat unpaid at quarter-end."
+    }
+   ]
+  },
   {
    "ticker": "ADBE",
    "date": "2026-12-09",
@@ -56,23 +81,23 @@
    "date": "2026-12-08",
    "move_pct": -23.8,
    "basis": "close",
-   "verdict": "Plant labor overruns cut gross margin to 15.1% and swung the quarter to a loss; management promises a sharp Q4 rebound, but this is unproven.",
+   "verdict": "Mama's Creations grew sales 14% but swung to a loss as labor overruns cut gross margin to 15.1%, so the fix is the thing to watch.",
    "takeaways": [
     {
      "label": "Margin collapse",
-     "text": "Gross margin fell to 15.1% from 23.6% a year earlier, turning adjusted EBITDA from +$3.8M to a $0.5M loss despite 14% sales growth to $53.9M."
+     "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Adjusted EBITDA swung to a $0.5M loss from a $3.8M profit, and the net loss was $1.4M."
     },
     {
-     "label": "Self-inflicted, with fix promised",
-     "text": "Overtime and temporary labor at the East Rutherford plant ran far above plan during expansion work. Management replaced plant leaders and expects a material Q4 rebound, with long-term margin targets unchanged."
+     "label": "Self-inflicted, per management",
+     "text": "Temporary labor and overtime at the East Rutherford plant ran far above plan during construction without producing more output. New plant management and daily labor-to-output tracking are now in place."
     },
     {
-     "label": "Growth intact",
-     "text": "About $2M of orders slipped into November because production lagged. Kroger launch and a Costco national promotion through Q4 should keep sales growing."
+     "label": "Recovery promised, no number",
+     "text": "Management expects a 'material' margin improvement in Q4 and says its long-term margin targets are unchanged. It cites a 27.0% rebound after a similar Farmingdale dip two years ago."
     },
     {
-     "label": "Cash cushions the miss",
-     "text": "Cash is $137.4M against $4.5M of debt after the July stock sale. Interest income of $1.2M softened a $3.2M operating loss, and the COO is retiring."
+     "label": "Demand and cash intact",
+     "text": "Revenue rose 14% to $53.9M, with about $2M of orders slipping into November. Kroger and a national Costco promotion are starting. Cash is $137.4M against $4.5M of debt. The COO is retiring."
     }
    ]
   },
@@ -107,23 +132,23 @@
    "date": "2026-12-08",
    "move_pct": -0.3,
    "basis": "close",
-   "verdict": "Collectibles now make up over half of GameStop's sales and drove a record third-quarter operating profit, while total sales fell short of expectations.",
+   "verdict": "GameStop posted record third-quarter operating profit of $163.7 million on shrinking sales, backed by $5.2 billion in cash and a $5.3 billion eBay stake.",
    "takeaways": [
     {
-     "label": "Collectibles take over",
-     "text": "Collectibles sales jumped 47% to $376.6M, just over half of all sales, while video games missed estimates by roughly 8%."
+     "label": "Record operating profit",
+     "text": "Operating income hit $163.7M, up from $41.3M a year earlier. Operating margin rose to 21.9% from 5.0%, helped by higher-margin products and a 19.1% drop in overhead costs."
     },
     {
-     "label": "Profit hit a record",
-     "text": "Operating income reached a third-quarter record $163.7M, up from $41.3M a year earlier, even though sales fell 9.1% to $746.0M on store closures and the sale of the French business."
+     "label": "Sales keep shrinking",
+     "text": "Net sales fell 9.1% to $746.0M, below the roughly $772M analysts expected, mainly from store closures and selling the French business. U.S. sales rose 3.7% to $639.6M."
     },
     {
-     "label": "Sales missed estimates",
-     "text": "Revenue of $746.0M came in below the roughly $772M analysts expected. U.S. sales did grow 3.7% to $639.6M, so the decline came from closed stores and the French sale."
+     "label": "Huge cash and eBay stake",
+     "text": "GameStop holds $5.2B in cash and short-term securities, plus $5.3B in eBay stock (43.4M shares), so investments now matter as much as stores."
     },
     {
-     "label": "eBay stake looms large",
-     "text": "GameStop holds $5.3B of eBay stock on top of $5.2B in cash. It warned it could technically be classed as an investment company, and it had not yet used its $2.0B buyback."
+     "label": "Reported profit is noisy",
+     "text": "Adjusted net income rose to $175.3M, but net income under standard accounting fell to $33.3M from $77.1M. A $430.5M loss on a convertible note exchange outweighed a $330.7M gain on eBay shares."
     }
    ]
   }

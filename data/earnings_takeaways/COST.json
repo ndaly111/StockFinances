@@ -1,34 +1,57 @@
 {
  "ticker": "COST",
- "updated": "2026-10-29T18:51Z",
+ "updated": "2026-12-11T01:04Z",
  "last": {
-  "date": "2026-09-24",
+  "date": "2026-12-10",
   "timing": "post",
-  "move_pct": 2.9,
-  "basis": "close",
-  "verdict": "Solid beat on sales and profit; shares rose despite a rich valuation.",
-  "reasons": [
+  "move_pct": -1.0,
+  "basis": "after hours",
+  "verdict": "Costco's underlying sales growth was strong, but the headline profit jump came mostly from one-time tax and tariff-refund gains, not better operations.",
+  "takeaways": [
    {
-    "label": "Beat on estimates",
-    "text": "Earnings of $6.75 a share and $95.7B revenue topped forecasts of about $6.54 and $94.9B."
+    "label": "Profit flattered by one-offs",
+    "text": "Earnings of $5.66 a share include $0.73 of one-time gains from tax breaks and tariff refunds. Without them, a report put EPS at $4.93, in line with forecasts."
    },
    {
-    "label": "Strong underlying sales",
-    "text": "Sales at stores open a year rose 6.7% excluding gas and currency, with traffic up 3.3%."
+    "label": "Shoppers still coming",
+    "text": "Sales at stores open a year rose 7.7% excluding gas and currency, with U.S. up 8.3%. One report put traffic up 4.5% and average ticket up 6.2%."
    },
    {
-    "label": "Tariff refunds passed on",
-    "text": "$184M in refunds added $0.15 a share, but most is going back to members as lower prices."
+    "label": "Online growing fast",
+    "text": "Digitally-enabled sales rose 19.6%, and total revenue of $75.8 billion was about $0.75 billion above the $75.0 billion analysts expected, per one report."
+   },
+   {
+    "label": "Heavy spending, huge payout",
+    "text": "Capital spending jumped to $2.18 billion from $1.53 billion a year ago. A $13.3 billion special dividend ($30 a share) sat unpaid at quarter-end."
    }
   ],
+  "transcript_read": false,
   "sources": [
-   "https://www.trefis.com/stock/cost/articles2/617156/what-should-costco-stock-holders-take-from-its-fiscal-fourth-quarter/2026-09-30",
-   "https://www.marketbeat.com/articles/costco-ends-its-fiscal-year-on-a-high-note-eyes-big-expansion/",
-   "https://www.marketbeat.com/originals/costcos-strong-quarter-still-leaves-investors-with-a-valuation-problem/",
-   "https://www.nasdaq.com/articles/compared-estimates-costco-cost-q3-earnings-look-key-metrics",
-   "https://www.sec.gov/Archives/edgar/data/909832/000090983226000084/costex9918-k92426.htm"
+   "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+   "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
+   "https://blacklitt.com/insights/costco-q1-fy2027-results",
+   "https://investor.costco.com/news/news-details/2026/Costco-Wholesale-Corporation-Reports-First-Quarter-Fiscal-Year-2027-Operating-Results/default.aspx"
   ]
  },
- "story": "Costco has kept posting steady sales gains and beats, with gas lifting reported sales. The stock trades at a high multiple, about 46 times earnings. After the May report it fell about 4% despite record revenue. This time it rose.",
- "history": []
+ "history": [
+  {
+   "date": "2026-09-24",
+   "move_pct": 2.9,
+   "verdict": "Solid beat on sales and profit; shares rose despite a rich valuation.",
+   "reasons": [
+    {
+     "label": "Beat on estimates",
+     "text": "Earnings of $6.75 a share and $95.7B revenue topped forecasts of about $6.54 and $94.9B."
+    },
+    {
+     "label": "Strong underlying sales",
+     "text": "Sales at stores open a year rose 6.7% excluding gas and currency, with traffic up 3.3%."
+    },
+    {
+     "label": "Tariff refunds passed on",
+     "text": "$184M in refunds added $0.15 a share, but most is going back to members as lower prices."
+    }
+   ]
+  }
+ ]
 }

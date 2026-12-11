@@ -1,28 +1,28 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-10T21:19Z",
+ "updated": "2026-12-11T01:06Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -23.8,
   "basis": "close",
-  "verdict": "Plant labor overruns cut gross margin to 15.1% and swung the quarter to a loss; management promises a sharp Q4 rebound, but this is unproven.",
+  "verdict": "Mama's Creations grew sales 14% but swung to a loss as labor overruns cut gross margin to 15.1%, so the fix is the thing to watch.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6% a year earlier, turning adjusted EBITDA from +$3.8M to a $0.5M loss despite 14% sales growth to $53.9M."
+    "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Adjusted EBITDA swung to a $0.5M loss from a $3.8M profit, and the net loss was $1.4M."
    },
    {
-    "label": "Self-inflicted, with fix promised",
-    "text": "Overtime and temporary labor at the East Rutherford plant ran far above plan during expansion work. Management replaced plant leaders and expects a material Q4 rebound, with long-term margin targets unchanged."
+    "label": "Self-inflicted, per management",
+    "text": "Temporary labor and overtime at the East Rutherford plant ran far above plan during construction without producing more output. New plant management and daily labor-to-output tracking are now in place."
    },
    {
-    "label": "Growth intact",
-    "text": "About $2M of orders slipped into November because production lagged. Kroger launch and a Costco national promotion through Q4 should keep sales growing."
+    "label": "Recovery promised, no number",
+    "text": "Management expects a 'material' margin improvement in Q4 and says its long-term margin targets are unchanged. It cites a 27.0% rebound after a similar Farmingdale dip two years ago."
    },
    {
-    "label": "Cash cushions the miss",
-    "text": "Cash is $137.4M against $4.5M of debt after the July stock sale. Interest income of $1.2M softened a $3.2M operating loss, and the COO is retiring."
+    "label": "Demand and cash intact",
+    "text": "Revenue rose 14% to $53.9M, with about $2M of orders slipping into November. Kroger and a national Costco promotion are starting. Cash is $137.4M against $4.5M of debt. The COO is retiring."
    }
   ],
   "transcript_read": false,
