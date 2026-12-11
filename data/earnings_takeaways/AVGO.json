@@ -1,37 +1,37 @@
 {
  "ticker": "AVGO",
- "updated": "2026-12-10T01:04Z",
+ "updated": "2026-12-10T21:17Z",
  "last": {
   "date": "2026-12-09",
   "timing": "post",
-  "move_pct": 4.2,
-  "basis": "after hours",
-  "verdict": "Broadcom's AI chip sales more than tripled, and a higher AI forecast for fiscal 2027 beat expectations, though profit margins are slipping as AI grows.",
+  "move_pct": 2.0,
+  "basis": "close",
+  "verdict": "Broadcom's AI chip sales more than tripled and next quarter's forecast beat estimates, though a $50 billion guarantee exposure looms.",
   "takeaways": [
    {
-    "label": "AI boom accelerating",
-    "text": "AI chip revenue hit $22.3B, up 245%, and is guided to $26.0B next quarter. Total revenue of $35.4B beat the $34.8B forecast."
+    "label": "AI demand still accelerating",
+    "text": "AI chip revenue hit $22.3B (up 245%) versus $21.7B expected. Next quarter is guided to $26B, and the fiscal 2027 AI target rose to $125B from $115B."
    },
    {
-    "label": "Bigger fiscal 2027 AI target",
-    "text": "Management raised its fiscal 2027 AI revenue outlook to $125B from $115B. Next-quarter revenue guidance of $38.7B sits well above the roughly $37B analysts expected."
+    "label": "Forecast beat estimates",
+    "text": "First-quarter revenue guidance of $38.7B (up 100%) topped analysts' roughly $37.2B. That reverses September, when guidance fell slightly short. Management said demand exceeds its ability to supply."
    },
    {
-    "label": "Margins thinning",
-    "text": "Gross margin was 73% and is guided to about 71% next quarter as lower-margin AI chips make up more of sales. Operating margin held near 66%."
+    "label": "Margins slipping with mix",
+    "text": "Gross margin was 73% but is guided to about 71% next quarter, as custom AI chips carry more costly memory. Operating margin is held near 66%."
    },
    {
-    "label": "2028 questions remain",
-    "text": "Hock Tan said momentum continues 'in line with what we had provided' for fiscal 2028. One report says he did not reaffirm the earlier $230B AI target."
+    "label": "Guarantee exposure growing",
+    "text": "Broadcom's residual value guarantees were $1.5B at fiscal year-end and are expected to reach about $50B by the end of fiscal 2027, a new risk."
    }
   ],
   "transcript_read": true,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/1730168/000173016826000089/avgo-11012026x8kxex99.htm",
-   "https://ng.investing.com/news/stock-market-news/earnings-call-transcript-broadcom-tops-q4-2026-forecasts-lifts-ai-outlook-93CH-2853108",
-   "https://startupfortune.com/broadcoms-387-billion-forecast-beats-wall-street-after-a-rough-month-for-its-stock/",
-   "https://www.investing.com/news/stock-market-news/broadcom-surges-as-ai-chip-growth-drives-strongerthanexpected-outlook-5077469",
-   "https://qz.com/broadcom-ai-chip-revenue-tripled-earnings-outlook-120926"
+   "https://finance.yahoo.com/markets/stocks/articles/broadcom-avgo-q4-2026-earnings-153026247.html",
+   "https://www.cnbc.com/2026/12/09/broadcom-avgo-q4-2026-earnings-report.html",
+   "https://www.investing.com/news/stock-market-news/broadcom-forecasts-firstquarter-revenue-above-estimates-on-ai-demand-5077479",
+   "https://www.benzinga.com/markets/earnings/26/12/64018871/broadcom-posts-q4-double-beat-strong-outlook-as-ai-revenue-soars"
   ]
  },
  "history": [

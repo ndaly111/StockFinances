@@ -1,37 +1,37 @@
 {
  "ticker": "ADBE",
- "updated": "2026-12-10T05:33Z",
+ "updated": "2026-12-10T21:16Z",
  "last": {
   "date": "2026-12-09",
   "timing": "post",
-  "move_pct": -3.7,
-  "basis": "after hours",
-  "verdict": "Adobe's 2027 forecast points to near-zero growth in its core creative business, with ARR up only about 3%, and the AI boom hasn't offset that.",
+  "move_pct": -2.0,
+  "basis": "close",
+  "verdict": "Adobe beat its targets, but guides next year's recurring revenue growth to about 3%, down from 9.5%, as new-customer growth stalls.",
   "takeaways": [
    {
-    "label": "Creative business stalls",
-    "text": "Adobe expects Creativity subscription revenue, $11.89B in FY26 (up 9%), to be roughly flat in FY27. Management says the focus is on stabilizing it and improving retention."
+    "label": "Growth set to slow sharply",
+    "text": "Annualized recurring revenue is guided to grow about 3% in FY27 versus 9.5% in FY26. Revenue guidance of $27.9\u201328.1B includes a $520M extra week, and also missed analyst estimates."
    },
    {
-    "label": "Growth slows sharply",
-    "text": "FY27 revenue guide of $27.9\u201328.1B includes about $520M from an extra week. Ending ARR is expected to grow about 3%, versus 9.5% in FY26. Reuters-style consensus was about $29.05B."
+    "label": "Core creative business stalls",
+    "text": "Creativity subscription revenue is expected to be roughly flat in FY27 after 9% growth in FY26. Management cited weaker website traffic and conversion of individual customers, expected to persist."
    },
    {
-    "label": "Customer acquisition fell short",
-    "text": "FY26 ARR growth of 9.5% missed the 10.2% target. Management blamed weaker conversion of individual sign-ups and enterprise customers signing smaller, shorter deals amid tighter software-spend scrutiny."
+    "label": "Enterprise buyers tightening",
+    "text": "Management said corporate customers are demanding proof of value and shorter commitments, and scrutinizing software spend. Q4 recurring revenue growth came in at 9.5% against a 10.2% target."
    },
    {
-    "label": "AI revenue small, profits protected",
-    "text": "AI-first revenue topped $450M and is guided above $850M, still tiny against $26.6B revenue. Margin holds near 45% and EPS guide of $28.00\u201328.20 is above the $27.56 consensus."
+    "label": "AI growing but still small",
+    "text": "AI-first revenue topped $450 million in FY26, more than tripling, with over $850 million targeted for FY27. That is a small slice of a roughly $28 billion business."
    }
   ],
   "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm",
-   "https://ca.investing.com/news/stock-market-news/earnings-call-transcript-adobe-beats-q4-2026-estimates-but-stock-falls-93CH-5005544",
-   "https://finance.yahoo.com/markets/stocks/articles/adobe-q4-earnings-call-highlights-011306227.html",
-   "https://stockanalysis.com/news/adbe-q4-fy2026-earnings-weak-outlook/",
-   "https://theinference.org/article/adobe-beats-on-q4-but-guides-flat-creativity-and-2027-revenue-below-29-05-billion-estimates-shares-down-7"
+   "https://www.fool.com/earnings/call-transcripts/2026/12/10/adobe-adbe-q4-2026-earnings-call-transcript/",
+   "https://www.investing.com/news/transcripts/earnings-call-transcript-adobe-beats-q4-2026-estimates-but-stock-falls-93CH-5077800",
+   "https://qz.com/adobe-stock-falls-revenue-forecast-fiscal-2027-120926",
+   "https://finance.yahoo.com/markets/stocks/articles/adobe-q4-earnings-call-highlights-140000950.html",
+   "https://www.sec.gov/Archives/edgar/data/796343/000079634326000177/adbeex991q426.htm"
   ]
  },
  "history": [

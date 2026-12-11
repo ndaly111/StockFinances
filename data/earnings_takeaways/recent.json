@@ -1,53 +1,78 @@
 {
- "updated": "2026-12-10T09:36Z",
+ "updated": "2026-12-11T01:07Z",
  "reports": [
   {
-   "ticker": "AVGO",
-   "date": "2026-12-09",
-   "move_pct": 4.2,
+   "ticker": "COST",
+   "date": "2026-12-10",
+   "move_pct": -1.0,
    "basis": "after hours",
-   "verdict": "Broadcom's AI chip sales more than tripled, and a higher AI forecast for fiscal 2027 beat expectations, though profit margins are slipping as AI grows.",
+   "verdict": "Costco's underlying sales growth was strong, but the headline profit jump came mostly from one-time tax and tariff-refund gains, not better operations.",
    "takeaways": [
     {
-     "label": "AI boom accelerating",
-     "text": "AI chip revenue hit $22.3B, up 245%, and is guided to $26.0B next quarter. Total revenue of $35.4B beat the $34.8B forecast."
+     "label": "Profit flattered by one-offs",
+     "text": "Earnings of $5.66 a share include $0.73 of one-time gains from tax breaks and tariff refunds. Without them, a report put EPS at $4.93, in line with forecasts."
     },
     {
-     "label": "Bigger fiscal 2027 AI target",
-     "text": "Management raised its fiscal 2027 AI revenue outlook to $125B from $115B. Next-quarter revenue guidance of $38.7B sits well above the roughly $37B analysts expected."
+     "label": "Shoppers still coming",
+     "text": "Sales at stores open a year rose 7.7% excluding gas and currency, with U.S. up 8.3%. One report put traffic up 4.5% and average ticket up 6.2%."
     },
     {
-     "label": "Margins thinning",
-     "text": "Gross margin was 73% and is guided to about 71% next quarter as lower-margin AI chips make up more of sales. Operating margin held near 66%."
+     "label": "Online growing fast",
+     "text": "Digitally-enabled sales rose 19.6%, and total revenue of $75.8 billion was about $0.75 billion above the $75.0 billion analysts expected, per one report."
     },
     {
-     "label": "2028 questions remain",
-     "text": "Hock Tan said momentum continues 'in line with what we had provided' for fiscal 2028. One report says he did not reaffirm the earlier $230B AI target."
+     "label": "Heavy spending, huge payout",
+     "text": "Capital spending jumped to $2.18 billion from $1.53 billion a year ago. A $13.3 billion special dividend ($30 a share) sat unpaid at quarter-end."
     }
    ]
   },
   {
    "ticker": "ADBE",
    "date": "2026-12-09",
-   "move_pct": -3.7,
-   "basis": "after hours",
-   "verdict": "Adobe's 2027 forecast points to near-zero growth in its core creative business, with ARR up only about 3%, and the AI boom hasn't offset that.",
+   "move_pct": -2.0,
+   "basis": "close",
+   "verdict": "Adobe beat its targets, but guides next year's recurring revenue growth to about 3%, down from 9.5%, as new-customer growth stalls.",
    "takeaways": [
     {
-     "label": "Creative business stalls",
-     "text": "Adobe expects Creativity subscription revenue, $11.89B in FY26 (up 9%), to be roughly flat in FY27. Management says the focus is on stabilizing it and improving retention."
+     "label": "Growth set to slow sharply",
+     "text": "Annualized recurring revenue is guided to grow about 3% in FY27 versus 9.5% in FY26. Revenue guidance of $27.9\u201328.1B includes a $520M extra week, and also missed analyst estimates."
     },
     {
-     "label": "Growth slows sharply",
-     "text": "FY27 revenue guide of $27.9\u201328.1B includes about $520M from an extra week. Ending ARR is expected to grow about 3%, versus 9.5% in FY26. Reuters-style consensus was about $29.05B."
+     "label": "Core creative business stalls",
+     "text": "Creativity subscription revenue is expected to be roughly flat in FY27 after 9% growth in FY26. Management cited weaker website traffic and conversion of individual customers, expected to persist."
     },
     {
-     "label": "Customer acquisition fell short",
-     "text": "FY26 ARR growth of 9.5% missed the 10.2% target. Management blamed weaker conversion of individual sign-ups and enterprise customers signing smaller, shorter deals amid tighter software-spend scrutiny."
+     "label": "Enterprise buyers tightening",
+     "text": "Management said corporate customers are demanding proof of value and shorter commitments, and scrutinizing software spend. Q4 recurring revenue growth came in at 9.5% against a 10.2% target."
     },
     {
-     "label": "AI revenue small, profits protected",
-     "text": "AI-first revenue topped $450M and is guided above $850M, still tiny against $26.6B revenue. Margin holds near 45% and EPS guide of $28.00\u201328.20 is above the $27.56 consensus."
+     "label": "AI growing but still small",
+     "text": "AI-first revenue topped $450 million in FY26, more than tripling, with over $850 million targeted for FY27. That is a small slice of a roughly $28 billion business."
+    }
+   ]
+  },
+  {
+   "ticker": "AVGO",
+   "date": "2026-12-09",
+   "move_pct": 2.0,
+   "basis": "close",
+   "verdict": "Broadcom's AI chip sales more than tripled and next quarter's forecast beat estimates, though a $50 billion guarantee exposure looms.",
+   "takeaways": [
+    {
+     "label": "AI demand still accelerating",
+     "text": "AI chip revenue hit $22.3B (up 245%) versus $21.7B expected. Next quarter is guided to $26B, and the fiscal 2027 AI target rose to $125B from $115B."
+    },
+    {
+     "label": "Forecast beat estimates",
+     "text": "First-quarter revenue guidance of $38.7B (up 100%) topped analysts' roughly $37.2B. That reverses September, when guidance fell slightly short. Management said demand exceeds its ability to supply."
+    },
+    {
+     "label": "Margins slipping with mix",
+     "text": "Gross margin was 73% but is guided to about 71% next quarter, as custom AI chips carry more costly memory. Operating margin is held near 66%."
+    },
+    {
+     "label": "Guarantee exposure growing",
+     "text": "Broadcom's residual value guarantees were $1.5B at fiscal year-end and are expected to reach about $50B by the end of fiscal 2027, a new risk."
     }
    ]
   },
@@ -56,23 +81,23 @@
    "date": "2026-12-08",
    "move_pct": -23.8,
    "basis": "close",
-   "verdict": "Mama's Creations grew sales 14% but gross margin collapsed to 15.1% on labor overruns, leaving a loss until a promised fourth-quarter fix.",
+   "verdict": "Mama's Creations grew sales 14% but swung to a loss as labor overruns cut gross margin to 15.1%, so the fix is the thing to watch.",
    "takeaways": [
     {
      "label": "Margin collapse",
-     "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Gross profit dropped 27% to $8.2M even though revenue rose 14% to $53.9M. The adjusted EBITDA loss was $0.5M."
+     "text": "Gross margin fell to 15.1% from 23.6% a year earlier. Adjusted EBITDA swung to a $0.5M loss from a $3.8M profit, and the net loss was $1.4M."
     },
     {
-     "label": "Self-inflicted, fix promised",
-     "text": "Management blamed overtime and temporary labor during plant construction, mostly at East Rutherford. It replaced plant management and promises a 'material' fourth-quarter margin gain. Its long-term margin target is unchanged, with no number given."
+     "label": "Self-inflicted, per management",
+     "text": "Temporary labor and overtime at the East Rutherford plant ran far above plan during construction without producing more output. New plant management and daily labor-to-output tracking are now in place."
     },
     {
-     "label": "Loss masked by interest",
-     "text": "The operating loss was $3.2M. Interest on the $137.4M cash pile from July's stock sale added $1.2M, and a tax benefit trimmed the net loss to $1.4M."
+     "label": "Recovery promised, no number",
+     "text": "Management expects a 'material' margin improvement in Q4 and says its long-term margin targets are unchanged. It cites a 27.0% rebound after a similar Farmingdale dip two years ago."
     },
     {
-     "label": "Growth and leadership",
-     "text": "About $2M of orders slipped into November because production was delayed. Kroger and a Costco-wide promotion support Q4 sales. The COO is retiring at fiscal year-end."
+     "label": "Demand and cash intact",
+     "text": "Revenue rose 14% to $53.9M, with about $2M of orders slipping into November. Kroger and a national Costco promotion are starting. Cash is $137.4M against $4.5M of debt. The COO is retiring."
     }
    ]
   },
@@ -81,23 +106,24 @@
    "date": "2026-12-08",
    "move_pct": 3.7,
    "basis": "close",
-   "verdict": "Lululemon's U.S. business keeps shrinking, so it is quitting footwear and cutting its outlook again, with tariff refunds propping up profit.",
+   "verdict": "Lululemon is quitting footwear, and U.S. sales are sliding faster than expected. Its full-year profit guidance holds up only because of tariff refunds.",
    "takeaways": [
     {
-     "label": "U.S. demand still falling",
-     "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. International held up better, with revenue up 8% (3% excluding currency)."
+     "label": "U.S. demand keeps worsening",
+     "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. The CFO said the holiday season \"has not started as expected,\" with U.S. sales softer than planned.",
+     "": ""
     },
     {
-     "label": "Profit flattered by refunds",
-     "text": "EPS of $1.74 includes $0.56 from tariff refunds, so underlying EPS was about $1.18, versus $2.59 a year earlier. Operating margin fell to 11.4% from 17.0%."
+     "label": "Holiday outlook cut hard",
+     "text": "Fourth-quarter revenue is guided down 14\u201317%, worse than the roughly 10.7% decline analysts expected. Full-year sales are now seen down 7\u20138%, versus 5\u20137% in September."
     },
     {
-     "label": "Outlook cut again",
-     "text": "Full-year EPS guidance is now $9.34\u2013$9.59, down from $9.48\u2013$9.73, and sales are seen down 7\u20138%. Q4 revenue is guided down 14\u201317%, blamed on soft Cyber Five sales."
+     "label": "Profit propped by refunds",
+     "text": "Third-quarter EPS of $1.74 includes $0.56 from tariff refunds. Without them, profit would have been far lower. Selling and admin costs rose to 45.7% of sales from 38.5%, so operating margin fell to 11.4%."
     },
     {
-     "label": "Exiting footwear",
-     "text": "Lululemon will stop selling shoes in the first half of 2027, taking about $30\u201335 million of charges in Q4. It also added $1 billion to its buyback."
+     "label": "Footwear exit",
+     "text": "The company will stop selling footwear in the first half of 2027, with $30\u201335 million of charges in the fourth quarter. The new CEO said it \"let our assortment get too broad.\""
     }
    ]
   },
@@ -106,23 +132,23 @@
    "date": "2026-12-08",
    "move_pct": -0.3,
    "basis": "close",
-   "verdict": "Sales fell 9% to $746M, but cost cuts and a richer product mix lifted operating profit fourfold to a third-quarter record of $163.7M.",
+   "verdict": "GameStop posted record third-quarter operating profit of $163.7 million on shrinking sales, backed by $5.2 billion in cash and a $5.3 billion eBay stake.",
    "takeaways": [
     {
-     "label": "Profit surge, sales shrink",
-     "text": "Operating income rose to $163.7M from $41.3M as gross margin jumped to 45.9% from 33.3% and overhead fell 19%. Revenue missed estimates of about $811M."
+     "label": "Record operating profit",
+     "text": "Operating income hit $163.7M, up from $41.3M a year earlier. Operating margin rose to 21.9% from 5.0%, helped by higher-margin products and a 19.1% drop in overhead costs."
     },
     {
-     "label": "Collectibles now the core",
-     "text": "Collectibles sales rose 47% to $376.6M, over half of all sales. Video games fell about 42% to $214.3M and pre-owned fell about 19%."
+     "label": "Sales keep shrinking",
+     "text": "Net sales fell 9.1% to $746.0M, below the roughly $772M analysts expected, mainly from store closures and selling the French business. U.S. sales rose 3.7% to $639.6M."
     },
     {
-     "label": "Shrinking footprint",
-     "text": "Sales fell on store closures and the sale of the French business, so Europe went to zero. U.S. sales still grew 3.7% to $639.6M."
+     "label": "Huge cash and eBay stake",
+     "text": "GameStop holds $5.2B in cash and short-term securities, plus $5.3B in eBay stock (43.4M shares), so investments now matter as much as stores."
     },
     {
-     "label": "Balance sheet bets",
-     "text": "About $5.2B in cash plus a $5.3B eBay stake. A $430.5M loss on a convertible-debt exchange cut net income to $33.3M, and no outlook was given."
+     "label": "Reported profit is noisy",
+     "text": "Adjusted net income rose to $175.3M, but net income under standard accounting fell to $33.3M from $77.1M. A $430.5M loss on a convertible note exchange outweighed a $330.7M gain on eBay shares."
     }
    ]
   }
