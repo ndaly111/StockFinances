@@ -1,36 +1,36 @@
 {
  "ticker": "MAMA",
- "updated": "2026-12-11T09:37Z",
+ "updated": "2026-12-11T13:43Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -23.8,
   "basis": "close",
-  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on labor overruns; the promised fourth-quarter fix has no number attached.",
+  "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% on a labor-cost blowup. Management promises a Q4 fix without giving a number.",
   "takeaways": [
    {
     "label": "Margin collapse",
-    "text": "Gross margin fell to 15.1% from 23.6%, turning a year-ago profit into a $1.4M net loss. Adjusted EBITDA swung to a $0.5M loss from $3.8M."
+    "text": "Gross margin fell to 15.1% from 23.6% a year ago. Operating income swung to a $3.2M loss, and adjusted EBITDA to a $0.5M loss from $3.8M profit."
    },
    {
-    "label": "Fix is unproven",
-    "text": "Management blames temporary construction-related labor and overtime at East Rutherford. It cites new plant management and tighter labor controls, expects a 'material' Q4 improvement, gives no figure, and keeps its long-term margin target."
+    "label": "Self-inflicted, but unproven fix",
+    "text": "Management blames overtime and temporary labor at East Rutherford during construction. It replaced plant management and added controls, but promised only a 'material' Q4 improvement, with no figure. Long-term margin targets are unchanged."
    },
    {
-    "label": "Execution slips",
-    "text": "About $2M of requested sales missed the quarter because production was delayed, and the chief operating officer is retiring. Both undercut the claim that this is a one-off."
+    "label": "Demand still solid",
+    "text": "Revenue rose to $53.9M, and about $2M of orders slipped into November. Kroger launched in 100+ stores, and a Costco promotion runs across all eight regions through Q4."
    },
    {
-    "label": "Demand and cash intact",
-    "text": "New placements at BJ's, Sam's Club and Kroger, plus a national Costco promotion in Q4. Cash is $137.4M against $4.5M of debt, so the problem is operations rather than funding."
+    "label": "Cash cushion, COO exit",
+    "text": "Cash is $137.4M against $4.5M of debt after the July stock sale. Interest income cushioned the net loss to $1.4M. COO Skip Tappan is retiring."
    }
   ],
   "transcript_read": false,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/1520358/000149315226055865/ex99-1.htm",
+   "https://www.panabee.com/news/mama-s-creations-earnings-q3-2027",
    "https://finviz.com/news/431416/mamas-creations-reports-third-quarter-fiscal-2027-financial-results",
-   "https://site.financialmodelingprep.com/market-news/mamas-creations-nasdaq-mama-reports-q3-loss-misses-estimates-expects-q4-improvement",
-   "https://www.panabee.com/news/mama-s-creations-earnings-q3-2027"
+   "https://site.financialmodelingprep.com/market-news/mamas-creations-nasdaq-mama-reports-q3-loss-misses-estimates-expects-q4-improvement"
   ]
  },
  "history": [
