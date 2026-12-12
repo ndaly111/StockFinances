@@ -1,37 +1,37 @@
 {
  "ticker": "GME",
- "updated": "2026-12-12T01:03Z",
+ "updated": "2026-12-12T05:37Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -0.3,
   "basis": "close",
-  "verdict": "GameStop's operating profit hit a Q3 record on a much smaller, card-driven business, but sales missed and net income fell on a bond-exchange loss.",
+  "verdict": "GameStop's collectibles pivot and cost cuts drove record operating profit, but shrinking sales, a revenue miss and no guidance leave the outlook unclear.",
   "takeaways": [
    {
-    "label": "Record operating profit",
-    "text": "Operating income hit a third-quarter record $163.7M, up from $41.3M a year earlier. Operating margin rose to 21.9% from 5.0%."
+    "label": "Record profit, smaller sales",
+    "text": "Operating income hit a third-quarter record $163.7M versus $41.3M a year ago, even as sales fell 9.1% to $746.0M and missed analyst estimates."
    },
    {
-    "label": "Sales keep shrinking",
-    "text": "Sales fell 9.1% to $746.0M, from planned store closures and the sale of the French business. That fell short of analyst estimates, which ranged from $771M to $810M."
+    "label": "Collectibles now half of sales",
+    "text": "Collectibles jumped 47% to $376.6M, about half of sales, while video games fell to $214.3M from $372.6M. Gross margin rose to 45.9% from 33.3%."
    },
    {
-    "label": "Collectibles now half the business",
-    "text": "Collectibles, led by trading cards, jumped 47% to $376.6M. They are now 50.5% of sales, up from 31.2% a year ago."
+    "label": "Leaner cost base",
+    "text": "Selling and admin costs fell 19% to $179.2M. Store closures and the sale of the French business, which had $93.8M in sales last year, shrank revenue."
    },
    {
-    "label": "Net income hurt by one-offs",
-    "text": "Net income fell to $33.3M from $77.1M. A $430.5M loss on a convertible note exchange outweighed a $330.7M unrealized gain on eBay shares."
+    "label": "Huge eBay stake, no guidance",
+    "text": "GameStop holds 43.4M eBay shares worth $5.3B plus $5.2B in cash and short-term securities. Reported net income fell to $33.3M, and no outlook was given."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://investor.gamestop.com/news-releases/news-details/2026/GameStop-Discloses-Third-Quarter-2026-Results/default.aspx",
-   "https://www.morningstar.com/news/business-wire/20261208514344/gamestop-discloses-third-quarter-2026-results",
-   "https://finance.yahoo.com/markets/stocks/articles/gamestop-stock-slips-revenue-miss-221653513.html",
-   "https://in.investing.com/news/earnings/gamestop-stock-slips-on-revenue-miss-despite-record-q3-operating-income-5747203",
-   "https://www.gurufocus.com/news/9245865/gamestop-gme-q3-fy2026-earnings-eps-006-misses-022-estimate-revenue-7460m-misses-77162m-estimate"
+   "https://www.investing.com/news/earnings/gamestop-stock-slips-on-revenue-miss-despite-record-q3-operating-income-5074809",
+   "https://www.investing.com/news/company-news/gamestop-q3-operating-income-hits-record-1637m-on-margin-gains-93CH-5074779",
+   "https://www.stocktitan.net/news/GME/game-stop-discloses-third-quarter-2026-vbijpo4anma8.html",
+   "https://www.shacknews.com/article/151578/gamestop-gme-q3-2026-earnings-results",
+   "https://www.nasdaq.com/articles/gamestop-corp-reports-third-quarter-2026-operating-income-1637-million"
   ]
  },
  "history": [
