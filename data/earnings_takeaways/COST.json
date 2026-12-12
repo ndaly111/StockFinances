@@ -1,35 +1,35 @@
 {
  "ticker": "COST",
- "updated": "2026-12-12T13:41Z",
+ "updated": "2026-12-12T16:41Z",
  "last": {
   "date": "2026-12-10",
   "timing": "post",
   "move_pct": -1.6,
   "basis": "close",
-  "verdict": "Costco's sales were strong, but one-time tax and tariff-refund gains made the profit beat look bigger than it was.",
+  "verdict": "Costco's 26% profit jump is mostly one-time tax and tariff-refund gains; underlying profit grew about 14% on solid sales and traffic.",
   "takeaways": [
    {
-    "label": "Profit beat is flattered",
-    "text": "Reported EPS of $5.66 includes about $0.73 of one-time benefits. Without them, EPS was $4.93, in line with the roughly $4.93 analysts expected."
+    "label": "Headline flattered by one-offs",
+    "text": "EPS of $5.66 included $0.73 of one-time benefits, mainly tax deductions and tariff refunds. Without them it was about $4.93, in line with expectations and up 13.6%."
    },
    {
-    "label": "Real sales strength",
-    "text": "Comparable sales rose 7.7% excluding gas and currency, with US up 8.3%. Traffic rose 4.5% and online sales grew 19.6%."
+    "label": "Underlying sales strong",
+    "text": "Same-store sales rose 7.7% excluding gas prices and currency (US 8.3%). Traffic grew 4.5% and online sales jumped 19.6%, so demand looks healthy beyond price effects."
    },
    {
-    "label": "Steady membership base",
-    "text": "Paid members reached 84.6 million, up 4.0%. US and Canada renewal held at 92.4%, and membership fees rose 6.2% to $1.41 billion."
+    "label": "Spending is rising",
+    "text": "Capital spending jumped about 43% to $2.18 billion as Costco opened 9 warehouses, with 19 more planned this fiscal year. Operating cash flow still rose to $5.43 billion."
    },
    {
-    "label": "Valuation is the debate",
-    "text": "RBC's analyst said Costco is executing well but he struggles to justify the current valuation. The market cap is about $479 billion."
+    "label": "Membership growing steadily",
+    "text": "Membership fee income rose 6.2% to $1.41 billion, and paid memberships reached 84.6 million, up 4.0%. Costco also used part of the tariff refunds to cut prices."
    }
   ],
   "transcript_read": false,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
    "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
-   "https://gvwire.com/2026/12/10/costco-beats-quarterly-estimates-on-resilient-demand/"
+   "https://www.panabee.com/news/costco-earnings-q1-2027"
   ]
  },
  "history": [
