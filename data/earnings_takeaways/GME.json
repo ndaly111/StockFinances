@@ -1,37 +1,37 @@
 {
  "ticker": "GME",
- "updated": "2026-12-12T09:35Z",
+ "updated": "2026-12-12T13:42Z",
  "last": {
   "date": "2026-12-08",
   "timing": "post",
   "move_pct": -0.3,
   "basis": "close",
-  "verdict": "GameStop posted record quarterly operating profit even as total sales fell 9.1%, with collectibles now more than half of revenue.",
+  "verdict": "GameStop's store-closure sales decline hid a record third-quarter operating profit, as collectibles became half of sales and its eBay stake grew.",
   "takeaways": [
    {
-    "label": "Collectibles now the engine",
-    "text": "Collectibles sales rose 47% to $376.6M, just over half of net sales. Overall sales still fell 9.1% to $746.0M."
-   },
-   {
     "label": "Record operating profit",
-    "text": "Operating income hit a third-quarter record of $163.7M, so profitability improved even though sales shrank. Adjusted net income rose to $175.3M."
+    "text": "Operating income hit a third-quarter record of $163.7M, up from $41.3M a year earlier, even as net sales fell 9.1% to $746.0M on store closures and the sale of the French business."
    },
    {
-    "label": "Reported profit far lower",
-    "text": "Net income fell to $33.3M. A $430.5M loss on exchanging convertible notes outweighed a $330.7M unrealized gain on eBay shares."
+    "label": "Collectibles now half of sales",
+    "text": "Collectibles sales rose 47% to $376.6M, about 50.5% of total net sales. The business is now more collectibles than games, which drives the profit growth."
    },
    {
-    "label": "Sales missed, eBay stake looms",
-    "text": "Sales missed expectations, and one outlet had adjusted EPS of $0.30 against a $0.37 consensus. GameStop holds $5.3B of eBay stock and $5.2B in cash and short-term securities."
+    "label": "Paper gains and losses",
+    "text": "GAAP net income fell to $33.3M from $77.1M because of a $430.5M loss on a convertible note exchange, partly offset by a $330.7M unrealized gain on eBay shares. Adjusted net income rose to $175.3M."
+   },
+   {
+    "label": "eBay stake and no guidance",
+    "text": "GameStop holds about 43.4M eBay shares worth roughly $5.3B, plus $5.2B in cash and securities. Cohen's rejected $125-a-share bid for eBay is still in play. There was no earnings call and no guidance."
    }
   ],
   "transcript_read": false,
   "sources": [
    "https://www.morningstar.com/news/business-wire/20261208514344/gamestop-discloses-third-quarter-2026-results",
-   "https://chainstoreage.com/gamestop-posts-record-q3-operating-profit-sales-collectibles-surge",
    "https://www.shacknews.com/article/151578/gamestop-gme-q3-2026-earnings-results",
    "https://tweaktown.com/news/115192/gamestop-stock-dips-on-q3-sales-miss-despite-record-operating-income",
-   "https://247wallst.com/cards/gamestop-q3-2026-earnings-gme-01m9btq4y74gfq905b755nmfv4"
+   "https://chainstoreage.com/gamestop-posts-record-q3-operating-profit-sales-collectibles-surge",
+   "https://www.ibtimes.com.au/gamestop-record-operating-profit-collectibles-sales-1880165"
   ]
  },
  "history": [

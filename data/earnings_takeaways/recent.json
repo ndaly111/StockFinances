@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-12T09:36Z",
+ "updated": "2026-12-12T13:44Z",
  "reports": [
   {
    "ticker": "COST",
    "date": "2026-12-10",
    "move_pct": -1.6,
    "basis": "close",
-   "verdict": "Reported profit jumped 26%, but one-time tax and tariff-refund gains drove much of it. Underlying earnings met expectations, with strong sales and flat core margins.",
+   "verdict": "Costco's sales were strong, but one-time tax and tariff-refund gains made the profit beat look bigger than it was.",
    "takeaways": [
     {
-     "label": "Headline EPS flattered",
-     "text": "Diluted EPS of $5.66 includes $0.73 of one-time benefits. Excluding them, EPS was about $4.93, in line with expectations, and adjusted growth was roughly 13.6%."
+     "label": "Profit beat is flattered",
+     "text": "Reported EPS of $5.66 includes about $0.73 of one-time benefits. Without them, EPS was $4.93, in line with the roughly $4.93 analysts expected."
     },
     {
-     "label": "Sales and traffic strong",
-     "text": "Comparable sales rose 7.7% excluding gas and currency, with US up 8.3%. Shopper traffic grew 4.5% and online sales rose 19.6%."
+     "label": "Real sales strength",
+     "text": "Comparable sales rose 7.7% excluding gas and currency, with US up 8.3%. Traffic rose 4.5% and online sales grew 19.6%."
     },
     {
-     "label": "Core margin flat",
-     "text": "Tariff refunds added 0.20 percentage points to gross margin. Excluding them, core margin improved only 0.01 points, so the refunds are not a repeatable profit source."
+     "label": "Steady membership base",
+     "text": "Paid members reached 84.6 million, up 4.0%. US and Canada renewal held at 92.4%, and membership fees rose 6.2% to $1.41 billion."
     },
     {
-     "label": "Spending and cash",
-     "text": "Capital spending jumped 43% to $2.18 billion. A $30-per-share special dividend, about $13.3 billion, was payable at quarter-end."
+     "label": "Valuation is the debate",
+     "text": "RBC's analyst said Costco is executing well but he struggles to justify the current valuation. The market cap is about $479 billion."
     }
    ]
   },
@@ -132,23 +132,23 @@
    "date": "2026-12-08",
    "move_pct": -0.3,
    "basis": "close",
-   "verdict": "GameStop posted record quarterly operating profit even as total sales fell 9.1%, with collectibles now more than half of revenue.",
+   "verdict": "GameStop's store-closure sales decline hid a record third-quarter operating profit, as collectibles became half of sales and its eBay stake grew.",
    "takeaways": [
     {
-     "label": "Collectibles now the engine",
-     "text": "Collectibles sales rose 47% to $376.6M, just over half of net sales. Overall sales still fell 9.1% to $746.0M."
-    },
-    {
      "label": "Record operating profit",
-     "text": "Operating income hit a third-quarter record of $163.7M, so profitability improved even though sales shrank. Adjusted net income rose to $175.3M."
+     "text": "Operating income hit a third-quarter record of $163.7M, up from $41.3M a year earlier, even as net sales fell 9.1% to $746.0M on store closures and the sale of the French business."
     },
     {
-     "label": "Reported profit far lower",
-     "text": "Net income fell to $33.3M. A $430.5M loss on exchanging convertible notes outweighed a $330.7M unrealized gain on eBay shares."
+     "label": "Collectibles now half of sales",
+     "text": "Collectibles sales rose 47% to $376.6M, about 50.5% of total net sales. The business is now more collectibles than games, which drives the profit growth."
     },
     {
-     "label": "Sales missed, eBay stake looms",
-     "text": "Sales missed expectations, and one outlet had adjusted EPS of $0.30 against a $0.37 consensus. GameStop holds $5.3B of eBay stock and $5.2B in cash and short-term securities."
+     "label": "Paper gains and losses",
+     "text": "GAAP net income fell to $33.3M from $77.1M because of a $430.5M loss on a convertible note exchange, partly offset by a $330.7M unrealized gain on eBay shares. Adjusted net income rose to $175.3M."
+    },
+    {
+     "label": "eBay stake and no guidance",
+     "text": "GameStop holds about 43.4M eBay shares worth roughly $5.3B, plus $5.2B in cash and securities. Cohen's rejected $125-a-share bid for eBay is still in play. There was no earnings call and no guidance."
     }
    ]
   }

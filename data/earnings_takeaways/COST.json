@@ -1,35 +1,35 @@
 {
  "ticker": "COST",
- "updated": "2026-12-12T09:34Z",
+ "updated": "2026-12-12T13:41Z",
  "last": {
   "date": "2026-12-10",
   "timing": "post",
   "move_pct": -1.6,
   "basis": "close",
-  "verdict": "Reported profit jumped 26%, but one-time tax and tariff-refund gains drove much of it. Underlying earnings met expectations, with strong sales and flat core margins.",
+  "verdict": "Costco's sales were strong, but one-time tax and tariff-refund gains made the profit beat look bigger than it was.",
   "takeaways": [
    {
-    "label": "Headline EPS flattered",
-    "text": "Diluted EPS of $5.66 includes $0.73 of one-time benefits. Excluding them, EPS was about $4.93, in line with expectations, and adjusted growth was roughly 13.6%."
+    "label": "Profit beat is flattered",
+    "text": "Reported EPS of $5.66 includes about $0.73 of one-time benefits. Without them, EPS was $4.93, in line with the roughly $4.93 analysts expected."
    },
    {
-    "label": "Sales and traffic strong",
-    "text": "Comparable sales rose 7.7% excluding gas and currency, with US up 8.3%. Shopper traffic grew 4.5% and online sales rose 19.6%."
+    "label": "Real sales strength",
+    "text": "Comparable sales rose 7.7% excluding gas and currency, with US up 8.3%. Traffic rose 4.5% and online sales grew 19.6%."
    },
    {
-    "label": "Core margin flat",
-    "text": "Tariff refunds added 0.20 percentage points to gross margin. Excluding them, core margin improved only 0.01 points, so the refunds are not a repeatable profit source."
+    "label": "Steady membership base",
+    "text": "Paid members reached 84.6 million, up 4.0%. US and Canada renewal held at 92.4%, and membership fees rose 6.2% to $1.41 billion."
    },
    {
-    "label": "Spending and cash",
-    "text": "Capital spending jumped 43% to $2.18 billion. A $30-per-share special dividend, about $13.3 billion, was payable at quarter-end."
+    "label": "Valuation is the debate",
+    "text": "RBC's analyst said Costco is executing well but he struggles to justify the current valuation. The market cap is about $479 billion."
    }
   ],
   "transcript_read": false,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
    "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
-   "https://www.panabee.com/news/costco-earnings-q1-2027"
+   "https://gvwire.com/2026/12/10/costco-beats-quarterly-estimates-on-resilient-demand/"
   ]
  },
  "history": [
