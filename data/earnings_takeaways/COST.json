@@ -1,33 +1,35 @@
 {
  "ticker": "COST",
- "updated": "2026-12-12T05:34Z",
+ "updated": "2026-12-12T09:34Z",
  "last": {
   "date": "2026-12-10",
   "timing": "post",
   "move_pct": -1.6,
   "basis": "close",
-  "verdict": "Costco's sales and profit grew strongly, and comparable sales rose 7.7%. About $0.73 of the $5.66 per share came from one-time tax and tariff-refund items.",
+  "verdict": "Reported profit jumped 26%, but one-time tax and tariff-refund gains drove much of it. Underlying earnings met expectations, with strong sales and flat core margins.",
   "takeaways": [
    {
-    "label": "Underlying sales accelerated",
-    "text": "Comparable sales excluding gas and currency rose 7.7% (US 8.3%), up from 6.7% last quarter. Online sales grew 19.6%, and total sales rose 12.7% to $74.4 billion."
+    "label": "Headline EPS flattered",
+    "text": "Diluted EPS of $5.66 includes $0.73 of one-time benefits. Excluding them, EPS was about $4.93, in line with expectations, and adjusted growth was roughly 13.6%."
    },
    {
-    "label": "Profit boosted by one-offs",
-    "text": "Earnings of $5.66 a share (up from $4.50) include about $0.73 of tax and tariff-refund benefits. Operating income still rose about 19% to $2.9 billion."
+    "label": "Sales and traffic strong",
+    "text": "Comparable sales rose 7.7% excluding gas and currency, with US up 8.3%. Shopper traffic grew 4.5% and online sales rose 19.6%."
    },
    {
-    "label": "Special dividend declared",
-    "text": "A $30-a-share special dividend leaves $13.3 billion owed to shareholders at quarter-end. That cuts equity from $35.8 billion to $23.9 billion once paid."
+    "label": "Core margin flat",
+    "text": "Tariff refunds added 0.20 percentage points to gross margin. Excluding them, core margin improved only 0.01 points, so the refunds are not a repeatable profit source."
    },
    {
-    "label": "Spending ramping up",
-    "text": "Capital spending rose about 43% to $2.2 billion for the quarter. Cash from operations grew 16% to $5.4 billion, so it covered the spending comfortably."
+    "label": "Spending and cash",
+    "text": "Capital spending jumped 43% to $2.18 billion. A $30-per-share special dividend, about $13.3 billion, was payable at quarter-end."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm"
+   "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+   "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
+   "https://www.panabee.com/news/costco-earnings-q1-2027"
   ]
  },
  "history": [
