@@ -1,28 +1,28 @@
 {
  "ticker": "COST",
- "updated": "2026-12-12T01:02Z",
+ "updated": "2026-12-12T05:34Z",
  "last": {
   "date": "2026-12-10",
   "timing": "post",
   "move_pct": -1.6,
-  "basis": "after hours",
-  "verdict": "Costco's sales and operating profit grew strongly, but about $0.73 of the $5.66 per share came from one-time tax and tariff-refund benefits.",
+  "basis": "close",
+  "verdict": "Costco's sales and profit grew strongly, and comparable sales rose 7.7%. About $0.73 of the $5.66 per share came from one-time tax and tariff-refund items.",
   "takeaways": [
    {
-    "label": "Underlying profit solid",
-    "text": "Stripping out about $0.73 of tax and tariff-refund benefits, earnings were roughly $4.93 a share, about 14% above last year's comparable $4.34. Operating income rose 19% to $2.92 billion."
+    "label": "Underlying sales accelerated",
+    "text": "Comparable sales excluding gas and currency rose 7.7% (US 8.3%), up from 6.7% last quarter. Online sales grew 19.6%, and total sales rose 12.7% to $74.4 billion."
    },
    {
-    "label": "Broad sales strength",
-    "text": "Sales rose 12.7% to $74.4 billion. Excluding gas prices and currency, same-store sales grew 7.7% (U.S. 8.3%), and online-initiated sales rose 19.6%."
+    "label": "Profit boosted by one-offs",
+    "text": "Earnings of $5.66 a share (up from $4.50) include about $0.73 of tax and tariff-refund benefits. Operating income still rose about 19% to $2.9 billion."
    },
    {
-    "label": "$30 special dividend",
-    "text": "Costco declared a $30-a-share special dividend. About $13.3 billion is now owed to shareholders, which cut total equity from $35.8 billion to $23.9 billion."
+    "label": "Special dividend declared",
+    "text": "A $30-a-share special dividend leaves $13.3 billion owed to shareholders at quarter-end. That cuts equity from $35.8 billion to $23.9 billion once paid."
    },
    {
-    "label": "Heavier spending",
-    "text": "Spending on new buildings and equipment jumped 43% to $2.18 billion for the quarter, and inventory grew about 18% since August, to $22.7 billion."
+    "label": "Spending ramping up",
+    "text": "Capital spending rose about 43% to $2.2 billion for the quarter. Cash from operations grew 16% to $5.4 billion, so it covered the spending comfortably."
    }
   ],
   "transcript_read": false,
