@@ -1,28 +1,28 @@
 {
  "ticker": "COST",
- "updated": "2026-12-12T16:41Z",
+ "updated": "2026-12-12T21:22Z",
  "last": {
   "date": "2026-12-10",
   "timing": "post",
   "move_pct": -1.6,
   "basis": "close",
-  "verdict": "Costco's 26% profit jump is mostly one-time tax and tariff-refund gains; underlying profit grew about 14% on solid sales and traffic.",
+  "verdict": "Costco's headline profit jump is mostly one-time tax and tariff-refund gains; underlying earnings grew about 13.5%, in line with expectations, on faster store sales.",
   "takeaways": [
    {
-    "label": "Headline flattered by one-offs",
-    "text": "EPS of $5.66 included $0.73 of one-time benefits, mainly tax deductions and tariff refunds. Without them it was about $4.93, in line with expectations and up 13.6%."
+    "label": "Headline profit flattered",
+    "text": "Earnings of $5.66 a share include $0.73 of one-time benefits. Without them, earnings were about $4.93, up roughly 13.5% and in line with analyst forecasts."
    },
    {
-    "label": "Underlying sales strong",
-    "text": "Same-store sales rose 7.7% excluding gas prices and currency (US 8.3%). Traffic grew 4.5% and online sales jumped 19.6%, so demand looks healthy beyond price effects."
-   },
-   {
-    "label": "Spending is rising",
-    "text": "Capital spending jumped about 43% to $2.18 billion as Costco opened 9 warehouses, with 19 more planned this fiscal year. Operating cash flow still rose to $5.43 billion."
+    "label": "Core sales accelerating",
+    "text": "Sales at stores open a year rose 7.7% excluding gas and currency, up from 6.7% last quarter, with traffic up 4.5%. Online sales grew 19.6%."
    },
    {
     "label": "Membership growing steadily",
-    "text": "Membership fee income rose 6.2% to $1.41 billion, and paid memberships reached 84.6 million, up 4.0%. Costco also used part of the tariff refunds to cut prices."
+    "text": "Membership fees rose 6.2% to $1.41 billion, and paid members grew 4.0% to 84.6 million, with no sign of slowing."
+   },
+   {
+    "label": "Spending ramping up",
+    "text": "Capital spending jumped to $2.18 billion from $1.53 billion a year ago, as Costco plans 19 more warehouses this year to reach 967."
    }
   ],
   "transcript_read": false,
