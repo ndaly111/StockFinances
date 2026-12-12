@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-11T09:38Z",
+ "updated": "2026-12-12T01:04Z",
  "reports": [
   {
    "ticker": "COST",
    "date": "2026-12-10",
-   "move_pct": 0.4,
+   "move_pct": -1.6,
    "basis": "after hours",
-   "verdict": "Costco's real sales growth sped up, but about $0.73 of the $5.66 profit per share came from one-time tax and tariff-refund gains.",
+   "verdict": "Costco's sales and operating profit grew strongly, but about $0.73 of the $5.66 per share came from one-time tax and tariff-refund benefits.",
    "takeaways": [
     {
-     "label": "Strong underlying sales",
-     "text": "Sales at stores open a year rose 7.7% excluding gas and currency, up from 6.7% last quarter. Online sales grew 19.6%, and total sales rose 12.7% to $74.4B."
+     "label": "Underlying profit solid",
+     "text": "Stripping out about $0.73 of tax and tariff-refund benefits, earnings were roughly $4.93 a share, about 14% above last year's comparable $4.34. Operating income rose 19% to $2.92 billion."
     },
     {
-     "label": "Profit flattered by one-offs",
-     "text": "Earnings of $5.66 a share beat expectations of roughly $4.95. About $0.73 came from tax benefits ($0.47) and tariff refunds ($0.26). Without them, profit growth was about 14%."
+     "label": "Broad sales strength",
+     "text": "Sales rose 12.7% to $74.4 billion. Excluding gas prices and currency, same-store sales grew 7.7% (U.S. 8.3%), and online-initiated sales rose 19.6%."
     },
     {
-     "label": "Special dividend costs income",
-     "text": "The $13.3B special dividend ($30 a share) will cut interest income by an estimated $420M\u2013$470M this fiscal year. That trims earnings $0.18\u2013$0.20 a share next quarter, rising to $0.31\u2013$0.34 by Q4."
+     "label": "$30 special dividend",
+     "text": "Costco declared a $30-a-share special dividend. About $13.3 billion is now owed to shareholders, which cut total equity from $35.8 billion to $23.9 billion."
     },
     {
-     "label": "Spending ramps up",
-     "text": "Spending on new and upgraded buildings and equipment jumped to $2.18B in the quarter from $1.53B a year earlier."
+     "label": "Heavier spending",
+     "text": "Spending on new buildings and equipment jumped 43% to $2.18 billion for the quarter, and inventory grew about 18% since August, to $22.7 billion."
     }
    ]
   },
@@ -81,23 +81,23 @@
    "date": "2026-12-08",
    "move_pct": -23.8,
    "basis": "close",
-   "verdict": "Sales grew 14%, but gross margin collapsed to 15.1% from 23.6% on labor overruns; the promised fourth-quarter fix has no number attached.",
+   "verdict": "Gross margin collapsed to 15.1% from 24% last quarter on a labor-cost blunder, and management is promising a fix without giving a number.",
    "takeaways": [
     {
      "label": "Margin collapse",
-     "text": "Gross margin fell to 15.1% from 23.6%, turning a year-ago profit into a $1.4M net loss. Adjusted EBITDA swung to a $0.5M loss from $3.8M."
+     "text": "Gross margin fell to 15.1% from 23.6% a year ago, even as sales rose 14% to $53.9M. The result was a $3.2M operating loss versus a $0.8M profit."
     },
     {
-     "label": "Fix is unproven",
-     "text": "Management blames temporary construction-related labor and overtime at East Rutherford. It cites new plant management and tighter labor controls, expects a 'material' Q4 improvement, gives no figure, and keeps its long-term margin target."
+     "label": "Self-inflicted cause",
+     "text": "Temporary labor and overtime at the East Rutherford plant ran far above plan during construction without producing more output. Management replaced plant leadership and now approves labor in advance, with daily tracking."
     },
     {
-     "label": "Execution slips",
-     "text": "About $2M of requested sales missed the quarter because production was delayed, and the chief operating officer is retiring. Both undercut the claim that this is a one-off."
+     "label": "Fix unquantified",
+     "text": "Management expects a 'material' margin improvement in Q4 but gave no figure. It says long-term targets are unchanged and cites a similar recovery to 27.0% two years ago."
     },
     {
-     "label": "Demand and cash intact",
-     "text": "New placements at BJ's, Sam's Club and Kroger, plus a national Costco promotion in Q4. Cash is $137.4M against $4.5M of debt, so the problem is operations rather than funding."
+     "label": "Cash cushion, new COO exit",
+     "text": "Cash is $137.4M against $4.5M of debt. Interest on that cash added about $1.2M, which softened the loss. The COO is also retiring, and about $2M of orders slipped into November."
     }
    ]
   },
@@ -132,23 +132,23 @@
    "date": "2026-12-08",
    "move_pct": -0.3,
    "basis": "close",
-   "verdict": "GameStop posted record operating profit on a collectibles boom and lower costs, even as total sales fell 9% and missed estimates.",
+   "verdict": "GameStop's operating profit hit a Q3 record on a much smaller, card-driven business, but sales missed and net income fell on a bond-exchange loss.",
    "takeaways": [
     {
-     "label": "Profit surge, sales slump",
-     "text": "Operating income hit a third-quarter record $163.7M, up from $41.3M, as gross margin jumped to 45.9% from 33.3% and overhead fell 19%. Sales fell 9% to $746.0M."
+     "label": "Record operating profit",
+     "text": "Operating income hit a third-quarter record $163.7M, up from $41.3M a year earlier. Operating margin rose to 21.9% from 5.0%."
     },
     {
-     "label": "Business shifting to collectibles",
-     "text": "Collectibles are now half of sales ($376.6M, up 47%), while video games fell about 42% to $214.3M. Fewer stores and the sold French business also cut sales."
+     "label": "Sales keep shrinking",
+     "text": "Sales fell 9.1% to $746.0M, from planned store closures and the sale of the French business. That fell short of analyst estimates, which ranged from $771M to $810M."
     },
     {
-     "label": "Earnings noise from eBay stake",
-     "text": "Net income fell to $33.3M from $77.1M, mainly due to a $430.5M loss on a convertible note exchange. Holdings include a $5.3B eBay stake and $5.1B cash."
+     "label": "Collectibles now half the business",
+     "text": "Collectibles, led by trading cards, jumped 47% to $376.6M. They are now 50.5% of sales, up from 31.2% a year ago."
     },
     {
-     "label": "No outlook given",
-     "text": "No financial guidance was provided for the next quarter or year, unlike last quarter's raised profit forecast. Adjusted EPS of $0.30 narrowly beat the $0.29 consensus."
+     "label": "Net income hurt by one-offs",
+     "text": "Net income fell to $33.3M from $77.1M. A $430.5M loss on a convertible note exchange outweighed a $330.7M unrealized gain on eBay shares."
     }
    ]
   }
