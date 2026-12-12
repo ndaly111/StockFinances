@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-11T21:18Z",
+ "updated": "2026-12-12T01:04Z",
  "reports": [
   {
    "ticker": "COST",
    "date": "2026-12-10",
    "move_pct": -1.6,
-   "basis": "close",
-   "verdict": "Costco's $5.66 profit per share was inflated by one-time tax and tariff-refund gains; excluding them it was about $4.93, roughly matching forecasts.",
+   "basis": "after hours",
+   "verdict": "Costco's sales and operating profit grew strongly, but about $0.73 of the $5.66 per share came from one-time tax and tariff-refund benefits.",
    "takeaways": [
     {
-     "label": "Headline profit flattered",
-     "text": "Tax breaks from the $30 special dividend ($0.34) and stock pay ($0.13), plus tariff refunds ($0.26), add up to $0.73. Stripping them out leaves about $4.93, near the $4.93\u20134.95 analysts expected."
+     "label": "Underlying profit solid",
+     "text": "Stripping out about $0.73 of tax and tariff-refund benefits, earnings were roughly $4.93 a share, about 14% above last year's comparable $4.34. Operating income rose 19% to $2.92 billion."
     },
     {
-     "label": "Sales growth accelerating",
-     "text": "Sales at stores open over a year rose 7.7% excluding gasoline and currency, up from 6.7% last quarter. Online sales grew 19.6%, and operating income rose about 19% to $2.9 billion."
+     "label": "Broad sales strength",
+     "text": "Sales rose 12.7% to $74.4 billion. Excluding gas prices and currency, same-store sales grew 7.7% (U.S. 8.3%), and online-initiated sales rose 19.6%."
     },
     {
-     "label": "Record $30 special dividend",
-     "text": "Costco paid roughly $13.3 billion, double its 2023 special payout of $15 a share. It still holds $22.3 billion in cash, though shareholders' equity fell from $35.8 billion to $23.9 billion."
+     "label": "$30 special dividend",
+     "text": "Costco declared a $30-a-share special dividend. About $13.3 billion is now owed to shareholders, which cut total equity from $35.8 billion to $23.9 billion."
     },
     {
-     "label": "Spending ramping up",
-     "text": "Spending on new and upgraded buildings and equipment rose to $2.18 billion in the quarter from $1.53 billion a year ago, with 951 warehouses now open."
+     "label": "Heavier spending",
+     "text": "Spending on new buildings and equipment jumped 43% to $2.18 billion for the quarter, and inventory grew about 18% since August, to $22.7 billion."
     }
    ]
   },
@@ -132,23 +132,23 @@
    "date": "2026-12-08",
    "move_pct": -0.3,
    "basis": "close",
-   "verdict": "GameStop's core business shrank, but record operating profit and a $5.2 billion cash pile, plus eBay shares, show cost cuts and collectibles are driving earnings.",
+   "verdict": "GameStop's operating profit hit a Q3 record on a much smaller, card-driven business, but sales missed and net income fell on a bond-exchange loss.",
    "takeaways": [
     {
      "label": "Record operating profit",
-     "text": "Operating income hit a third-quarter record of $163.7M, up from $41.3M a year earlier, even though total sales fell 9.1% to $746.0M."
+     "text": "Operating income hit a third-quarter record $163.7M, up from $41.3M a year earlier. Operating margin rose to 21.9% from 5.0%."
     },
     {
-     "label": "Collectibles now the engine",
-     "text": "Collectibles sales jumped 47% to $376.6M, just over half of all sales. U.S. sales grew 3.7% to $639.6M. Store closures and the sale of the French business pulled the total down."
+     "label": "Sales keep shrinking",
+     "text": "Sales fell 9.1% to $746.0M, from planned store closures and the sale of the French business. That fell short of analyst estimates, which ranged from $771M to $810M."
     },
     {
-     "label": "Headline profit is noisy",
-     "text": "Net income fell to $33.3M from $77.1M, hit by a $430.5M loss on a convertible note exchange. A $330.7M unrealized gain on eBay shares partly offset it. Adjusted net income was $175.3M."
+     "label": "Collectibles now half the business",
+     "text": "Collectibles, led by trading cards, jumped 47% to $376.6M. They are now 50.5% of sales, up from 31.2% a year ago."
     },
     {
-     "label": "Huge balance sheet",
-     "text": "GameStop held $5.2B in cash and short-term securities, plus eBay stock valued at $5.3B, so the balance sheet matters more than the shrinking store base."
+     "label": "Net income hurt by one-offs",
+     "text": "Net income fell to $33.3M from $77.1M. A $430.5M loss on a convertible note exchange outweighed a $330.7M unrealized gain on eBay shares."
     }
    ]
   }
