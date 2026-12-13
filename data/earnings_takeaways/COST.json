@@ -1,36 +1,36 @@
 {
  "ticker": "COST",
- "updated": "2026-12-13T01:02Z",
+ "updated": "2026-12-13T05:36Z",
  "last": {
   "date": "2026-12-10",
   "timing": "post",
   "move_pct": -1.6,
   "basis": "close",
-  "verdict": "Costco's core sales grew a strong 7.7%, but about a third of the 26% profit jump came from one-time tax and tariff-refund gains.",
+  "verdict": "Costco's $5.66 profit per share beat forecasts, but one-time tax and tariff gains drove it. Without them it was $4.93, about in line.",
   "takeaways": [
    {
-    "label": "Profit boosted by one-offs",
-    "text": "Earnings rose to $5.66 a share from $4.50. One-time tax and tariff-refund benefits added $0.73 a share. Excluding them, profit grew roughly 13-14%, per one analyst summary."
+    "label": "Beat flattered by one-offs",
+    "text": "Earnings of $5.66 per share include 73 cents of one-time gains: tariff refunds (26c), special-dividend tax benefit (34c) and stock-pay tax benefit (13c). Without them: $4.93, versus roughly $4.92 expected."
    },
    {
-    "label": "Sales stayed strong",
-    "text": "Comparable sales rose 7.7% excluding gas and currency swings, with the U.S. up 8.3%. Online sales grew 19.6%. Reuters said shoppers across income groups kept buying before the holidays."
+    "label": "Underlying sales strong",
+    "text": "Same-store sales rose 7.7% excluding gas prices and currency, with the U.S. at 8.3%. Online-initiated sales grew 19.6%, and total sales rose 12.7% to $74.4 billion."
    },
    {
-    "label": "Loyal, growing membership",
-    "text": "Paid memberships rose 4.0% to 84.6 million. 92.4% of U.S. and Canadian members renewed. Membership fees brought in $1.41 billion, up from $1.33 billion."
+    "label": "Spending ramping up",
+    "text": "Spending on new and upgraded warehouses jumped to $2.18 billion from $1.53 billion a year earlier. Inventory rose to $22.7 billion from $19.3 billion at fiscal year-end."
    },
    {
-    "label": "Spending ramps up",
-    "text": "Costco spent $2.18 billion on buildings and equipment, up from $1.53 billion a year earlier. It plans 19 more warehouses this fiscal year and expects to end with 967."
+    "label": "Special dividend coming",
+    "text": "A $13.3 billion dividend payable sits on the balance sheet from the $30-per-share special dividend. Cash was still $22.3 billion at quarter-end."
    }
   ],
   "transcript_read": false,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
-   "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
-   "https://gvwire.com/2026/12/10/costco-beats-quarterly-estimates-on-resilient-demand/",
-   "https://www.panabee.com/news/costco-earnings-q1-2027"
+   "https://finance.yahoo.com/markets/stocks/articles/costco-fiscal-q1-earnings-snapshot-212612681.html",
+   "https://www.fxleaders.com/news/2026/12/10/cost-stock-rebounds-as-costco-revenue-and-earnings-beat-forecasts/",
+   "https://www.fool.com/earnings/call-transcripts/2026/12/11/costco-cost-q1-2027-earnings-call-transcript/"
   ]
  },
  "history": [

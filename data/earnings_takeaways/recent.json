@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-13T01:04Z",
+ "updated": "2026-12-13T05:38Z",
  "reports": [
   {
    "ticker": "COST",
    "date": "2026-12-10",
    "move_pct": -1.6,
    "basis": "close",
-   "verdict": "Costco's core sales grew a strong 7.7%, but about a third of the 26% profit jump came from one-time tax and tariff-refund gains.",
+   "verdict": "Costco's $5.66 profit per share beat forecasts, but one-time tax and tariff gains drove it. Without them it was $4.93, about in line.",
    "takeaways": [
     {
-     "label": "Profit boosted by one-offs",
-     "text": "Earnings rose to $5.66 a share from $4.50. One-time tax and tariff-refund benefits added $0.73 a share. Excluding them, profit grew roughly 13-14%, per one analyst summary."
+     "label": "Beat flattered by one-offs",
+     "text": "Earnings of $5.66 per share include 73 cents of one-time gains: tariff refunds (26c), special-dividend tax benefit (34c) and stock-pay tax benefit (13c). Without them: $4.93, versus roughly $4.92 expected."
     },
     {
-     "label": "Sales stayed strong",
-     "text": "Comparable sales rose 7.7% excluding gas and currency swings, with the U.S. up 8.3%. Online sales grew 19.6%. Reuters said shoppers across income groups kept buying before the holidays."
+     "label": "Underlying sales strong",
+     "text": "Same-store sales rose 7.7% excluding gas prices and currency, with the U.S. at 8.3%. Online-initiated sales grew 19.6%, and total sales rose 12.7% to $74.4 billion."
     },
     {
-     "label": "Loyal, growing membership",
-     "text": "Paid memberships rose 4.0% to 84.6 million. 92.4% of U.S. and Canadian members renewed. Membership fees brought in $1.41 billion, up from $1.33 billion."
+     "label": "Spending ramping up",
+     "text": "Spending on new and upgraded warehouses jumped to $2.18 billion from $1.53 billion a year earlier. Inventory rose to $22.7 billion from $19.3 billion at fiscal year-end."
     },
     {
-     "label": "Spending ramps up",
-     "text": "Costco spent $2.18 billion on buildings and equipment, up from $1.53 billion a year earlier. It plans 19 more warehouses this fiscal year and expects to end with 967."
+     "label": "Special dividend coming",
+     "text": "A $13.3 billion dividend payable sits on the balance sheet from the $30-per-share special dividend. Cash was still $22.3 billion at quarter-end."
     }
    ]
   },
@@ -73,82 +73,6 @@
     {
      "label": "Guarantee exposure growing",
      "text": "Broadcom's residual value guarantees were $1.5B at fiscal year-end and are expected to reach about $50B by the end of fiscal 2027, a new risk."
-    }
-   ]
-  },
-  {
-   "ticker": "MAMA",
-   "date": "2026-12-08",
-   "move_pct": -23.8,
-   "basis": "close",
-   "verdict": "Gross margin collapsed to 15.1% from 24% last quarter on a labor-cost blunder, and management is promising a fix without giving a number.",
-   "takeaways": [
-    {
-     "label": "Margin collapse",
-     "text": "Gross margin fell to 15.1% from 23.6% a year ago, even as sales rose 14% to $53.9M. The result was a $3.2M operating loss versus a $0.8M profit."
-    },
-    {
-     "label": "Self-inflicted cause",
-     "text": "Temporary labor and overtime at the East Rutherford plant ran far above plan during construction without producing more output. Management replaced plant leadership and now approves labor in advance, with daily tracking."
-    },
-    {
-     "label": "Fix unquantified",
-     "text": "Management expects a 'material' margin improvement in Q4 but gave no figure. It says long-term targets are unchanged and cites a similar recovery to 27.0% two years ago."
-    },
-    {
-     "label": "Cash cushion, new COO exit",
-     "text": "Cash is $137.4M against $4.5M of debt. Interest on that cash added about $1.2M, which softened the loss. The COO is also retiring, and about $2M of orders slipped into November."
-    }
-   ]
-  },
-  {
-   "ticker": "LULU",
-   "date": "2026-12-08",
-   "move_pct": 3.7,
-   "basis": "close",
-   "verdict": "Lululemon is quitting footwear, and U.S. sales are sliding faster than expected. Its full-year profit guidance holds up only because of tariff refunds.",
-   "takeaways": [
-    {
-     "label": "U.S. demand keeps worsening",
-     "text": "Americas comparable sales fell 19% and total revenue fell 9% to $2.3 billion. The CFO said the holiday season \"has not started as expected,\" with U.S. sales softer than planned.",
-     "": ""
-    },
-    {
-     "label": "Holiday outlook cut hard",
-     "text": "Fourth-quarter revenue is guided down 14\u201317%, worse than the roughly 10.7% decline analysts expected. Full-year sales are now seen down 7\u20138%, versus 5\u20137% in September."
-    },
-    {
-     "label": "Profit propped by refunds",
-     "text": "Third-quarter EPS of $1.74 includes $0.56 from tariff refunds. Without them, profit would have been far lower. Selling and admin costs rose to 45.7% of sales from 38.5%, so operating margin fell to 11.4%."
-    },
-    {
-     "label": "Footwear exit",
-     "text": "The company will stop selling footwear in the first half of 2027, with $30\u201335 million of charges in the fourth quarter. The new CEO said it \"let our assortment get too broad.\""
-    }
-   ]
-  },
-  {
-   "ticker": "GME",
-   "date": "2026-12-08",
-   "move_pct": -0.3,
-   "basis": "close",
-   "verdict": "GameStop's profit is now driven by collectibles, which are over half of sales, while the shrinking store base cut revenue 9% to $746 million.",
-   "takeaways": [
-    {
-     "label": "Collectibles take over",
-     "text": "Collectibles sales rose 47% to $376.6M, just over half of net sales. Store closures and the sale of the French business pulled total sales down 9.1% to $746.0M."
-    },
-    {
-     "label": "Record operating profit",
-     "text": "Operating income reached a third-quarter record of $163.7M, up from $41.3M a year earlier. The operating margin widened to 21.9% from 5.0%."
-    },
-    {
-     "label": "GAAP profit fell",
-     "text": "Net income dropped to $33.3M from $77.1M. Higher taxes and a $430.5M loss on the convertible note exchange weighed on it, partly offset by a $330.7M gain on eBay shares."
-    },
-    {
-     "label": "Huge cash and eBay stake",
-     "text": "GameStop holds about $5.2B in cash and short-term securities, plus 43.4M eBay shares worth $5.3B. Coverage found no guidance for the next quarter or the full year."
     }
    ]
   }
