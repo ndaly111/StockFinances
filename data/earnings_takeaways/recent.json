@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-12T21:26Z",
+ "updated": "2026-12-13T01:04Z",
  "reports": [
   {
    "ticker": "COST",
    "date": "2026-12-10",
    "move_pct": -1.6,
    "basis": "close",
-   "verdict": "Costco's headline profit jump is mostly one-time tax and tariff-refund gains; underlying earnings grew about 13.5%, in line with expectations, on faster store sales.",
+   "verdict": "Costco's core sales grew a strong 7.7%, but about a third of the 26% profit jump came from one-time tax and tariff-refund gains.",
    "takeaways": [
     {
-     "label": "Headline profit flattered",
-     "text": "Earnings of $5.66 a share include $0.73 of one-time benefits. Without them, earnings were about $4.93, up roughly 13.5% and in line with analyst forecasts."
+     "label": "Profit boosted by one-offs",
+     "text": "Earnings rose to $5.66 a share from $4.50. One-time tax and tariff-refund benefits added $0.73 a share. Excluding them, profit grew roughly 13-14%, per one analyst summary."
     },
     {
-     "label": "Core sales accelerating",
-     "text": "Sales at stores open a year rose 7.7% excluding gas and currency, up from 6.7% last quarter, with traffic up 4.5%. Online sales grew 19.6%."
+     "label": "Sales stayed strong",
+     "text": "Comparable sales rose 7.7% excluding gas and currency swings, with the U.S. up 8.3%. Online sales grew 19.6%. Reuters said shoppers across income groups kept buying before the holidays."
     },
     {
-     "label": "Membership growing steadily",
-     "text": "Membership fees rose 6.2% to $1.41 billion, and paid members grew 4.0% to 84.6 million, with no sign of slowing."
+     "label": "Loyal, growing membership",
+     "text": "Paid memberships rose 4.0% to 84.6 million. 92.4% of U.S. and Canadian members renewed. Membership fees brought in $1.41 billion, up from $1.33 billion."
     },
     {
-     "label": "Spending ramping up",
-     "text": "Capital spending jumped to $2.18 billion from $1.53 billion a year ago, as Costco plans 19 more warehouses this year to reach 967."
+     "label": "Spending ramps up",
+     "text": "Costco spent $2.18 billion on buildings and equipment, up from $1.53 billion a year earlier. It plans 19 more warehouses this fiscal year and expects to end with 967."
     }
    ]
   },
