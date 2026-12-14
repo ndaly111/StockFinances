@@ -1,35 +1,38 @@
 {
  "ticker": "COST",
- "updated": "2026-12-12T09:34Z",
+ "updated": "2026-12-13T09:38Z",
  "last": {
   "date": "2026-12-10",
   "timing": "post",
   "move_pct": -1.6,
   "basis": "close",
-  "verdict": "Reported profit jumped 26%, but one-time tax and tariff-refund gains drove much of it. Underlying earnings met expectations, with strong sales and flat core margins.",
+  "verdict": "Costco's sales were strong, but about $0.73 of the $5.66 per share came from one-time items. Without them, profit roughly matched forecasts.",
   "takeaways": [
    {
-    "label": "Headline EPS flattered",
-    "text": "Diluted EPS of $5.66 includes $0.73 of one-time benefits. Excluding them, EPS was about $4.93, in line with expectations, and adjusted growth was roughly 13.6%."
+    "label": "Beat is one-offs",
+    "text": "Earnings of $5.66 a share included $0.73 of tax and tariff-refund gains. Without them, about $4.93 was in line with forecasts of roughly $4.95."
    },
    {
-    "label": "Sales and traffic strong",
-    "text": "Comparable sales rose 7.7% excluding gas and currency, with US up 8.3%. Shopper traffic grew 4.5% and online sales rose 19.6%."
+    "label": "Sales accelerating",
+    "text": "Comparable sales excluding gas and currency rose 7.7%, up from 6.7% last quarter. Digital sales grew 19.6%, and membership fees rose about 6% to $1.41 billion."
    },
    {
-    "label": "Core margin flat",
-    "text": "Tariff refunds added 0.20 percentage points to gross margin. Excluding them, core margin improved only 0.01 points, so the refunds are not a repeatable profit source."
+    "label": "Tariff refunds fading",
+    "text": "Costco has received $489 million of tariff refunds so far, mostly passed to members as lower prices. The CFO said next quarter is the last to affect results."
    },
    {
-    "label": "Spending and cash",
-    "text": "Capital spending jumped 43% to $2.18 billion. A $30-per-share special dividend, about $13.3 billion, was payable at quarter-end."
+    "label": "Special dividend costs income",
+    "text": "The $13.3 billion special dividend is payable. Management expects it to cut pretax earnings by about $420\u2013470 million over the rest of the year through lost interest income."
    }
   ],
-  "transcript_read": false,
+  "transcript_read": true,
   "sources": [
    "https://www.sec.gov/Archives/edgar/data/909832/000090983226000181/costex9918-k121026.htm",
+   "https://investinglive.com/stocks/costco-s-q1-earnings-beat-leans-on-0-73-of-one-offs-as-sales-rise-12-7/",
+   "https://www.cfodive.com/news/costco-recoups-489m-tariff-refunds-inflows-cfo-earnings/877144/",
    "https://stockanalysis.com/news/costco-q1-fy2027-earnings/",
-   "https://www.panabee.com/news/costco-earnings-q1-2027"
+   "https://foodnavigator.com/Article/2026/12/11/costco-cuts-kirkland-prices-with-489m-in-tariff-refunds",
+   "https://www.tradingkey.com/news/transcripts/262344797-"
   ]
  },
  "history": [
