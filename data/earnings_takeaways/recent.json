@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-14T01:04Z",
+ "updated": "2026-12-14T05:34Z",
  "reports": [
   {
    "ticker": "COST",
@@ -23,56 +23,6 @@
     {
      "label": "Special dividend costs income",
      "text": "The $13.3 billion special dividend is payable. Management expects it to cut pretax earnings by about $420\u2013470 million over the rest of the year through lost interest income."
-    }
-   ]
-  },
-  {
-   "ticker": "ADBE",
-   "date": "2026-12-09",
-   "move_pct": -2.0,
-   "basis": "close",
-   "verdict": "Adobe beat its targets, but guides next year's recurring revenue growth to about 3%, down from 9.5%, as new-customer growth stalls.",
-   "takeaways": [
-    {
-     "label": "Growth set to slow sharply",
-     "text": "Annualized recurring revenue is guided to grow about 3% in FY27 versus 9.5% in FY26. Revenue guidance of $27.9\u201328.1B includes a $520M extra week, and also missed analyst estimates."
-    },
-    {
-     "label": "Core creative business stalls",
-     "text": "Creativity subscription revenue is expected to be roughly flat in FY27 after 9% growth in FY26. Management cited weaker website traffic and conversion of individual customers, expected to persist."
-    },
-    {
-     "label": "Enterprise buyers tightening",
-     "text": "Management said corporate customers are demanding proof of value and shorter commitments, and scrutinizing software spend. Q4 recurring revenue growth came in at 9.5% against a 10.2% target."
-    },
-    {
-     "label": "AI growing but still small",
-     "text": "AI-first revenue topped $450 million in FY26, more than tripling, with over $850 million targeted for FY27. That is a small slice of a roughly $28 billion business."
-    }
-   ]
-  },
-  {
-   "ticker": "AVGO",
-   "date": "2026-12-09",
-   "move_pct": 2.0,
-   "basis": "close",
-   "verdict": "Broadcom's AI chip sales more than tripled and next quarter's forecast beat estimates, though a $50 billion guarantee exposure looms.",
-   "takeaways": [
-    {
-     "label": "AI demand still accelerating",
-     "text": "AI chip revenue hit $22.3B (up 245%) versus $21.7B expected. Next quarter is guided to $26B, and the fiscal 2027 AI target rose to $125B from $115B."
-    },
-    {
-     "label": "Forecast beat estimates",
-     "text": "First-quarter revenue guidance of $38.7B (up 100%) topped analysts' roughly $37.2B. That reverses September, when guidance fell slightly short. Management said demand exceeds its ability to supply."
-    },
-    {
-     "label": "Margins slipping with mix",
-     "text": "Gross margin was 73% but is guided to about 71% next quarter, as custom AI chips carry more costly memory. Operating margin is held near 66%."
-    },
-    {
-     "label": "Guarantee exposure growing",
-     "text": "Broadcom's residual value guarantees were $1.5B at fiscal year-end and are expected to reach about $50B by the end of fiscal 2027, a new risk."
     }
    ]
   }
