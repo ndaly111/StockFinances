@@ -1,6 +1,31 @@
 {
- "updated": "2026-12-14T16:43Z",
+ "updated": "2026-12-14T21:18Z",
  "reports": [
+  {
+   "ticker": "ORCL",
+   "date": "2026-12-14",
+   "move_pct": 4.4,
+   "basis": "after hours",
+   "verdict": "Oracle's AI cloud is growing very fast, but a record $24.4 billion quarterly cash burn shows how expensive that growth is.",
+   "takeaways": [
+    {
+     "label": "Cloud boom",
+     "text": "Revenue rose 38% to $22.1 billion, beating Oracle's own guidance by nearly $1 billion. Cloud infrastructure grew 146% to $10.0 billion, and new contracts with Google and Meta added $42 billion."
+    },
+    {
+     "label": "Record cash burn",
+     "text": "Free cash flow was negative $24.4 billion, versus negative $5.4 billion last quarter. Oracle blames early data center delivery and keeps full-year capital spending at $90-95 billion."
+    },
+    {
+     "label": "Funding and dilution",
+     "text": "A $20 billion raise (half stock, half debt) completed funding through fiscal 2030. Diluted shares rose 6%, and non-GAAP EPS of $2.04 fell 10% from last year's $2.26, which included a one-time gain."
+    },
+    {
+     "label": "Cash turnaround promise",
+     "text": "Oracle guides to about negative $5 billion free cash flow in the second half. It targets positive cash flow in the second half of fiscal 2028 and more than $30 billion in fiscal 2029."
+    }
+   ]
+  },
   {
    "ticker": "COST",
    "date": "2026-12-10",

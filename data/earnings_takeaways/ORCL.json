@@ -1,34 +1,54 @@
 {
  "ticker": "ORCL",
- "updated": "2026-10-29T19:28Z",
+ "updated": "2026-12-14T21:17Z",
  "last": {
-  "date": "2026-09-10",
+  "date": "2026-12-14",
   "timing": "post",
-  "move_pct": -1.7,
-  "basis": "close",
-  "verdict": "Strong cloud growth, but heavy cash burn and debt kept investors cautious.",
-  "reasons": [
+  "move_pct": 4.4,
+  "basis": "after hours",
+  "verdict": "Oracle's AI cloud is growing very fast, but a record $24.4 billion quarterly cash burn shows how expensive that growth is.",
+  "takeaways": [
    {
-    "label": "Cash still burning",
-    "text": "Free cash flow was negative $5.4 billion despite record $23 billion operating cash flow."
+    "label": "Cloud boom",
+    "text": "Revenue rose 38% to $22.1 billion, beating Oracle's own guidance by nearly $1 billion. Cloud infrastructure grew 146% to $10.0 billion, and new contracts with Google and Meta added $42 billion."
    },
    {
-    "label": "Heavy debt load",
-    "text": "Oracle carries about $125 billion of debt while spending $28.5 billion on data centers this quarter."
+    "label": "Record cash burn",
+    "text": "Free cash flow was negative $24.4 billion, versus negative $5.4 billion last quarter. Oracle blames early data center delivery and keeps full-year capital spending at $90-95 billion."
    },
    {
-    "label": "Dilution from stock sales",
-    "text": "Oracle raised $20 billion selling new shares, adding to the share count investors own."
+    "label": "Funding and dilution",
+    "text": "A $20 billion raise (half stock, half debt) completed funding through fiscal 2030. Diluted shares rose 6%, and non-GAAP EPS of $2.04 fell 10% from last year's $2.26, which included a one-time gain."
+   },
+   {
+    "label": "Cash turnaround promise",
+    "text": "Oracle guides to about negative $5 billion free cash flow in the second half. It targets positive cash flow in the second half of fiscal 2028 and more than $30 billion in fiscal 2029."
    }
   ],
+  "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1341439/000119312526387905/orcl-ex99_1.htm",
-   "https://www.cnbc.com/2026/09/10/oracle-orcl-q1-earnings-report-2027.html",
-   "https://trendspider.com/blog/orcl-stock-drops-10-after-40b-capital-raise-despite-q4-beat/",
-   "https://www.tikr.com/blog/oracle-stock-fell-8-after-a-record-quarter-heres-why-the-selloff-may-be-overblown",
-   "https://seekingalpha.com/news/4563089-oracle-surges-after-strong-q3-and-outlook-gets-upgrade-at-jp-morgan"
+   "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
   ]
  },
- "story": "Oracle jumped about 9% in March on a huge backlog of cloud contracts. In June it fell about 8.5% as spending and financing plans grew. Now cloud growth is accelerating, but cash burn and debt keep capping the stock.",
- "history": []
+ "history": [
+  {
+   "date": "2026-09-10",
+   "move_pct": -1.7,
+   "verdict": "Strong cloud growth, but heavy cash burn and debt kept investors cautious.",
+   "reasons": [
+    {
+     "label": "Cash still burning",
+     "text": "Free cash flow was negative $5.4 billion despite record $23 billion operating cash flow."
+    },
+    {
+     "label": "Heavy debt load",
+     "text": "Oracle carries about $125 billion of debt while spending $28.5 billion on data centers this quarter."
+    },
+    {
+     "label": "Dilution from stock sales",
+     "text": "Oracle raised $20 billion selling new shares, adding to the share count investors own."
+    }
+   ]
+  }
+ ]
 }
