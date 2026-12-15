@@ -1,78 +1,28 @@
 {
- "updated": "2026-12-14T01:04Z",
+ "updated": "2026-12-15T05:37Z",
  "reports": [
   {
-   "ticker": "COST",
-   "date": "2026-12-10",
-   "move_pct": -1.6,
-   "basis": "close",
-   "verdict": "Costco's sales were strong, but about $0.73 of the $5.66 per share came from one-time items. Without them, profit roughly matched forecasts.",
+   "ticker": "ORCL",
+   "date": "2026-12-14",
+   "move_pct": 1.4,
+   "basis": "after hours",
+   "verdict": "Oracle's AI cloud is booming, but it burned $24.4 billion in cash this quarter, and the plan to turn that around is unproven.",
    "takeaways": [
     {
-     "label": "Beat is one-offs",
-     "text": "Earnings of $5.66 a share included $0.73 of tax and tariff-refund gains. Without them, about $4.93 was in line with forecasts of roughly $4.95."
+     "label": "Cash burn jumped",
+     "text": "Free cash flow was negative $24.4 billion, versus negative $5.4 billion last quarter, as data center spending hit $30.8 billion. Oracle says this is timing, and full-year spending stays at $90-95 billion."
     },
     {
-     "label": "Sales accelerating",
-     "text": "Comparable sales excluding gas and currency rose 7.7%, up from 6.7% last quarter. Digital sales grew 19.6%, and membership fees rose about 6% to $1.41 billion."
+     "label": "Cloud demand accelerating",
+     "text": "Revenue rose 38% to $22.1 billion, beating Oracle's own guidance by nearly $1 billion. Cloud infrastructure grew 146% to $10.0 billion. Contracted backlog reached $638 billion, with $42 billion of new deals from Google, Meta and others."
     },
     {
-     "label": "Tariff refunds fading",
-     "text": "Costco has received $489 million of tariff refunds so far, mostly passed to members as lower prices. The CFO said next quarter is the last to affect results."
+     "label": "Funding and cash path",
+     "text": "Oracle raised $20 billion, including 86.2 million new shares at $116, and says it is fully funded through fiscal 2030. It expects free cash flow of about negative $5 billion in the second half of this fiscal year, turning positive in the second half of fiscal 2028."
     },
     {
-     "label": "Special dividend costs income",
-     "text": "The $13.3 billion special dividend is payable. Management expects it to cut pretax earnings by about $420\u2013470 million over the rest of the year through lost interest income."
-    }
-   ]
-  },
-  {
-   "ticker": "ADBE",
-   "date": "2026-12-09",
-   "move_pct": -2.0,
-   "basis": "close",
-   "verdict": "Adobe beat its targets, but guides next year's recurring revenue growth to about 3%, down from 9.5%, as new-customer growth stalls.",
-   "takeaways": [
-    {
-     "label": "Growth set to slow sharply",
-     "text": "Annualized recurring revenue is guided to grow about 3% in FY27 versus 9.5% in FY26. Revenue guidance of $27.9\u201328.1B includes a $520M extra week, and also missed analyst estimates."
-    },
-    {
-     "label": "Core creative business stalls",
-     "text": "Creativity subscription revenue is expected to be roughly flat in FY27 after 9% growth in FY26. Management cited weaker website traffic and conversion of individual customers, expected to persist."
-    },
-    {
-     "label": "Enterprise buyers tightening",
-     "text": "Management said corporate customers are demanding proof of value and shorter commitments, and scrutinizing software spend. Q4 recurring revenue growth came in at 9.5% against a 10.2% target."
-    },
-    {
-     "label": "AI growing but still small",
-     "text": "AI-first revenue topped $450 million in FY26, more than tripling, with over $850 million targeted for FY27. That is a small slice of a roughly $28 billion business."
-    }
-   ]
-  },
-  {
-   "ticker": "AVGO",
-   "date": "2026-12-09",
-   "move_pct": 2.0,
-   "basis": "close",
-   "verdict": "Broadcom's AI chip sales more than tripled and next quarter's forecast beat estimates, though a $50 billion guarantee exposure looms.",
-   "takeaways": [
-    {
-     "label": "AI demand still accelerating",
-     "text": "AI chip revenue hit $22.3B (up 245%) versus $21.7B expected. Next quarter is guided to $26B, and the fiscal 2027 AI target rose to $125B from $115B."
-    },
-    {
-     "label": "Forecast beat estimates",
-     "text": "First-quarter revenue guidance of $38.7B (up 100%) topped analysts' roughly $37.2B. That reverses September, when guidance fell slightly short. Management said demand exceeds its ability to supply."
-    },
-    {
-     "label": "Margins slipping with mix",
-     "text": "Gross margin was 73% but is guided to about 71% next quarter, as custom AI chips carry more costly memory. Operating margin is held near 66%."
-    },
-    {
-     "label": "Guarantee exposure growing",
-     "text": "Broadcom's residual value guarantees were $1.5B at fiscal year-end and are expected to reach about $50B by the end of fiscal 2027, a new risk."
+     "label": "Guidance held steady",
+     "text": "Next-quarter revenue is guided up 36-40%. Full-year targets of over $90 billion in revenue and over $8.10 in adjusted earnings per share are unchanged. Extra shares add to the share count."
     }
    ]
   }
