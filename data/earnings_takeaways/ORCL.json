@@ -1,33 +1,36 @@
 {
  "ticker": "ORCL",
- "updated": "2026-12-15T05:35Z",
+ "updated": "2026-12-15T09:38Z",
  "last": {
   "date": "2026-12-14",
   "timing": "post",
-  "move_pct": 1.4,
+  "move_pct": 2.9,
   "basis": "after hours",
-  "verdict": "Oracle's AI cloud is booming, but it burned $24.4 billion in cash this quarter, and the plan to turn that around is unproven.",
+  "verdict": "Oracle's AI cloud is growing very fast, but a $24.4 billion quarterly cash drain and a shrinking order backlog leave funding risk the main worry.",
   "takeaways": [
    {
-    "label": "Cash burn jumped",
-    "text": "Free cash flow was negative $24.4 billion, versus negative $5.4 billion last quarter, as data center spending hit $30.8 billion. Oracle says this is timing, and full-year spending stays at $90-95 billion."
+    "label": "Cash burn explodes",
+    "text": "Free cash flow was negative $24.4 billion as $31 billion of data-center spending was pulled forward. Oracle expects about negative $5 billion in the second half and positive cash flow by late fiscal 2028."
    },
    {
-    "label": "Cloud demand accelerating",
-    "text": "Revenue rose 38% to $22.1 billion, beating Oracle's own guidance by nearly $1 billion. Cloud infrastructure grew 146% to $10.0 billion. Contracted backlog reached $638 billion, with $42 billion of new deals from Google, Meta and others."
+    "label": "AI cloud accelerates",
+    "text": "Cloud infrastructure revenue rose 146% to $10.0 billion, up from 121% last quarter. Total revenue grew 38% to $22.1 billion, beating guidance by nearly $1 billion."
    },
    {
-    "label": "Funding and cash path",
-    "text": "Oracle raised $20 billion, including 86.2 million new shares at $116, and says it is fully funded through fiscal 2030. It expects free cash flow of about negative $5 billion in the second half of this fiscal year, turning positive in the second half of fiscal 2028."
+    "label": "Backlog slipped",
+    "text": "Contracted backlog fell to $638 billion from $664 billion in August despite $42 billion of new deals. Oracle said it removed some contracts under new regulations and replaced most of their value."
    },
    {
-    "label": "Guidance held steady",
-    "text": "Next-quarter revenue is guided up 36-40%. Full-year targets of over $90 billion in revenue and over $8.10 in adjusted earnings per share are unchanged. Extra shares add to the share count."
+    "label": "Funding done, shares diluted",
+    "text": "A $10 billion stock sale and $10 billion of bonds complete Oracle's planned raise, which it says funds spending through fiscal 2030. Diluted shares rose to about 3.1 billion from 2.9 billion."
    }
   ],
-  "transcript_read": false,
+  "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm"
+   "https://www.sec.gov/Archives/edgar/data/1341439/000119312526495937/orcl-ex99_1.htm",
+   "https://ng.investing.com/news/stock-market-news/earnings-call-transcript-oracle-tops-q2-2027-estimates-as-cloud-growth-accelerates-93CH-2860440",
+   "https://stockanalysis.com/news/orcl-q2-fy2027-earnings-beat",
+   "https://www.prnewswire.com/news-releases/oracle-announces-strong-q2-results-beating-revenue-guidance-by-nearly-1-billion-302966986.html"
   ]
  },
  "history": [
