@@ -1,28 +1,28 @@
 {
  "ticker": "ORCL",
- "updated": "2026-12-15T01:04Z",
+ "updated": "2026-12-15T05:35Z",
  "last": {
   "date": "2026-12-14",
   "timing": "post",
-  "move_pct": 2.9,
+  "move_pct": 1.4,
   "basis": "after hours",
-  "verdict": "Oracle's AI cloud is growing far faster than guided, but it burned $24.4 billion of cash this quarter and says the strain eases only in late fiscal 2028.",
+  "verdict": "Oracle's AI cloud is booming, but it burned $24.4 billion in cash this quarter, and the plan to turn that around is unproven.",
   "takeaways": [
    {
-    "label": "Record cash burn",
-    "text": "Free cash flow was negative $24.4 billion on $30.8 billion of spending, as data center costs arrived early. Full-year spending stays at $90\u201395 billion, and cash is still about negative $5 billion in the second half."
+    "label": "Cash burn jumped",
+    "text": "Free cash flow was negative $24.4 billion, versus negative $5.4 billion last quarter, as data center spending hit $30.8 billion. Oracle says this is timing, and full-year spending stays at $90-95 billion."
    },
    {
-    "label": "Cloud growth accelerating",
-    "text": "Revenue rose 38% to $22.1 billion, nearly $1 billion above Oracle's own guide. Cloud infrastructure jumped 146% to $10.0 billion, while older software and hardware sales shrank. Next-quarter guidance is 36\u201340% growth."
+    "label": "Cloud demand accelerating",
+    "text": "Revenue rose 38% to $22.1 billion, beating Oracle's own guidance by nearly $1 billion. Cloud infrastructure grew 146% to $10.0 billion. Contracted backlog reached $638 billion, with $42 billion of new deals from Google, Meta and others."
    },
    {
-    "label": "Backlog keeps growing",
-    "text": "Contracted future revenue reached $638 billion, up $115 billion from a year ago, including $42 billion of new deals with Google, Meta and others signed this quarter."
+    "label": "Funding and cash path",
+    "text": "Oracle raised $20 billion, including 86.2 million new shares at $116, and says it is fully funded through fiscal 2030. It expects free cash flow of about negative $5 billion in the second half of this fiscal year, turning positive in the second half of fiscal 2028."
    },
    {
-    "label": "Funding and dilution",
-    "text": "Oracle sold $10 billion of stock (86.2 million shares at $116) and $10 billion of bonds, and says it is funded through fiscal 2030. Per-share profit gets diluted, and borrowings total about $135 billion."
+    "label": "Guidance held steady",
+    "text": "Next-quarter revenue is guided up 36-40%. Full-year targets of over $90 billion in revenue and over $8.10 in adjusted earnings per share are unchanged. Extra shares add to the share count."
    }
   ],
   "transcript_read": false,
