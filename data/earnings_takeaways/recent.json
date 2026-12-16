@@ -1,28 +1,28 @@
 {
- "updated": "2026-12-16T05:33Z",
+ "updated": "2026-12-16T16:43Z",
  "reports": [
   {
    "ticker": "ORCL",
    "date": "2026-12-14",
-   "move_pct": 2.9,
-   "basis": "after hours",
-   "verdict": "Oracle's AI cloud is growing very fast, but a $24.4 billion quarterly cash drain and a shrinking order backlog leave funding risk the main worry.",
+   "move_pct": 9.9,
+   "basis": "close",
+   "verdict": "Oracle's AI cloud growth beat expectations, but a $24.4 billion cash burn and a shrinking order backlog keep funding the main worry.",
    "takeaways": [
     {
-     "label": "Cash burn explodes",
-     "text": "Free cash flow was negative $24.4 billion as $31 billion of data-center spending was pulled forward. Oracle expects about negative $5 billion in the second half and positive cash flow by late fiscal 2028."
+     "label": "Cash burn deepens",
+     "text": "Free cash flow was negative $24.4 billion, versus roughly negative $14.4 billion expected. Oracle blames early data-center delivery pulling spending forward and keeps its $90-95 billion full-year spending plan."
     },
     {
-     "label": "AI cloud accelerates",
-     "text": "Cloud infrastructure revenue rose 146% to $10.0 billion, up from 121% last quarter. Total revenue grew 38% to $22.1 billion, beating guidance by nearly $1 billion."
+     "label": "Growth beat",
+     "text": "Revenue rose 38% to $22.1 billion against about $21.3 billion expected. Cloud infrastructure grew 146% to $10.0 billion. Next-quarter revenue growth guidance of 36-40% sits slightly above forecasts."
     },
     {
      "label": "Backlog slipped",
-     "text": "Contracted backlog fell to $638 billion from $664 billion in August despite $42 billion of new deals. Oracle said it removed some contracts under new regulations and replaced most of their value."
+     "text": "Contracted backlog was $638 billion, down from $664 billion last quarter despite $42 billion of new deals with Google and Meta. The release gives no explanation."
     },
     {
-     "label": "Funding done, shares diluted",
-     "text": "A $10 billion stock sale and $10 billion of bonds complete Oracle's planned raise, which it says funds spending through fiscal 2030. Diluted shares rose to about 3.1 billion from 2.9 billion."
+     "label": "Funding and dilution",
+     "text": "Oracle says it is fully funded through fiscal 2030 after raising $20 billion, including 86.2 million new shares. It targets positive free cash flow in the second half of fiscal 2028."
     }
    ]
   }
