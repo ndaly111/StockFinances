@@ -1,6 +1,56 @@
 {
- "updated": "2026-12-17T16:43Z",
+ "updated": "2026-12-17T21:18Z",
  "reports": [
+  {
+   "ticker": "MU",
+   "date": "2026-12-17",
+   "move_pct": -3.9,
+   "basis": "after hours",
+   "verdict": "Micron beat the top of its own guidance again and guided $68 billion next quarter, with margins near 87% and a $36 billion buyback.",
+   "takeaways": [
+    {
+     "label": "Record beat, higher guide",
+     "text": "Revenue was $63.6 billion, up from $54.2 billion last quarter and $13.6 billion a year ago. Next quarter is guided to $68 billion, plus or minus $1.5 billion."
+    },
+    {
+     "label": "Margins stay extreme",
+     "text": "Gross margin was about 87% and operating margin about 84%, with profit per share of $39.93. The company guides margin to stay near 87%, so memory prices are not softening yet."
+    },
+    {
+     "label": "Cash piling up",
+     "text": "Free cash flow was $36.5 billion and cash reached $119 billion. The board added $36 billion to the buyback, and customers put $13.7 billion in prepayment deposits."
+    },
+    {
+     "label": "Spending still modest",
+     "text": "Net capital spending was $11.7 billion, only about 18% of revenue. Plants are being expanded in Idaho, Virginia and New York, but supply is still being added slowly."
+    }
+   ]
+  },
+  {
+   "ticker": "GTIM",
+   "date": "2026-12-17",
+   "move_pct": 2.3,
+   "basis": "after hours",
+   "verdict": "Good Times burgers are recovering on the $2 deal and fiscal 2026 profit rose, but Bad Daddy's sales still shrink and Q4 lost money.",
+   "takeaways": [
+    {
+     "label": "Good Times accelerating",
+     "text": "Same-store sales rose 3.5% in the fourth quarter, up from 0.6% the quarter before. Management cites strong first-quarter trends and has launched a $3 Bacon Bambino systemwide."
+    },
+    {
+     "label": "Bad Daddy's still shrinking",
+     "text": "Same-store sales fell 1.3% in the quarter and 1.4% for the year. It now has 35 restaurants, down from 38. Management is only 'evaluating' value offers."
+    },
+    {
+     "label": "Profit up, but Q4 was a loss",
+     "text": "Fiscal 2026 adjusted EBITDA rose to $5.3 million from $4.3 million on lower costs. Q4 still lost $0.5 million, though adjusted EBITDA turned positive at $0.3 million."
+    },
+    {
+     "label": "Revenue down, balance sheet clean",
+     "text": "Revenue fell 6.3% to $132.7 million, with $2.6 million of the drop due to last year's extra week. Cash is $3.7 million against $0.3 million of debt."
+    }
+   ]
+  },
   {
    "ticker": "ORCL",
    "date": "2026-12-14",

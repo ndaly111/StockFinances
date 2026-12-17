@@ -1,40 +1,59 @@
 {
  "ticker": "GTIM",
- "updated": "2026-11-30T01:03Z",
+ "updated": "2026-12-17T21:16Z",
  "last": {
-  "date": "2026-08-06",
+  "date": "2026-12-17",
   "timing": "post",
-  "move_pct": 3.5,
-  "basis": "close",
-  "verdict": "Good Times burgers turned positive on a $2 deal while Bad Daddy's keeps shrinking, but cost cuts still lifted profit.",
+  "move_pct": 2.3,
+  "basis": "after hours",
+  "verdict": "Good Times burgers are recovering on the $2 deal and fiscal 2026 profit rose, but Bad Daddy's sales still shrink and Q4 lost money.",
   "takeaways": [
    {
-    "label": "Good Times turns positive",
-    "text": "Same-store sales rose 0.6% after the $2 Bambino deal went systemwide in June. Management says the gain continued into the fourth quarter, after a 1.0% year-to-date decline."
+    "label": "Good Times accelerating",
+    "text": "Same-store sales rose 3.5% in the fourth quarter, up from 0.6% the quarter before. Management cites strong first-quarter trends and has launched a $3 Bacon Bambino systemwide."
    },
    {
-    "label": "Bad Daddy's still sliding",
-    "text": "Same-store sales fell 2.3% (down 1.5% year-to-date) on weak traffic. Management is testing value promotions and plans new menu items, including a sampler platter and an ahi tuna bowl."
+    "label": "Bad Daddy's still shrinking",
+    "text": "Same-store sales fell 1.3% in the quarter and 1.4% for the year. It now has 35 restaurants, down from 38. Management is only 'evaluating' value offers."
    },
    {
-    "label": "Profit up on lower costs",
-    "text": "Revenue fell 5% to $35.2 million, with fewer restaurants and weeks. Adjusted EBITDA still rose to $2.5 million from $2.1 million on lower labor, food and overhead costs. Part of the net income gain came from a $0.5 million lease-termination gain."
+    "label": "Profit up, but Q4 was a loss",
+    "text": "Fiscal 2026 adjusted EBITDA rose to $5.3 million from $4.3 million on lower costs. Q4 still lost $0.5 million, though adjusted EBITDA turned positive at $0.3 million."
    },
    {
-    "label": "Q4 profit expected higher",
-    "text": "Management expects fourth-quarter profit to beat last year's, citing cost control and Good Times sales. Ground beef costs are expected to stay high. Cash is $3.6 million against $0.3 million of debt."
+    "label": "Revenue down, balance sheet clean",
+    "text": "Revenue fell 6.3% to $132.7 million, with $2.6 million of the drop due to last year's extra week. Cash is $3.7 million against $0.3 million of debt."
    }
   ],
-  "transcript_read": true,
+  "transcript_read": false,
   "sources": [
-   "https://www.webull.com/news/15398317736469504",
-   "https://www.sec.gov/Archives/edgar/data/825324/000121465926009728/ex99_1.htm",
-   "https://secure.businesswire.com/news/home/20260806997302/en/Good-Times-Restaurants-Reports-Results-for-the-Fiscal-2026-Third-Quarter-Ended-June-30-2026",
-   "https://longbridge.com/en/news/295142513",
-   "https://quartr.com/events/good-times-restaurants-inc-gtim-q3-2026_oCytpkj3"
+   "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm"
   ]
  },
  "history": [
+  {
+   "date": "2026-08-06",
+   "move_pct": 3.5,
+   "verdict": "Good Times burgers turned positive on a $2 deal while Bad Daddy's keeps shrinking, but cost cuts still lifted profit.",
+   "takeaways": [
+    {
+     "label": "Good Times turns positive",
+     "text": "Same-store sales rose 0.6% after the $2 Bambino deal went systemwide in June. Management says the gain continued into the fourth quarter, after a 1.0% year-to-date decline."
+    },
+    {
+     "label": "Bad Daddy's still sliding",
+     "text": "Same-store sales fell 2.3% (down 1.5% year-to-date) on weak traffic. Management is testing value promotions and plans new menu items, including a sampler platter and an ahi tuna bowl."
+    },
+    {
+     "label": "Profit up on lower costs",
+     "text": "Revenue fell 5% to $35.2 million, with fewer restaurants and weeks. Adjusted EBITDA still rose to $2.5 million from $2.1 million on lower labor, food and overhead costs. Part of the net income gain came from a $0.5 million lease-termination gain."
+    },
+    {
+     "label": "Q4 profit expected higher",
+     "text": "Management expects fourth-quarter profit to beat last year's, citing cost control and Good Times sales. Ground beef costs are expected to stay high. Cash is $3.6 million against $0.3 million of debt."
+    }
+   ]
+  },
   {
    "date": "2020-02-11",
    "move_pct": 8.7,

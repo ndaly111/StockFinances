@@ -1,34 +1,54 @@
 {
  "ticker": "MU",
- "updated": "2026-10-29T19:23Z",
+ "updated": "2026-12-17T21:17Z",
  "last": {
-  "date": "2026-09-30",
+  "date": "2026-12-17",
   "timing": "post",
-  "move_pct": 3.0,
-  "basis": "close",
-  "verdict": "Record quarter and a big guide higher; shares edged up as spending rises.",
-  "reasons": [
+  "move_pct": -3.9,
+  "basis": "after hours",
+  "verdict": "Micron beat the top of its own guidance again and guided $68 billion next quarter, with margins near 87% and a $36 billion buyback.",
+  "takeaways": [
    {
-    "label": "Guidance far above forecasts",
-    "text": "Next-quarter revenue guided to $61.5 billion, versus roughly $56.8 billion analysts expected."
+    "label": "Record beat, higher guide",
+    "text": "Revenue was $63.6 billion, up from $54.2 billion last quarter and $13.6 billion a year ago. Next quarter is guided to $68 billion, plus or minus $1.5 billion."
    },
    {
-    "label": "Another big beat",
-    "text": "Revenue hit $54.2 billion and profit $33.42 a share, versus about $51.1 billion and $31.61 expected."
+    "label": "Margins stay extreme",
+    "text": "Gross margin was about 87% and operating margin about 84%, with profit per share of $39.93. The company guides margin to stay near 87%, so memory prices are not softening yet."
    },
    {
-    "label": "Tight supply, locked-in demand",
-    "text": "Customer deals cover over 35% of revenue through 2030; supply seen much tighter in 2027."
+    "label": "Cash piling up",
+    "text": "Free cash flow was $36.5 billion and cash reached $119 billion. The board added $36 billion to the buyback, and customers put $13.7 billion in prepayment deposits."
+   },
+   {
+    "label": "Spending still modest",
+    "text": "Net capital spending was $11.7 billion, only about 18% of revenue. Plants are being expanded in Idaho, Virginia and New York, but supply is still being added slowly."
    }
   ],
+  "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000018/a2026q4ex991-pressrelease.htm",
-   "https://www.kaohooninternational.com/markets/591866",
-   "https://www.blocksandfiles.com/flash/2026/10/01/memory-gold-rush-bonanza-makes-billions-for-micron/5300445",
-   "https://seekingalpha.com/news/4565881-micron-ticks-down-even-as-q2-results-guidance-blow-past-forecasts-on-ai-strength",
-   "https://www.tradingpedia.com/2026/06/25/micron-record-quarter-sparks-semiconductor-rally/"
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
   ]
  },
- "story": "Revenue has climbed from $23.9 billion to $41.5 billion to $54.2 billion in three quarters, with each guide above forecasts. Reactions varied: down about 6% in March after a capex jump, up sharply in June, and only a modest gain now.",
- "history": []
+ "history": [
+  {
+   "date": "2026-09-30",
+   "move_pct": 3.0,
+   "verdict": "Record quarter and a big guide higher; shares edged up as spending rises.",
+   "reasons": [
+    {
+     "label": "Guidance far above forecasts",
+     "text": "Next-quarter revenue guided to $61.5 billion, versus roughly $56.8 billion analysts expected."
+    },
+    {
+     "label": "Another big beat",
+     "text": "Revenue hit $54.2 billion and profit $33.42 a share, versus about $51.1 billion and $31.61 expected."
+    },
+    {
+     "label": "Tight supply, locked-in demand",
+     "text": "Customer deals cover over 35% of revenue through 2030; supply seen much tighter in 2027."
+    }
+   ]
+  }
+ ]
 }
