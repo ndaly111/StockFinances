@@ -1,35 +1,55 @@
 {
  "ticker": "CCL",
- "updated": "2026-10-29T18:48Z",
+ "updated": "2026-12-18T16:42Z",
  "last": {
-  "date": "2026-09-29",
+  "date": "2026-12-18",
   "timing": "pre",
-  "move_pct": 13.4,
-  "basis": "close",
-  "verdict": "Record bookings and a profit-forecast raise sent the stock sharply higher.",
-  "reasons": [
+  "move_pct": 6.9,
+  "basis": "intraday",
+  "verdict": "Carnival's 2027 profit forecast of about $2.50 a share came in below analyst expectations, even with record bookings and a bigger dividend.",
+  "takeaways": [
    {
-    "label": "Record 2027 demand",
-    "text": "2027 is about half booked, with record occupancy and pricing; 2028 bookings also ahead of last year."
+    "label": "2027 outlook light",
+    "text": "Full-year 2027 earnings are guided to about $2.50 a share against the $2.57 analysts expected. First-quarter guidance of about $0.07 is also below the $0.10 expected."
    },
    {
-    "label": "Profit forecast raised",
-    "text": "Full-year earnings forecast rose to about $2.24 a share from $2.22, despite fuel costs."
+    "label": "Demand still record",
+    "text": "Nearly two-thirds of 2027 is already booked at historically high prices, and 2028 is also at record levels. Fourth-quarter customer deposits hit a record $7.7 billion."
    },
    {
-    "label": "Beat on record quarter",
-    "text": "Quarterly earnings of $1.43 a share beat the roughly $1.35 expected, on record $8.44 billion revenue."
+    "label": "Dividend up 33%",
+    "text": "The quarterly dividend rises from $0.15 to $0.20 a share. Debt fell $3.6 billion in 2026, and net debt to earnings improved to 3.1 times from 3.4 times."
+   },
+   {
+    "label": "Quarter roughly in line",
+    "text": "Fourth-quarter adjusted earnings were $0.24 a share, about 20% above the company's own guidance but $0.01 under analyst estimates. Revenue of $6.46 billion was slightly under the $6.5 billion expected."
    }
   ],
+  "transcript_read": false,
   "sources": [
-   "https://www.benzinga.com/node/62054158",
-   "https://www.marketbeat.com/instant-alerts/transcript-carnival-q3-earnings-call-highlights-2026-09-29/",
-   "https://parameter.io/carnival-ccl-stock-surges-13-on-stellar-q3-results-and-record-customer-deposits/",
-   "https://gcaptain.com/carnival-posts-record-1-9-billion-profit-as-2027-bookings-hit-new-high/",
-   "https://www.seatrade-cruise.com/finance-legal-regulatory/carnival-beats-q2-forecasts-but-trims-q3-profit-outlook",
-   "https://www.tikr.com/blog/carnival-stock-falls-after-q1-2026-earnings-beat-is-the-500m-fuel-headwind-worth-this-selloff"
+   "https://finance.yahoo.com/markets/stocks/articles/carnival-corp-fourth-quarter-earnings-145135859.html",
+   "https://www.tradingpedia.com/2026/12/18/carnival-jumps-on-record-results-strong-2027-outlook/"
   ]
  },
- "story": "Carnival's earlier 2026 reports each beat estimates but sent the stock lower, as higher fuel costs forced guidance cuts in March and a weak outlook in June. This report finally paired a forecast raise with record bookings, and the shares rebounded.",
- "history": []
+ "history": [
+  {
+   "date": "2026-09-29",
+   "move_pct": 13.4,
+   "verdict": "Record bookings and a profit-forecast raise sent the stock sharply higher.",
+   "reasons": [
+    {
+     "label": "Record 2027 demand",
+     "text": "2027 is about half booked, with record occupancy and pricing; 2028 bookings also ahead of last year."
+    },
+    {
+     "label": "Profit forecast raised",
+     "text": "Full-year earnings forecast rose to about $2.24 a share from $2.22, despite fuel costs."
+    },
+    {
+     "label": "Beat on record quarter",
+     "text": "Quarterly earnings of $1.43 a share beat the roughly $1.35 expected, on record $8.44 billion revenue."
+    }
+   ]
+  }
+ ]
 }
