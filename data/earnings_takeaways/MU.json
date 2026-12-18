@@ -1,33 +1,36 @@
 {
  "ticker": "MU",
- "updated": "2026-12-18T05:33Z",
+ "updated": "2026-12-18T09:35Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
-  "move_pct": -6.6,
+  "move_pct": -5.5,
   "basis": "after hours",
-  "verdict": "Micron again beat its own guidance and guided higher, with about 87% gross margins and customers prepaying billions to secure scarce memory supply.",
+  "verdict": "Micron beat again and guided higher, with 87% margins. Investors worry the extreme growth cannot last, so the beat was modest.",
   "takeaways": [
    {
-    "label": "Beat and higher guide",
-    "text": "Revenue was $63.6 billion, above the top of Micron's $61.5 billion guide range. Next quarter is guided to $68.0 billion, about 7% more, with EPS near $43.50."
+    "label": "Beat, small guidance edge",
+    "text": "Revenue was $63.6B against roughly $62.2B expected. The $68B guide for next quarter is only slightly above the roughly $67.6B analysts expected."
    },
    {
-    "label": "Margins stay extreme",
-    "text": "Gross margin was 87%, with operating margin near 84%, versus 56% a year ago. The 87% margin is guided to hold next quarter, so pricing power is not fading yet."
+    "label": "Extreme profitability",
+    "text": "Gross margin was 87% and is guided to stay there. Profit per share was $39.93, up from $4.77 a year ago, on revenue 4.7 times larger."
    },
    {
-    "label": "Customers prepay for supply",
-    "text": "Customers deposited $13.7 billion this quarter. Long-term customer prepayment obligations roughly doubled to $26.6 billion, which suggests buyers are paying up front to secure scarce memory."
+    "label": "Cash pile and buyback",
+    "text": "Free cash flow was $36.5B in one quarter. Cash is $119B, and the board added $36B to the share buyback authorization."
    },
    {
-    "label": "Huge cash, bigger buyback",
-    "text": "Free cash flow was $36.5 billion and cash reached $119 billion. The board added $36 billion to the buyback authorization. Capital spending was about $11.7 billion."
+    "label": "Customers prepaying",
+    "text": "Long-term customer contract liabilities nearly doubled to $26.6B from $12.9B, and customers deposited $13.7B this quarter. That suggests buyers are paying ahead to secure supply."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "https://invezz.com/en-ae/news/2026/12/17/micron-stock-falls-despite-strong-earnings-dollar68b-revenue-outlook-and-buyback/",
+   "https://www.investing.com/news/earnings/micron-earnings-beat-by-149-revenue-topped-estimates-5093501",
+   "https://finance.yahoo.com/markets/stocks/article/micron-stock-falls-despite-handily-topping-estimates-amid-high-expectations-212103405.html"
   ]
  },
  "history": [
