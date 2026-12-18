@@ -1,78 +1,78 @@
 {
- "updated": "2026-12-18T16:44Z",
+ "updated": "2026-12-18T21:19Z",
  "reports": [
   {
    "ticker": "CCL",
    "date": "2026-12-18",
-   "move_pct": 6.9,
-   "basis": "intraday",
-   "verdict": "Carnival's 2027 profit forecast of about $2.50 a share came in below analyst expectations, even with record bookings and a bigger dividend.",
+   "move_pct": 6.5,
+   "basis": "close",
+   "verdict": "Carnival beat its own forecast and raised its dividend 33%, but 2027 profit guidance of about $2.50 a share came in light.",
    "takeaways": [
     {
-     "label": "2027 outlook light",
-     "text": "Full-year 2027 earnings are guided to about $2.50 a share against the $2.57 analysts expected. First-quarter guidance of about $0.07 is also below the $0.10 expected."
+     "label": "2027 outlook",
+     "text": "Carnival guided 2027 adjusted earnings to about $2.50 a share, up from $2.28 this year, with ticket pricing up about 2.8% and only 0.5% more capacity."
     },
     {
-     "label": "Demand still record",
-     "text": "Nearly two-thirds of 2027 is already booked at historically high prices, and 2028 is also at record levels. Fourth-quarter customer deposits hit a record $7.7 billion."
+     "label": "Weak first quarter",
+     "text": "First-quarter earnings are guided to just $0.07 a share, with pricing down 0.9%. Management blamed spring booking disruption and a failed air charter provider. Pricing should improve from the second quarter, with second-half growth well above 4%."
     },
     {
-     "label": "Dividend up 33%",
-     "text": "The quarterly dividend rises from $0.15 to $0.20 a share. Debt fell $3.6 billion in 2026, and net debt to earnings improved to 3.1 times from 3.4 times."
+     "label": "Demand stays strong",
+     "text": "About two-thirds of 2027 is already booked at record levels. Customer deposits hit a record $7.7 billion, up over $400 million from a year earlier."
     },
     {
-     "label": "Quarter roughly in line",
-     "text": "Fourth-quarter adjusted earnings were $0.24 a share, about 20% above the company's own guidance but $0.01 under analyst estimates. Revenue of $6.46 billion was slightly under the $6.5 billion expected."
+     "label": "Cash returned, debt down",
+     "text": "The quarterly dividend rises from $0.15 to $0.20. Debt fell $3.6 billion this year to $23 billion, and Carnival aims to return over 40% of operating cash flow."
     }
    ]
   },
   {
    "ticker": "GTIM",
    "date": "2026-12-17",
-   "move_pct": -9.0,
-   "basis": "intraday",
-   "verdict": "Good Times burgers are gaining traction and full-year profit rose, but fourth-quarter profit was thin and Bad Daddy's keeps shrinking.",
+   "move_pct": -15.8,
+   "basis": "close",
+   "verdict": "Good Times burgers are gaining momentum and full-year profit rose, but Bad Daddy's sales are still shrinking and the fourth quarter ended in a loss.",
    "takeaways": [
     {
-     "label": "Good Times momentum",
-     "text": "Same-store sales rose 3.5% in the quarter, the second positive quarter in a row, helped by the $2 Bambino deal. Management cited strong early fiscal 2027 trends and a new $3 Bacon Bambino."
+     "label": "Good Times accelerating",
+     "text": "Good Times same-store sales rose 3.5% in the fourth quarter, up from 0.6% in the third. Management says the $2 Bambino deal is carrying momentum into the new year, and a $3 Bacon Bambino has now launched."
     },
     {
-     "label": "Bad Daddy's still shrinking",
-     "text": "Same-store sales fell 1.3% in the quarter and 1.4% for the year. Three restaurants closed during the year, leaving 35. Management is weighing value promotions but has announced none."
+     "label": "Bad Daddy's still slipping",
+     "text": "Bad Daddy's same-store sales fell 1.3% in the quarter and 1.4% for the year. The company closed three of these restaurants during the year, and management is only 'evaluating' value deals, with none announced."
     },
     {
-     "label": "Year up, quarter weak",
-     "text": "Adjusted EBITDA (profit before interest, taxes and non-cash items) rose to $5.3 million from $4.3 million for the year. The fourth quarter earned only $0.3 million and posted a $0.5 million net loss."
+     "label": "Profit up for year, mixed quarter",
+     "text": "Full-year adjusted EBITDA rose to $5.3 million from $4.3 million on lower labor and food costs. The fourth quarter was a $0.5 million net loss, against roughly break-even a year earlier."
     },
     {
-     "label": "Cost cuts carry profit",
-     "text": "Restaurant-level margin improved to 12.9% from 12.3% on lower labor and food costs. Revenue fell 6.3% to $132.7 million, partly from a lost extra week and closures."
+     "label": "Clean balance sheet",
+     "text": "Year-end cash was $3.7 million against only $0.3 million of debt, which leaves little financial pressure while sales are being turned around."
     }
    ]
   },
   {
    "ticker": "MU",
    "date": "2026-12-17",
-   "move_pct": -8.5,
-   "basis": "intraday",
-   "verdict": "Micron beat its own forecast again, guides revenue up another 7% next quarter, and customers are now prepaying billions to secure scarce memory chips.",
+   "move_pct": -6.2,
+   "basis": "close",
+   "verdict": "Micron beat its own guidance again and guided to $68 billion next quarter, with profit margins near 87% on AI-driven memory demand.",
    "takeaways": [
     {
-     "label": "Beat and higher guide",
-     "text": "Revenue hit $63.6 billion, above the $61.5 billion midpoint of Micron's guidance and up from $54.2 billion last quarter. Next quarter is guided to $68 billion, plus or minus $1.5 billion."
+     "label": "Beat and bigger guide",
+     "text": "Revenue was $63.6 billion, above the top of Micron's $61.5 billion \u00b1$1.5 billion guide. Next quarter is guided to $68.0 billion, with gross margin around 87%."
+    },
+    {
+     "label": "Extreme profitability",
+     "text": "Gross margin was 86.7% and operating margin 82.9%, versus 56% and 45% a year ago. Earnings per share were $41.19, up from $4.60."
     },
     {
      "label": "Customers prepaying",
-     "text": "Customers put in $13.7 billion of deposits this quarter. Long-term customer contract liabilities, mostly prepayments, roughly doubled to $26.6 billion, which suggests buyers are paying up front to secure supply."
-    },
-    {
-     "label": "Margins stay extreme",
-     "text": "Gross margin was 87%, with about 87% guided for next quarter. Profit per share was $39.93, and next quarter's guide is $43.50. Margins held flat while sales rose 17%."
+     "text": "Customer deposits of $13.7 billion this quarter doubled long-term customer contract liabilities to $26.6 billion, which suggests buyers are paying up front to secure scarce supply."
     },
     {
      "label": "Cash piling up",
-     "text": "Cash and investments reached $119 billion, and free cash flow was $36.5 billion. The board added $36 billion to the buyback authorization. Net capital spending was only $11.7 billion."
+     "text": "Adjusted free cash flow was $36.5 billion and cash and investments reached $119 billion. The board added $36 billion to its buyback authorization, while net capital spending was $11.7 billion."
     }
    ]
   },
