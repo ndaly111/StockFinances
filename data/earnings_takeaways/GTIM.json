@@ -1,28 +1,28 @@
 {
  "ticker": "GTIM",
- "updated": "2026-12-17T21:16Z",
+ "updated": "2026-12-18T13:42Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
-  "move_pct": 2.3,
+  "move_pct": -0.6,
   "basis": "after hours",
-  "verdict": "Good Times burgers are recovering on the $2 deal and fiscal 2026 profit rose, but Bad Daddy's sales still shrink and Q4 lost money.",
+  "verdict": "Good Times burgers are growing again on the $2 Bambino deal and cost cuts lifted the year's profit, but Bad Daddy's keeps shrinking.",
   "takeaways": [
    {
-    "label": "Good Times accelerating",
-    "text": "Same-store sales rose 3.5% in the fourth quarter, up from 0.6% the quarter before. Management cites strong first-quarter trends and has launched a $3 Bacon Bambino systemwide."
+    "label": "Good Times momentum",
+    "text": "Good Times same-store sales rose 3.5% in the fourth quarter, the second positive quarter in a row. Management says early fiscal 2027 trends are strong, and a $3 Bacon Bambino has just launched."
    },
    {
     "label": "Bad Daddy's still shrinking",
-    "text": "Same-store sales fell 1.3% in the quarter and 1.4% for the year. It now has 35 restaurants, down from 38. Management is only 'evaluating' value offers."
+    "text": "Bad Daddy's same-store sales fell 1.3% in the quarter and 1.4% for the year. It closed three restaurants this year, and management is only evaluating value offers to draw traffic."
    },
    {
-    "label": "Profit up, but Q4 was a loss",
-    "text": "Fiscal 2026 adjusted EBITDA rose to $5.3 million from $4.3 million on lower costs. Q4 still lost $0.5 million, though adjusted EBITDA turned positive at $0.3 million."
+    "label": "Profit up on costs",
+    "text": "Full-year adjusted EBITDA rose to $5.3 million from $4.3 million as food and labor costs fell. The fourth quarter was thin, at $0.3 million, with a $0.5 million net loss."
    },
    {
-    "label": "Revenue down, balance sheet clean",
-    "text": "Revenue fell 6.3% to $132.7 million, with $2.6 million of the drop due to last year's extra week. Cash is $3.7 million against $0.3 million of debt."
+    "label": "Sales base shrinking",
+    "text": "Quarterly revenue fell 7% to $31.6 million on fewer restaurants. Cash is $3.7 million against $0.3 million of debt."
    }
   ],
   "transcript_read": false,
