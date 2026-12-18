@@ -1,28 +1,28 @@
 {
  "ticker": "MU",
- "updated": "2026-12-17T21:17Z",
+ "updated": "2026-12-18T01:03Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
-  "move_pct": -3.9,
+  "move_pct": 0.2,
   "basis": "after hours",
-  "verdict": "Micron beat the top of its own guidance again and guided $68 billion next quarter, with margins near 87% and a $36 billion buyback.",
+  "verdict": "Micron beat its own guidance again and guided next quarter to $68 billion, with 87% gross margins showing the AI memory shortage is still growing.",
   "takeaways": [
    {
-    "label": "Record beat, higher guide",
-    "text": "Revenue was $63.6 billion, up from $54.2 billion last quarter and $13.6 billion a year ago. Next quarter is guided to $68 billion, plus or minus $1.5 billion."
+    "label": "Another beat, bigger guide",
+    "text": "Revenue was $63.6 billion, above the $61.5 billion guided in September and up from $54.2 billion last quarter. Next-quarter guidance is $68 billion, plus or minus $1.5 billion."
    },
    {
     "label": "Margins stay extreme",
-    "text": "Gross margin was about 87% and operating margin about 84%, with profit per share of $39.93. The company guides margin to stay near 87%, so memory prices are not softening yet."
+    "text": "Gross margin was 87%, with profit per share of $39.93, and Micron guides about 87% again. Costs are not rising with revenue, so nearly every extra dollar of sales becomes profit."
    },
    {
-    "label": "Cash piling up",
-    "text": "Free cash flow was $36.5 billion and cash reached $119 billion. The board added $36 billion to the buyback, and customers put $13.7 billion in prepayment deposits."
+    "label": "Customers prepaying",
+    "text": "Customers put in $13.7 billion of deposits this quarter, and long-term customer-contract liabilities roughly doubled to $26.6 billion. That suggests buyers are paying to secure scarce supply."
    },
    {
-    "label": "Spending still modest",
-    "text": "Net capital spending was $11.7 billion, only about 18% of revenue. Plants are being expanded in Idaho, Virginia and New York, but supply is still being added slowly."
+    "label": "Huge cash, bigger buyback",
+    "text": "Free cash flow was $36.5 billion and cash and investments reached $119 billion. The board added $36 billion to the buyback authorization, while net capital spending was $11.7 billion."
    }
   ],
   "transcript_read": false,
