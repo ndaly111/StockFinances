@@ -1,35 +1,33 @@
 {
  "ticker": "MU",
- "updated": "2026-12-18T13:42Z",
+ "updated": "2026-12-18T16:43Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
-  "move_pct": -6.4,
-  "basis": "after hours",
-  "verdict": "Micron beat again and guided $68 billion for next quarter, with customers prepaying billions and 87% margins that show the memory shortage still favors it.",
+  "move_pct": -8.5,
+  "basis": "intraday",
+  "verdict": "Micron beat its own forecast again, guides revenue up another 7% next quarter, and customers are now prepaying billions to secure scarce memory chips.",
   "takeaways": [
    {
-    "label": "Another beat, higher guide",
-    "text": "Revenue hit $63.6 billion, above its own $61.5 billion midpoint guide and roughly $62 billion expected. Next quarter is guided to $68 billion, with earnings of about $43.50 a share."
-   },
-   {
-    "label": "Margins stay extreme",
-    "text": "Gross margin was 87%, with 83.6% of revenue left as operating profit. Micron guides another 87% next quarter, so pricing power isn't fading yet."
+    "label": "Beat and higher guide",
+    "text": "Revenue hit $63.6 billion, above the $61.5 billion midpoint of Micron's guidance and up from $54.2 billion last quarter. Next quarter is guided to $68 billion, plus or minus $1.5 billion."
    },
    {
     "label": "Customers prepaying",
-    "text": "Customers put in $13.7 billion of deposits this quarter. Long-term customer contract liabilities doubled to $26.6 billion, which backs the earlier claim of locked-in demand."
+    "text": "Customers put in $13.7 billion of deposits this quarter. Long-term customer contract liabilities, mostly prepayments, roughly doubled to $26.6 billion, which suggests buyers are paying up front to secure supply."
+   },
+   {
+    "label": "Margins stay extreme",
+    "text": "Gross margin was 87%, with about 87% guided for next quarter. Profit per share was $39.93, and next quarter's guide is $43.50. Margins held flat while sales rose 17%."
    },
    {
     "label": "Cash piling up",
-    "text": "Micron generated $36.5 billion of free cash flow and holds $119 billion in cash and investments. It added $36 billion to its buyback authorization, though no shares were repurchased this quarter."
+    "text": "Cash and investments reached $119 billion, and free cash flow was $36.5 billion. The board added $36 billion to the buyback authorization. Net capital spending was only $11.7 billion."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-   "https://seekingalpha.com/pr/20670174",
-   "https://fourweekmba.com/ai-micron-is-up-158-into-its-dec-17-results-it-guided-61-5b/"
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
   ]
  },
  "history": [
