@@ -1,28 +1,28 @@
 {
  "ticker": "GTIM",
- "updated": "2026-12-18T16:43Z",
+ "updated": "2026-12-18T21:17Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
-  "move_pct": -9.0,
-  "basis": "intraday",
-  "verdict": "Good Times burgers are gaining traction and full-year profit rose, but fourth-quarter profit was thin and Bad Daddy's keeps shrinking.",
+  "move_pct": -15.8,
+  "basis": "close",
+  "verdict": "Good Times burgers are gaining momentum and full-year profit rose, but Bad Daddy's sales are still shrinking and the fourth quarter ended in a loss.",
   "takeaways": [
    {
-    "label": "Good Times momentum",
-    "text": "Same-store sales rose 3.5% in the quarter, the second positive quarter in a row, helped by the $2 Bambino deal. Management cited strong early fiscal 2027 trends and a new $3 Bacon Bambino."
+    "label": "Good Times accelerating",
+    "text": "Good Times same-store sales rose 3.5% in the fourth quarter, up from 0.6% in the third. Management says the $2 Bambino deal is carrying momentum into the new year, and a $3 Bacon Bambino has now launched."
    },
    {
-    "label": "Bad Daddy's still shrinking",
-    "text": "Same-store sales fell 1.3% in the quarter and 1.4% for the year. Three restaurants closed during the year, leaving 35. Management is weighing value promotions but has announced none."
+    "label": "Bad Daddy's still slipping",
+    "text": "Bad Daddy's same-store sales fell 1.3% in the quarter and 1.4% for the year. The company closed three of these restaurants during the year, and management is only 'evaluating' value deals, with none announced."
    },
    {
-    "label": "Year up, quarter weak",
-    "text": "Adjusted EBITDA (profit before interest, taxes and non-cash items) rose to $5.3 million from $4.3 million for the year. The fourth quarter earned only $0.3 million and posted a $0.5 million net loss."
+    "label": "Profit up for year, mixed quarter",
+    "text": "Full-year adjusted EBITDA rose to $5.3 million from $4.3 million on lower labor and food costs. The fourth quarter was a $0.5 million net loss, against roughly break-even a year earlier."
    },
    {
-    "label": "Cost cuts carry profit",
-    "text": "Restaurant-level margin improved to 12.9% from 12.3% on lower labor and food costs. Revenue fell 6.3% to $132.7 million, partly from a lost extra week and closures."
+    "label": "Clean balance sheet",
+    "text": "Year-end cash was $3.7 million against only $0.3 million of debt, which leaves little financial pressure while sales are being turned around."
    }
   ],
   "transcript_read": false,

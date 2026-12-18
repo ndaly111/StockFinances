@@ -1,28 +1,28 @@
 {
  "ticker": "MU",
- "updated": "2026-12-18T16:43Z",
+ "updated": "2026-12-18T21:18Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
-  "move_pct": -8.5,
-  "basis": "intraday",
-  "verdict": "Micron beat its own forecast again, guides revenue up another 7% next quarter, and customers are now prepaying billions to secure scarce memory chips.",
+  "move_pct": -6.2,
+  "basis": "close",
+  "verdict": "Micron beat its own guidance again and guided to $68 billion next quarter, with profit margins near 87% on AI-driven memory demand.",
   "takeaways": [
    {
-    "label": "Beat and higher guide",
-    "text": "Revenue hit $63.6 billion, above the $61.5 billion midpoint of Micron's guidance and up from $54.2 billion last quarter. Next quarter is guided to $68 billion, plus or minus $1.5 billion."
+    "label": "Beat and bigger guide",
+    "text": "Revenue was $63.6 billion, above the top of Micron's $61.5 billion \u00b1$1.5 billion guide. Next quarter is guided to $68.0 billion, with gross margin around 87%."
+   },
+   {
+    "label": "Extreme profitability",
+    "text": "Gross margin was 86.7% and operating margin 82.9%, versus 56% and 45% a year ago. Earnings per share were $41.19, up from $4.60."
    },
    {
     "label": "Customers prepaying",
-    "text": "Customers put in $13.7 billion of deposits this quarter. Long-term customer contract liabilities, mostly prepayments, roughly doubled to $26.6 billion, which suggests buyers are paying up front to secure supply."
-   },
-   {
-    "label": "Margins stay extreme",
-    "text": "Gross margin was 87%, with about 87% guided for next quarter. Profit per share was $39.93, and next quarter's guide is $43.50. Margins held flat while sales rose 17%."
+    "text": "Customer deposits of $13.7 billion this quarter doubled long-term customer contract liabilities to $26.6 billion, which suggests buyers are paying up front to secure scarce supply."
    },
    {
     "label": "Cash piling up",
-    "text": "Cash and investments reached $119 billion, and free cash flow was $36.5 billion. The board added $36 billion to the buyback authorization. Net capital spending was only $11.7 billion."
+    "text": "Adjusted free cash flow was $36.5 billion and cash and investments reached $119 billion. The board added $36 billion to its buyback authorization, while net capital spending was $11.7 billion."
    }
   ],
   "transcript_read": false,

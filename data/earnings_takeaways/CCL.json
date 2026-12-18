@@ -1,34 +1,36 @@
 {
  "ticker": "CCL",
- "updated": "2026-12-18T16:42Z",
+ "updated": "2026-12-18T21:16Z",
  "last": {
   "date": "2026-12-18",
   "timing": "pre",
-  "move_pct": 6.9,
-  "basis": "intraday",
-  "verdict": "Carnival's 2027 profit forecast of about $2.50 a share came in below analyst expectations, even with record bookings and a bigger dividend.",
+  "move_pct": 6.5,
+  "basis": "close",
+  "verdict": "Carnival beat its own forecast and raised its dividend 33%, but 2027 profit guidance of about $2.50 a share came in light.",
   "takeaways": [
    {
-    "label": "2027 outlook light",
-    "text": "Full-year 2027 earnings are guided to about $2.50 a share against the $2.57 analysts expected. First-quarter guidance of about $0.07 is also below the $0.10 expected."
+    "label": "2027 outlook",
+    "text": "Carnival guided 2027 adjusted earnings to about $2.50 a share, up from $2.28 this year, with ticket pricing up about 2.8% and only 0.5% more capacity."
    },
    {
-    "label": "Demand still record",
-    "text": "Nearly two-thirds of 2027 is already booked at historically high prices, and 2028 is also at record levels. Fourth-quarter customer deposits hit a record $7.7 billion."
+    "label": "Weak first quarter",
+    "text": "First-quarter earnings are guided to just $0.07 a share, with pricing down 0.9%. Management blamed spring booking disruption and a failed air charter provider. Pricing should improve from the second quarter, with second-half growth well above 4%."
    },
    {
-    "label": "Dividend up 33%",
-    "text": "The quarterly dividend rises from $0.15 to $0.20 a share. Debt fell $3.6 billion in 2026, and net debt to earnings improved to 3.1 times from 3.4 times."
+    "label": "Demand stays strong",
+    "text": "About two-thirds of 2027 is already booked at record levels. Customer deposits hit a record $7.7 billion, up over $400 million from a year earlier."
    },
    {
-    "label": "Quarter roughly in line",
-    "text": "Fourth-quarter adjusted earnings were $0.24 a share, about 20% above the company's own guidance but $0.01 under analyst estimates. Revenue of $6.46 billion was slightly under the $6.5 billion expected."
+    "label": "Cash returned, debt down",
+    "text": "The quarterly dividend rises from $0.15 to $0.20. Debt fell $3.6 billion this year to $23 billion, and Carnival aims to return over 40% of operating cash flow."
    }
   ],
-  "transcript_read": false,
+  "transcript_read": true,
   "sources": [
-   "https://finance.yahoo.com/markets/stocks/articles/carnival-corp-fourth-quarter-earnings-145135859.html",
-   "https://www.tradingpedia.com/2026/12/18/carnival-jumps-on-record-results-strong-2027-outlook/"
+   "https://uk.investing.com/news/stock-market-news/earnings-call-transcript-carnival-tops-records-in-q4-2026-as-shares-rise-93CH-5044412",
+   "https://www.prnewswire.com/news-releases/carnival-corporation-outperforms-guidance-delivering-best-ever-full-year-revenues-net-yields-and-adjusted-net-income-302971393.html",
+   "https://www.gurufocus.com/news/9264412/carnival-stocks-climb-455-as-2027-guidance-points-to-about-250-a-share",
+   "https://www.investing.com/news/earnings/carnival-corp-fourthquarter-earnings-miss-estimates-but-stock-rises-premarket-5095184"
   ]
  },
  "history": [
