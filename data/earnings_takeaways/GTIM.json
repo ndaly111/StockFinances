@@ -1,36 +1,33 @@
 {
  "ticker": "GTIM",
- "updated": "2026-12-19T09:33Z",
+ "updated": "2026-12-19T13:43Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
   "move_pct": -15.8,
   "basis": "close",
-  "verdict": "Good Times burgers are growing again on $2 deals, but Bad Daddy's keeps shrinking and the fourth quarter ended with a small net loss.",
+  "verdict": "Good Times burgers kept recovering on a $2 deal and cost cuts lifted profit for the year, but Bad Daddy's sales are still shrinking.",
   "takeaways": [
    {
-    "label": "Good Times accelerating",
-    "text": "Same-store sales rose 3.5% in the fourth quarter after 0.6% in the third, and management cites strong early first-quarter trends. A $3 Bacon Bambino deal just launched systemwide."
+    "label": "Good Times momentum",
+    "text": "Same-store sales rose 3.5% in the quarter, up from 0.6% the quarter before, after the $2 Bambino deal. A $3 Bacon Bambino has launched, and management cites strong early first-quarter trends."
    },
    {
     "label": "Bad Daddy's still shrinking",
-    "text": "Same-store sales fell 1.3% in the quarter and 1.4% for the year. Restaurants fell from 38 to 35, and management is only 'evaluating' value initiatives. Quarterly profit margin was flat at 10.3%."
+    "text": "Same-store sales fell 1.3% in the quarter and 1.4% for the year. It is the larger business, with $94.1 million of sales, and it shrank to 35 restaurants from 38."
    },
    {
-    "label": "Profit up for year, not quarter",
-    "text": "Full-year adjusted EBITDA rose to $5.3 million from $4.3 million on lower labor and overhead costs. The fourth quarter still lost $0.5 million, despite management's August hope for higher profit."
+    "label": "Profit up on cost cuts",
+    "text": "Full-year adjusted EBITDA (a cash-profit measure) rose to $5.3 million from $4.3 million, with food and payroll costs falling as a share of sales. The quarter itself was only $0.3 million, and net loss was $0.5 million."
    },
    {
-    "label": "Clean balance sheet",
-    "text": "Cash ended the year at $3.7 million against $0.3 million of debt, so a slow Bad Daddy's turnaround is not a funding problem."
+    "label": "Balance sheet clean",
+    "text": "The company ended the year with $3.7 million in cash and just $0.3 million of long-term debt, so it has little financial pressure while it tests value promotions at Bad Daddy's."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm",
-   "https://finviz.com/news/435001/good-times-restaurants-reports-results-for-the-fiscal-2026-fourth-quarter-and-fiscal-year-ended-september-29-2026",
-   "https://www.panabee.com/news/good-times-restaurants-earnings-q4-2026",
-   "https://www.quiverquant.com/news/Good+Times+Reports+%24132.7+Million+Fiscal+2026+Revenue"
+   "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm"
   ]
  },
  "history": [
