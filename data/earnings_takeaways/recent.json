@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-19T01:12Z",
+ "updated": "2026-12-19T05:39Z",
  "reports": [
   {
    "ticker": "CCL",
@@ -27,77 +27,52 @@
    ]
   },
   {
-   "ticker": "MU",
-   "date": "2026-12-17",
-   "move_pct": -6.5,
-   "basis": "after hours",
-   "verdict": "Micron beat again and guided higher on sold-out AI memory, but quarterly revenue growth is slowing.",
-   "takeaways": [
-    {
-     "label": "Beat and higher guide",
-     "text": "Revenue hit $63.6 billion, above the roughly $62.1 billion expected. Next quarter is guided to about $68 billion, with margins near 87%."
-    },
-    {
-     "label": "Sold out through 2028",
-     "text": "The CEO said Micron is sold out of its top AI memory (HBM) for 2027 at significantly higher prices, and expects demand to outrun supply through 2028."
-    },
-    {
-     "label": "Customers paying upfront",
-     "text": "Customers deposited $13.7 billion in the quarter. Long-term customer prepayment obligations roughly doubled to $26.6 billion, which shows how hard buyers are locking in supply."
-    },
-    {
-     "label": "Slowing growth, big cash",
-     "text": "Guided revenue growth of about $4.4 billion is under half last quarter's $9.4 billion jump. Cash is $119 billion and the buyback grew by $36 billion."
-    }
-   ]
-  },
-  {
    "ticker": "GTIM",
    "date": "2026-12-17",
-   "move_pct": -5.3,
-   "basis": "after hours",
-   "verdict": "Good Times burgers are accelerating on cheap deals and costs are falling, but Bad Daddy's keeps shrinking and total sales are down.",
+   "move_pct": -15.8,
+   "basis": "close",
+   "verdict": "Good Times burgers are gaining momentum on $2 deals, but Bad Daddy's keeps shrinking and fourth-quarter profit was barely above zero.",
    "takeaways": [
     {
      "label": "Good Times accelerating",
-     "text": "Good Times same-store sales rose 3.5% in the fourth quarter, up from 0.6% the prior quarter. Management says early fiscal 2027 trends are strong, and a $3 Bacon Bambino just launched."
-    },
-    {
-     "label": "Profit improved, still thin",
-     "text": "Fourth-quarter adjusted EBITDA was $0.3 million versus a $0.1 million loss a year ago. Full-year adjusted EBITDA rose to $5.3 million from $4.3 million, but the quarter still posted a $0.5 million net loss."
+     "text": "Same-store sales rose 3.5% in the fourth quarter, up from 0.6% the quarter before. The CEO cites strong early fiscal 2027 trends and a new $3 Bacon Bambino."
     },
     {
      "label": "Bad Daddy's still shrinking",
-     "text": "Bad Daddy's same-store sales fell 1.3% (down 1.4% for the year) and it closed another restaurant, ending at 35. Management is only 'evaluating' value promotions to lift traffic."
+     "text": "Same-store sales fell 1.3% in the quarter and 1.4% for the year. The brand closed three restaurants in the year, ending with 35 company-owned. Management is weighing value promotions."
     },
     {
-     "label": "Smaller footprint",
-     "text": "Full-year revenue fell 6.3% to $132.7 million, partly from an extra week last year and from fewer restaurants. Cash ended at $3.7 million against $0.3 million of debt."
+     "label": "Thin quarterly profit",
+     "text": "Adjusted EBITDA (profit before interest, taxes and depreciation) was $0.3 million, up from a $0.1 million loss. Revenue fell 7% to $31.6 million, and the net loss was $0.5 million."
+    },
+    {
+     "label": "Full year improved on costs",
+     "text": "Adjusted EBITDA rose to $5.3 million from $4.3 million, and net income to $1.7 million from $1.0 million. Lower labor, food and overhead costs drove the gain, not sales growth. Cash was $3.7 million against $0.3 million of debt."
     }
    ]
   },
   {
-   "ticker": "ORCL",
-   "date": "2026-12-14",
-   "move_pct": 9.9,
+   "ticker": "MU",
+   "date": "2026-12-17",
+   "move_pct": -6.2,
    "basis": "close",
-   "verdict": "Oracle's AI cloud growth beat expectations, but a $24.4 billion cash burn and a shrinking order backlog keep funding the main worry.",
+   "verdict": "Micron beat its own record guidance again and guided higher, with 87% gross margins and customers prepaying billions to secure scarce memory supply.",
    "takeaways": [
     {
-     "label": "Cash burn deepens",
-     "text": "Free cash flow was negative $24.4 billion, versus roughly negative $14.4 billion expected. Oracle blames early data-center delivery pulling spending forward and keeps its $90-95 billion full-year spending plan."
+     "label": "Beat and higher guide",
+     "text": "Revenue was $63.6 billion, above the top of Micron's $60\u201363 billion guide, up from $54.2 billion last quarter. Next quarter is guided to $68 billion, plus or minus $1.5 billion."
     },
     {
-     "label": "Growth beat",
-     "text": "Revenue rose 38% to $22.1 billion against about $21.3 billion expected. Cloud infrastructure grew 146% to $10.0 billion. Next-quarter revenue growth guidance of 36-40% sits slightly above forecasts."
+     "label": "Extreme profitability",
+     "text": "Gross margin was 87% and operating margin 84%, with per-share profit of $39.93. Micron guides gross margin to stay near 87% next quarter, so pricing power shows no sign of fading."
     },
     {
-     "label": "Backlog slipped",
-     "text": "Contracted backlog was $638 billion, down from $664 billion last quarter despite $42 billion of new deals with Google and Meta. The release gives no explanation."
+     "label": "Customers prepaying",
+     "text": "Customers deposited $13.7 billion this quarter, and long-term customer contract liabilities doubled to $26.6 billion. That suggests buyers are paying up front to lock in scarce supply."
     },
     {
-     "label": "Funding and dilution",
-     "text": "Oracle says it is fully funded through fiscal 2030 after raising $20 billion, including 86.2 million new shares. It targets positive free cash flow in the second half of fiscal 2028."
+     "label": "Cash returned",
+     "text": "Free cash flow was $36.5 billion and cash reached $119 billion. The board added $36 billion to the buyback authorization, while quarterly capital spending was only $11.7 billion."
     }
    ]
   }

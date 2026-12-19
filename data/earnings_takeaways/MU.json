@@ -1,35 +1,33 @@
 {
  "ticker": "MU",
- "updated": "2026-12-19T01:11Z",
+ "updated": "2026-12-19T05:38Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
-  "move_pct": -6.5,
-  "basis": "after hours",
-  "verdict": "Micron beat again and guided higher on sold-out AI memory, but quarterly revenue growth is slowing.",
+  "move_pct": -6.2,
+  "basis": "close",
+  "verdict": "Micron beat its own record guidance again and guided higher, with 87% gross margins and customers prepaying billions to secure scarce memory supply.",
   "takeaways": [
    {
     "label": "Beat and higher guide",
-    "text": "Revenue hit $63.6 billion, above the roughly $62.1 billion expected. Next quarter is guided to about $68 billion, with margins near 87%."
+    "text": "Revenue was $63.6 billion, above the top of Micron's $60\u201363 billion guide, up from $54.2 billion last quarter. Next quarter is guided to $68 billion, plus or minus $1.5 billion."
    },
    {
-    "label": "Sold out through 2028",
-    "text": "The CEO said Micron is sold out of its top AI memory (HBM) for 2027 at significantly higher prices, and expects demand to outrun supply through 2028."
+    "label": "Extreme profitability",
+    "text": "Gross margin was 87% and operating margin 84%, with per-share profit of $39.93. Micron guides gross margin to stay near 87% next quarter, so pricing power shows no sign of fading."
    },
    {
-    "label": "Customers paying upfront",
-    "text": "Customers deposited $13.7 billion in the quarter. Long-term customer prepayment obligations roughly doubled to $26.6 billion, which shows how hard buyers are locking in supply."
+    "label": "Customers prepaying",
+    "text": "Customers deposited $13.7 billion this quarter, and long-term customer contract liabilities doubled to $26.6 billion. That suggests buyers are paying up front to lock in scarce supply."
    },
    {
-    "label": "Slowing growth, big cash",
-    "text": "Guided revenue growth of about $4.4 billion is under half last quarter's $9.4 billion jump. Cash is $119 billion and the buyback grew by $36 billion."
+    "label": "Cash returned",
+    "text": "Free cash flow was $36.5 billion and cash reached $119 billion. The board added $36 billion to the buyback authorization, while quarterly capital spending was only $11.7 billion."
    }
   ],
-  "transcript_read": true,
+  "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
-   "https://thenextweb.com/news/micron-earnings-marcy-new-york-hbm-packaging-plant",
-   "https://uk.finance.yahoo.com/news/micron-stock-slides-nearly-7-034104969.html"
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
   ]
  },
  "history": [
