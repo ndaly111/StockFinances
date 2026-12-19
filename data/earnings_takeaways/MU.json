@@ -1,33 +1,36 @@
 {
  "ticker": "MU",
- "updated": "2026-12-19T05:38Z",
+ "updated": "2026-12-19T09:37Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
   "move_pct": -6.2,
   "basis": "close",
-  "verdict": "Micron beat its own record guidance again and guided higher, with 87% gross margins and customers prepaying billions to secure scarce memory supply.",
+  "verdict": "Micron beat again with $63.6B revenue, but next-quarter guidance only edges past forecasts as management flags demand drags, mainly in flash memory.",
   "takeaways": [
    {
-    "label": "Beat and higher guide",
-    "text": "Revenue was $63.6 billion, above the top of Micron's $60\u201363 billion guide, up from $54.2 billion last quarter. Next quarter is guided to $68 billion, plus or minus $1.5 billion."
+    "label": "Guide only modestly higher",
+    "text": "Next-quarter revenue is guided to $68B, \u00b1$1.5B, with 87% gross margin. Analysts expected about $67.4B, so the beat is thin after $63.6B this quarter."
    },
    {
-    "label": "Extreme profitability",
-    "text": "Gross margin was 87% and operating margin 84%, with per-share profit of $39.93. Micron guides gross margin to stay near 87% next quarter, so pricing power shows no sign of fading."
+    "label": "Demand caveats appear",
+    "text": "Management cited export-control licensing, data center financing and rules, and weak consumer markets as hurting demand. The hit is bigger for NAND (flash storage), while DRAM stays very tight."
    },
    {
-    "label": "Customers prepaying",
-    "text": "Customers deposited $13.7 billion this quarter, and long-term customer contract liabilities doubled to $26.6 billion. That suggests buyers are paying up front to lock in scarce supply."
+    "label": "AI supply still locked",
+    "text": "High-bandwidth memory for 2027 is reported sold out, with prices and volumes set. Customers also deposited $13.7B this quarter, and management expects tight supply through 2028."
    },
    {
-    "label": "Cash returned",
-    "text": "Free cash flow was $36.5 billion and cash reached $119 billion. The board added $36 billion to the buyback authorization, while quarterly capital spending was only $11.7 billion."
+    "label": "Cash flood, lower spending",
+    "text": "Free cash flow was $36.5B. The buyback was raised by $36B. First-half capex is about $24B, below the prior estimate."
    }
   ],
-  "transcript_read": false,
+  "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "https://stockanalysis.com/news/mu-q1-fy2027-earnings-beat/",
+   "https://stocktwits.com/news-articles/markets/equity/mu-stock-drops-5-micron-posts-another-record-quarter-but-68-b-revenue-outlook-and-near-term-demand-concerns-spook-wall-street/cNdcwpkRa2U",
+   "https://www.newsquawk.com/headlines/micron-technology-inc-mu-q1-2027-usd-adj-eps-3993-exp-3850-revenue-636bln-exp-623bln"
   ]
  },
  "history": [
