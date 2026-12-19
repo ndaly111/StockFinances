@@ -1,33 +1,35 @@
 {
  "ticker": "MU",
- "updated": "2026-12-18T21:18Z",
+ "updated": "2026-12-19T01:11Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
-  "move_pct": -6.2,
-  "basis": "close",
-  "verdict": "Micron beat its own guidance again and guided to $68 billion next quarter, with profit margins near 87% on AI-driven memory demand.",
+  "move_pct": -6.5,
+  "basis": "after hours",
+  "verdict": "Micron beat again and guided higher on sold-out AI memory, but quarterly revenue growth is slowing.",
   "takeaways": [
    {
-    "label": "Beat and bigger guide",
-    "text": "Revenue was $63.6 billion, above the top of Micron's $61.5 billion \u00b1$1.5 billion guide. Next quarter is guided to $68.0 billion, with gross margin around 87%."
+    "label": "Beat and higher guide",
+    "text": "Revenue hit $63.6 billion, above the roughly $62.1 billion expected. Next quarter is guided to about $68 billion, with margins near 87%."
    },
    {
-    "label": "Extreme profitability",
-    "text": "Gross margin was 86.7% and operating margin 82.9%, versus 56% and 45% a year ago. Earnings per share were $41.19, up from $4.60."
+    "label": "Sold out through 2028",
+    "text": "The CEO said Micron is sold out of its top AI memory (HBM) for 2027 at significantly higher prices, and expects demand to outrun supply through 2028."
    },
    {
-    "label": "Customers prepaying",
-    "text": "Customer deposits of $13.7 billion this quarter doubled long-term customer contract liabilities to $26.6 billion, which suggests buyers are paying up front to secure scarce supply."
+    "label": "Customers paying upfront",
+    "text": "Customers deposited $13.7 billion in the quarter. Long-term customer prepayment obligations roughly doubled to $26.6 billion, which shows how hard buyers are locking in supply."
    },
    {
-    "label": "Cash piling up",
-    "text": "Adjusted free cash flow was $36.5 billion and cash and investments reached $119 billion. The board added $36 billion to its buyback authorization, while net capital spending was $11.7 billion."
+    "label": "Slowing growth, big cash",
+    "text": "Guided revenue growth of about $4.4 billion is under half last quarter's $9.4 billion jump. Cash is $119 billion and the buyback grew by $36 billion."
    }
   ],
-  "transcript_read": false,
+  "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm"
+   "https://www.sec.gov/Archives/edgar/data/723125/000072312526000042/a2027q1ex991-pressrelease.htm",
+   "https://thenextweb.com/news/micron-earnings-marcy-new-york-hbm-packaging-plant",
+   "https://uk.finance.yahoo.com/news/micron-stock-slides-nearly-7-034104969.html"
   ]
  },
  "history": [
