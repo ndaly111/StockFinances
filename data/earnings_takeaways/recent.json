@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-18T21:19Z",
+ "updated": "2026-12-20T16:43Z",
  "reports": [
   {
    "ticker": "CCL",
@@ -31,23 +31,23 @@
    "date": "2026-12-17",
    "move_pct": -15.8,
    "basis": "close",
-   "verdict": "Good Times burgers are gaining momentum and full-year profit rose, but Bad Daddy's sales are still shrinking and the fourth quarter ended in a loss.",
+   "verdict": "Good Times burgers are gaining momentum (+3.5% same-store sales), but the larger Bad Daddy's brand is still soft and Q4 swung to a loss.",
    "takeaways": [
     {
      "label": "Good Times accelerating",
-     "text": "Good Times same-store sales rose 3.5% in the fourth quarter, up from 0.6% in the third. Management says the $2 Bambino deal is carrying momentum into the new year, and a $3 Bacon Bambino has now launched."
+     "text": "Same-store sales rose 3.5% in Q4, up from +0.6% last quarter. Management says the $2 Bambino deal is now the best seller and the gain continued into the new quarter."
     },
     {
-     "label": "Bad Daddy's still slipping",
-     "text": "Bad Daddy's same-store sales fell 1.3% in the quarter and 1.4% for the year. The company closed three of these restaurants during the year, and management is only 'evaluating' value deals, with none announced."
+     "label": "Bad Daddy's still the drag",
+     "text": "Same-store sales fell 1.3% in Q4. Bad Daddy's is about 70% of restaurant sales, and the CEO said sales remain soft in the new quarter. Fixes so far are new menu items and staff training."
     },
     {
-     "label": "Profit up for year, mixed quarter",
-     "text": "Full-year adjusted EBITDA rose to $5.3 million from $4.3 million on lower labor and food costs. The fourth quarter was a $0.5 million net loss, against roughly break-even a year earlier."
+     "label": "Year better, quarter worse",
+     "text": "Full-year adjusted EBITDA rose to $5.3 million from $4.3 million on lower overhead. Q4 swung to a $0.5 million loss, with beef and diesel costs and a smaller one-time gain than last year."
     },
     {
-     "label": "Clean balance sheet",
-     "text": "Year-end cash was $3.7 million against only $0.3 million of debt, which leaves little financial pressure while sales are being turned around."
+     "label": "Beef relief, fewer updates",
+     "text": "Management expects beef costs to be lower year over year from the March quarter. It is also dropping quarterly earnings calls in fiscal 2027, citing low participation, so there will be less to watch."
     }
    ]
   },
@@ -56,48 +56,23 @@
    "date": "2026-12-17",
    "move_pct": -6.2,
    "basis": "close",
-   "verdict": "Micron beat its own guidance again and guided to $68 billion next quarter, with profit margins near 87% on AI-driven memory demand.",
+   "verdict": "Micron beat again with $63.6B revenue, but next-quarter guidance only edges past forecasts as management flags demand drags, mainly in flash memory.",
    "takeaways": [
     {
-     "label": "Beat and bigger guide",
-     "text": "Revenue was $63.6 billion, above the top of Micron's $61.5 billion \u00b1$1.5 billion guide. Next quarter is guided to $68.0 billion, with gross margin around 87%."
+     "label": "Guide only modestly higher",
+     "text": "Next-quarter revenue is guided to $68B, \u00b1$1.5B, with 87% gross margin. Analysts expected about $67.4B, so the beat is thin after $63.6B this quarter."
     },
     {
-     "label": "Extreme profitability",
-     "text": "Gross margin was 86.7% and operating margin 82.9%, versus 56% and 45% a year ago. Earnings per share were $41.19, up from $4.60."
+     "label": "Demand caveats appear",
+     "text": "Management cited export-control licensing, data center financing and rules, and weak consumer markets as hurting demand. The hit is bigger for NAND (flash storage), while DRAM stays very tight."
     },
     {
-     "label": "Customers prepaying",
-     "text": "Customer deposits of $13.7 billion this quarter doubled long-term customer contract liabilities to $26.6 billion, which suggests buyers are paying up front to secure scarce supply."
+     "label": "AI supply still locked",
+     "text": "High-bandwidth memory for 2027 is reported sold out, with prices and volumes set. Customers also deposited $13.7B this quarter, and management expects tight supply through 2028."
     },
     {
-     "label": "Cash piling up",
-     "text": "Adjusted free cash flow was $36.5 billion and cash and investments reached $119 billion. The board added $36 billion to its buyback authorization, while net capital spending was $11.7 billion."
-    }
-   ]
-  },
-  {
-   "ticker": "ORCL",
-   "date": "2026-12-14",
-   "move_pct": 9.9,
-   "basis": "close",
-   "verdict": "Oracle's AI cloud growth beat expectations, but a $24.4 billion cash burn and a shrinking order backlog keep funding the main worry.",
-   "takeaways": [
-    {
-     "label": "Cash burn deepens",
-     "text": "Free cash flow was negative $24.4 billion, versus roughly negative $14.4 billion expected. Oracle blames early data-center delivery pulling spending forward and keeps its $90-95 billion full-year spending plan."
-    },
-    {
-     "label": "Growth beat",
-     "text": "Revenue rose 38% to $22.1 billion against about $21.3 billion expected. Cloud infrastructure grew 146% to $10.0 billion. Next-quarter revenue growth guidance of 36-40% sits slightly above forecasts."
-    },
-    {
-     "label": "Backlog slipped",
-     "text": "Contracted backlog was $638 billion, down from $664 billion last quarter despite $42 billion of new deals with Google and Meta. The release gives no explanation."
-    },
-    {
-     "label": "Funding and dilution",
-     "text": "Oracle says it is fully funded through fiscal 2030 after raising $20 billion, including 86.2 million new shares. It targets positive free cash flow in the second half of fiscal 2028."
+     "label": "Cash flood, lower spending",
+     "text": "Free cash flow was $36.5B. The buyback was raised by $36B. First-half capex is about $24B, below the prior estimate."
     }
    ]
   }

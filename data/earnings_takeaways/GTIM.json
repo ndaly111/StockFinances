@@ -1,33 +1,36 @@
 {
  "ticker": "GTIM",
- "updated": "2026-12-18T21:17Z",
+ "updated": "2026-12-20T13:42Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
   "move_pct": -15.8,
   "basis": "close",
-  "verdict": "Good Times burgers are gaining momentum and full-year profit rose, but Bad Daddy's sales are still shrinking and the fourth quarter ended in a loss.",
+  "verdict": "Good Times burgers are gaining momentum (+3.5% same-store sales), but the larger Bad Daddy's brand is still soft and Q4 swung to a loss.",
   "takeaways": [
    {
     "label": "Good Times accelerating",
-    "text": "Good Times same-store sales rose 3.5% in the fourth quarter, up from 0.6% in the third. Management says the $2 Bambino deal is carrying momentum into the new year, and a $3 Bacon Bambino has now launched."
+    "text": "Same-store sales rose 3.5% in Q4, up from +0.6% last quarter. Management says the $2 Bambino deal is now the best seller and the gain continued into the new quarter."
    },
    {
-    "label": "Bad Daddy's still slipping",
-    "text": "Bad Daddy's same-store sales fell 1.3% in the quarter and 1.4% for the year. The company closed three of these restaurants during the year, and management is only 'evaluating' value deals, with none announced."
+    "label": "Bad Daddy's still the drag",
+    "text": "Same-store sales fell 1.3% in Q4. Bad Daddy's is about 70% of restaurant sales, and the CEO said sales remain soft in the new quarter. Fixes so far are new menu items and staff training."
    },
    {
-    "label": "Profit up for year, mixed quarter",
-    "text": "Full-year adjusted EBITDA rose to $5.3 million from $4.3 million on lower labor and food costs. The fourth quarter was a $0.5 million net loss, against roughly break-even a year earlier."
+    "label": "Year better, quarter worse",
+    "text": "Full-year adjusted EBITDA rose to $5.3 million from $4.3 million on lower overhead. Q4 swung to a $0.5 million loss, with beef and diesel costs and a smaller one-time gain than last year."
    },
    {
-    "label": "Clean balance sheet",
-    "text": "Year-end cash was $3.7 million against only $0.3 million of debt, which leaves little financial pressure while sales are being turned around."
+    "label": "Beef relief, fewer updates",
+    "text": "Management expects beef costs to be lower year over year from the March quarter. It is also dropping quarterly earnings calls in fiscal 2027, citing low participation, so there will be less to watch."
    }
   ],
-  "transcript_read": false,
+  "transcript_read": true,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm"
+   "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm",
+   "https://www.earningswhispers.com/transcript/GTIM/Q42026",
+   "https://finviz.com/news/435076/good-times-restaurants-posts-q4-loss-as-its-small-burger-brand-accelerates-and-bad-daddys-keeps-sliding",
+   "https://finviz.com/news/435001/good-times-restaurants-reports-results-for-the-fiscal-2026-fourth-quarter-and-fiscal-year-ended-september-29-2026"
   ]
  },
  "history": [
