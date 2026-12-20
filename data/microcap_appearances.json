@@ -3,8 +3,8 @@
     "ABEO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.44,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.43,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.62,
       "max_price": 7.24,
       "max_price_date": "2026-08-09",
       "on_current_list": false
@@ -12,8 +12,8 @@
     "ABTC": {
       "first_seen_date": "2026-07-05",
       "first_seen_price": 0.5617,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.33,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.42,
       "max_price": 10.1,
       "max_price_date": "2026-09-20",
       "on_current_list": true
@@ -21,8 +21,8 @@
     "ACFN": {
       "first_seen_date": "2026-07-19",
       "first_seen_price": 20.18,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 13.77,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.95,
       "max_price": 22.21,
       "max_price_date": "2026-09-20",
       "on_current_list": false
@@ -30,8 +30,8 @@
     "ACIC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.8,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.54,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.61,
       "max_price": 11.54,
       "max_price_date": "2026-07-05",
       "on_current_list": true
@@ -39,17 +39,17 @@
     "ACIU": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.83,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.98,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.78,
       "max_price": 2.9,
       "max_price_date": "2026-08-23",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ACNT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 14.45,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 12.45,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 12.145,
       "max_price": 15.61,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -57,17 +57,17 @@
     "ACP": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.29,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 16.43,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 16.35,
       "max_price": 16.43,
       "max_price_date": "2026-12-14",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ACU": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 42.16,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 66.41,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 65.32,
       "max_price": 68.46,
       "max_price_date": "2026-11-15",
       "on_current_list": true
@@ -75,26 +75,35 @@
     "ADTN": {
       "first_seen_date": "2026-07-19",
       "first_seen_price": 11.65,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.59,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.77,
       "max_price": 11.65,
       "max_price_date": "2026-07-19",
       "on_current_list": false
     },
+    "AEF": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 7.57,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.57,
+      "max_price": 7.57,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "AIFU": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.17,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.62,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 14.39,
       "max_price": 49.31,
       "max_price_date": "2026-06-21",
-      "on_current_list": false
+      "on_current_list": true
     },
     "AII": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 17.01,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 28.8,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 29.64,
       "max_price": 29.78,
       "max_price_date": "2026-12-06",
       "on_current_list": false
@@ -102,17 +111,17 @@
     "AIP": {
       "first_seen_date": "2026-10-18",
       "first_seen_price": 18.76,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 18.05,
-      "max_price": 19.34,
-      "max_price_date": "2026-11-15",
-      "on_current_list": true
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 21.26,
+      "max_price": 21.26,
+      "max_price_date": "2026-12-20",
+      "on_current_list": false
     },
     "AIRG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.095,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.41,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.32,
       "max_price": 7.25,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -120,25 +129,25 @@
     "ALEC": {
       "first_seen_date": "2026-11-08",
       "first_seen_price": 2.29,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.21,
-      "max_price": 3.29,
-      "max_price_date": "2026-12-06",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.46,
+      "max_price": 3.46,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "ALLT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.7,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.05,
-      "max_price": 9.38,
-      "max_price_date": "2026-12-06",
-      "on_current_list": false
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.41,
+      "max_price": 9.41,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "ALOT": {
       "first_seen_date": "2026-06-14",
       "first_seen_price": 16.97,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 28.99,
       "max_price": 28.99,
       "max_price_date": "2026-08-30",
@@ -147,8 +156,8 @@
     "ALTI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.3,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.32,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.92,
       "max_price": 4.45,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -156,8 +165,8 @@
     "ALTO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.7,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.82,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.99,
       "max_price": 5.84,
       "max_price_date": "2026-07-19",
       "on_current_list": true
@@ -165,8 +174,8 @@
     "AMPG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.04,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.79,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.85,
       "max_price": 8.99,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -174,8 +183,8 @@
     "ANIK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 14.88,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 14.36,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 14.53,
       "max_price": 21.78,
       "max_price_date": "2026-08-23",
       "on_current_list": true
@@ -183,8 +192,8 @@
     "AOUT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.6,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 16.34,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 17.56,
       "max_price": 19.25,
       "max_price_date": "2026-12-06",
       "on_current_list": true
@@ -192,8 +201,8 @@
     "APEI": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 45.23,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 45.06,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 46.51,
       "max_price": 49.19,
       "max_price_date": "2026-10-18",
       "on_current_list": true
@@ -201,17 +210,17 @@
     "API": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.64,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.59,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.67,
       "max_price": 4.81,
       "max_price_date": "2026-06-07",
-      "on_current_list": false
+      "on_current_list": true
     },
     "APT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.27,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.98,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.14,
       "max_price": 6.27,
       "max_price_date": "2026-05-22",
       "on_current_list": true
@@ -219,8 +228,8 @@
     "APWC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 1.5,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.9355,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.8902,
       "max_price": 1.99,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -228,8 +237,8 @@
     "ARL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 14.05,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 24.05,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 20.79,
       "max_price": 24.05,
       "max_price_date": "2026-12-14",
       "on_current_list": false
@@ -237,8 +246,8 @@
     "ARQ": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.46,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.91,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.13,
       "max_price": 3.18,
       "max_price_date": "2026-11-15",
       "on_current_list": true
@@ -246,26 +255,26 @@
     "ASC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 18.83,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.99,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 19.03,
       "max_price": 20.97,
       "max_price_date": "2026-11-01",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ASG": {
       "first_seen_date": "2026-09-06",
       "first_seen_price": 5.12,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.56,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.8,
       "max_price": 5.12,
       "max_price_date": "2026-09-06",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ASIC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 20.65,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 25.46,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 25.72,
       "max_price": 27.61,
       "max_price_date": "2026-09-20",
       "on_current_list": false
@@ -273,8 +282,8 @@
     "ASLE": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.24,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.31,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.18,
       "max_price": 6.62,
       "max_price_date": "2026-05-29",
       "on_current_list": true
@@ -282,8 +291,8 @@
     "ASUR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.68,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.28,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.52,
       "max_price": 11.88,
       "max_price_date": "2026-12-06",
       "on_current_list": true
@@ -291,8 +300,8 @@
     "ASYS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 22.08,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 13.195,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.75,
       "max_price": 23.99,
       "max_price_date": "2026-06-14",
       "on_current_list": true
@@ -300,17 +309,17 @@
     "AUDC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.12,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.84,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.8,
       "max_price": 11.39,
       "max_price_date": "2026-10-11",
-      "on_current_list": false
+      "on_current_list": true
     },
     "AVNW": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 17.59,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.84,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 19.12,
       "max_price": 22.15,
       "max_price_date": "2026-08-16",
       "on_current_list": true
@@ -318,8 +327,8 @@
     "AVO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.92,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.06,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.65,
       "max_price": 13.59,
       "max_price_date": "2026-07-19",
       "on_current_list": false
@@ -327,8 +336,8 @@
     "AWF": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.21,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.33,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.32,
       "max_price": 10.34,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -336,17 +345,17 @@
     "AWP": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.66,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.12,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.08,
       "max_price": 12.26,
       "max_price_date": "2026-07-19",
-      "on_current_list": false
+      "on_current_list": true
     },
     "AXR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 26.01,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 20.1,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 18.5,
       "max_price": 27.02,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -354,26 +363,26 @@
     "AZ": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 7.33,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.27,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.78,
       "max_price": 7.33,
       "max_price_date": "2026-08-16",
-      "on_current_list": false
+      "on_current_list": true
     },
     "BANX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 19.69,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.96,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 18.22,
       "max_price": 20.965,
       "max_price_date": "2026-09-13",
-      "on_current_list": false
+      "on_current_list": true
     },
     "BBSI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 31.52,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 28.03,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 28.42,
       "max_price": 40.08,
       "max_price_date": "2026-07-19",
       "on_current_list": true
@@ -381,44 +390,44 @@
     "BCV": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 25.43,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 19.51,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 20.05,
       "max_price": 26.43,
       "max_price_date": "2026-05-31",
-      "on_current_list": false
+      "on_current_list": true
     },
     "BGR": {
       "first_seen_date": "2026-09-06",
       "first_seen_price": 17.2,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 15.72,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.7,
       "max_price": 18.95,
       "max_price_date": "2026-11-01",
-      "on_current_list": false
+      "on_current_list": true
     },
     "BGT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.84,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.54,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.7,
       "max_price": 11.11,
       "max_price_date": "2026-08-30",
-      "on_current_list": false
+      "on_current_list": true
     },
     "BGY": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.71,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.04,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.1,
       "max_price": 5.94,
       "max_price_date": "2026-08-30",
-      "on_current_list": false
+      "on_current_list": true
     },
     "BHK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.88,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.12,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.16,
       "max_price": 9.23,
       "max_price_date": "2026-08-09",
       "on_current_list": false
@@ -426,17 +435,26 @@
     "BKKT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.88,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.84,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.91,
       "max_price": 11.88,
       "max_price_date": "2026-05-22",
       "on_current_list": false
     },
+    "BKT": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 9.63,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.63,
+      "max_price": 9.63,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "BME": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 39.61,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 44.67,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 44.28,
       "max_price": 46.87,
       "max_price_date": "2026-11-01",
       "on_current_list": false
@@ -444,8 +462,8 @@
     "BNC": {
       "first_seen_date": "2026-09-13",
       "first_seen_price": 4.8,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.46,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.56,
       "max_price": 6.11,
       "max_price_date": "2026-09-27",
       "on_current_list": true
@@ -453,8 +471,8 @@
     "BOE": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.85,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.56,
       "max_price": 12.47,
       "max_price_date": "2026-08-30",
       "on_current_list": false
@@ -462,8 +480,8 @@
     "BON": {
       "first_seen_date": "2026-09-27",
       "first_seen_price": 1.2021,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.16,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.1199,
       "max_price": 1.2021,
       "max_price_date": "2026-09-27",
       "on_current_list": false
@@ -471,8 +489,8 @@
     "BOOM": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.9,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.99,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.33,
       "max_price": 9.35,
       "max_price_date": "2026-11-01",
       "on_current_list": true
@@ -480,7 +498,7 @@
     "BOW": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 28.3,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 34.05,
       "max_price": 34.25,
       "max_price_date": "2026-11-22",
@@ -489,8 +507,8 @@
     "BRAG": {
       "first_seen_date": "2026-07-12",
       "first_seen_price": 2.01,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.4602,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.4215,
       "max_price": 2.01,
       "max_price_date": "2026-07-12",
       "on_current_list": false
@@ -498,16 +516,16 @@
     "BRW": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.75,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.6,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.54,
       "max_price": 6.84,
       "max_price_date": "2026-05-31",
-      "on_current_list": false
+      "on_current_list": true
     },
     "BSIN": {
       "first_seen_date": "2026-06-14",
       "first_seen_price": 1.03,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 1.11,
       "max_price": 1.57,
       "max_price_date": "2026-09-13",
@@ -516,17 +534,26 @@
     "BSL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.964,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 12.89,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 12.91,
       "max_price": 13.1,
       "max_price_date": "2026-07-12",
       "on_current_list": false
     },
+    "BTO": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 32.95,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 32.95,
+      "max_price": 32.95,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "BTZ": {
       "first_seen_date": "2026-09-06",
       "first_seen_price": 9.95,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.23,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.31,
       "max_price": 9.95,
       "max_price_date": "2026-09-06",
       "on_current_list": false
@@ -534,8 +561,8 @@
     "BVC": {
       "first_seen_date": "2026-11-15",
       "first_seen_price": 14.56,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.9,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.31,
       "max_price": 14.56,
       "max_price_date": "2026-11-15",
       "on_current_list": false
@@ -543,8 +570,8 @@
     "BWEN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.89,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.99,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.28,
       "max_price": 5.38,
       "max_price_date": "2026-08-16",
       "on_current_list": false
@@ -552,17 +579,17 @@
     "CAAS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.63,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 4.32,
       "max_price": 5.4,
       "max_price_date": "2026-09-06",
-      "on_current_list": false
+      "on_current_list": true
     },
     "CADL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.99,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.43,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.66,
       "max_price": 13.13,
       "max_price_date": "2026-08-23",
       "on_current_list": false
@@ -570,8 +597,8 @@
     "CANG": {
       "first_seen_date": "2026-06-14",
       "first_seen_price": 0.284,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.1,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.42,
       "max_price": 3.51,
       "max_price_date": "2026-10-11",
       "on_current_list": false
@@ -579,8 +606,8 @@
     "CASS": {
       "first_seen_date": "2026-07-26",
       "first_seen_price": 54.25,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 48.59,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 46.815,
       "max_price": 58.41,
       "max_price_date": "2026-08-16",
       "on_current_list": false
@@ -588,8 +615,8 @@
     "CBAT": {
       "first_seen_date": "2026-10-11",
       "first_seen_price": 1.05,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.9464,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.8349,
       "max_price": 1.11,
       "max_price_date": "2026-11-01",
       "on_current_list": false
@@ -597,8 +624,8 @@
     "CCLD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.28,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.11,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.3,
       "max_price": 2.63,
       "max_price_date": "2026-08-09",
       "on_current_list": false
@@ -606,7 +633,7 @@
     "CDRO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.325,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 7.8,
       "max_price": 10.2,
       "max_price_date": "2026-06-21",
@@ -615,8 +642,8 @@
     "CERT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.24,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.16,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.0,
       "max_price": 12.05,
       "max_price_date": "2026-11-08",
       "on_current_list": false
@@ -624,8 +651,8 @@
     "CEV": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.18,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.24,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.29,
       "max_price": 10.74,
       "max_price_date": "2026-11-08",
       "on_current_list": false
@@ -633,17 +660,26 @@
     "CGNT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.1,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.77,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.39,
       "max_price": 11.57,
       "max_price_date": "2026-05-31",
-      "on_current_list": false
+      "on_current_list": true
+    },
+    "CGO": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 11.09,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.09,
+      "max_price": 11.09,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "CHCI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 14.86,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 14.94,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 14.81,
       "max_price": 21.15,
       "max_price_date": "2026-09-06",
       "on_current_list": true
@@ -651,17 +687,17 @@
     "CHI": {
       "first_seen_date": "2026-09-13",
       "first_seen_price": 12.36,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.59,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.83,
       "max_price": 12.36,
       "max_price_date": "2026-09-13",
-      "on_current_list": false
+      "on_current_list": true
     },
     "CHW": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.65,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.86,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.92,
       "max_price": 9.12,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -669,26 +705,26 @@
     "CHY": {
       "first_seen_date": "2026-09-27",
       "first_seen_price": 11.94,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.09,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.46,
       "max_price": 12.22,
       "max_price_date": "2026-10-11",
-      "on_current_list": false
+      "on_current_list": true
     },
     "CII": {
       "first_seen_date": "2026-06-07",
       "first_seen_price": 24.35,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 19.81,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 19.85,
       "max_price": 25.77,
       "max_price_date": "2026-07-12",
-      "on_current_list": false
+      "on_current_list": true
     },
     "CIK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.525,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.25,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.27,
       "max_price": 2.55,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -696,17 +732,17 @@
     "CINT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.33,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.85,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.92,
       "max_price": 4.04,
       "max_price_date": "2026-06-14",
-      "on_current_list": false
+      "on_current_list": true
     },
     "CLAR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.35,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.4,
       "max_price": 5.06,
       "max_price_date": "2026-11-15",
       "on_current_list": true
@@ -714,26 +750,26 @@
     "CMCL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 22.8,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 18.59,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 18.23,
       "max_price": 26.33,
       "max_price_date": "2026-09-06",
-      "on_current_list": false
+      "on_current_list": true
     },
     "CMDB": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 17.8,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.65,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 18.08,
       "max_price": 24.51,
       "max_price_date": "2026-09-13",
-      "on_current_list": false
+      "on_current_list": true
     },
     "CMT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 23.53,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 19.55,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 20.68,
       "max_price": 26.47,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -741,8 +777,8 @@
     "CPHC": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 15.725,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 15.8,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.23,
       "max_price": 15.99,
       "max_price_date": "2026-08-23",
       "on_current_list": true
@@ -750,8 +786,8 @@
     "CPIX": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 5.87,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.14,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.36,
       "max_price": 8.49,
       "max_price_date": "2026-10-25",
       "on_current_list": true
@@ -759,8 +795,8 @@
     "CRMD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.98,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.31,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.56,
       "max_price": 8.74,
       "max_price_date": "2026-06-14",
       "on_current_list": false
@@ -768,17 +804,17 @@
     "CRNT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.66,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.1,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.31,
       "max_price": 2.99,
       "max_price_date": "2026-06-14",
-      "on_current_list": false
+      "on_current_list": true
     },
     "CRSR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.7,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.1,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.74,
       "max_price": 14.35,
       "max_price_date": "2026-08-09",
       "on_current_list": false
@@ -786,44 +822,53 @@
     "CRTO": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 18.38,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 24.59,
-      "max_price": 24.59,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 26.45,
+      "max_price": 26.45,
+      "max_price_date": "2026-12-20",
       "on_current_list": false
     },
     "CSHR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.27,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.92,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.3,
       "max_price": 5.98,
       "max_price_date": "2026-08-30",
-      "on_current_list": false
+      "on_current_list": true
     },
     "CTKB": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.01,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.33,
-      "max_price": 6.73,
-      "max_price_date": "2026-12-06",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.74,
+      "max_price": 6.74,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "CTW": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.3101,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.07,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.8951,
       "max_price": 2.77,
       "max_price_date": "2026-08-16",
-      "on_current_list": false
+      "on_current_list": true
+    },
+    "CULP": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 4.44,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.44,
+      "max_price": 4.44,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "CURI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.55,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.54,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.7,
       "max_price": 3.55,
       "max_price_date": "2026-08-16",
       "on_current_list": true
@@ -840,8 +885,8 @@
     "CXDO": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 6.67,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.72,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.99,
       "max_price": 6.67,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -849,8 +894,8 @@
     "DAKT": {
       "first_seen_date": "2026-06-28",
       "first_seen_price": 19.53,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 14.0,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 14.33,
       "max_price": 21.43,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -858,8 +903,8 @@
     "DGICA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 17.34,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.1,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 16.84,
       "max_price": 19.74,
       "max_price_date": "2026-08-02",
       "on_current_list": true
@@ -867,16 +912,16 @@
     "DGICB": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 18.95,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 34.47,
-      "max_price": 34.99,
-      "max_price_date": "2026-11-22",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 36.4,
+      "max_price": 36.4,
+      "max_price_date": "2026-12-20",
       "on_current_list": false
     },
     "DHF": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.43,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 2.22,
       "max_price": 2.46,
       "max_price_date": "2026-05-31",
@@ -885,8 +930,8 @@
     "DHX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.72,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.16,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.28,
       "max_price": 5.1,
       "max_price_date": "2026-10-11",
       "on_current_list": true
@@ -894,17 +939,17 @@
     "DHY": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 1.75,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 16.15,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 16.06,
       "max_price": 16.79,
       "max_price_date": "2026-11-08",
-      "on_current_list": false
+      "on_current_list": true
     },
     "DJCO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 473.28,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 493.94,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 482.02,
       "max_price": 661.9,
       "max_price_date": "2026-09-13",
       "on_current_list": false
@@ -912,35 +957,35 @@
     "DLNG": {
       "first_seen_date": "2026-11-22",
       "first_seen_price": 2.96,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.03,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.07,
       "max_price": 3.08,
       "max_price_date": "2026-11-29",
-      "on_current_list": false
+      "on_current_list": true
     },
     "DMB": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.79,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.7,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.45,
       "max_price": 11.01,
       "max_price_date": "2026-06-28",
-      "on_current_list": false
+      "on_current_list": true
     },
     "DSM": {
       "first_seen_date": "2026-08-02",
       "first_seen_price": 5.81,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.36,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.26,
       "max_price": 5.92,
       "max_price_date": "2026-08-09",
-      "on_current_list": false
+      "on_current_list": true
     },
     "DSP": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.19,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.14,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.29,
       "max_price": 13.81,
       "max_price_date": "2026-10-25",
       "on_current_list": true
@@ -948,35 +993,53 @@
     "DSU": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.83,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.26,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.3,
       "max_price": 9.84,
       "max_price_date": "2026-05-29",
-      "on_current_list": false
+      "on_current_list": true
     },
     "DUOT": {
       "first_seen_date": "2026-08-23",
       "first_seen_price": 10.32,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.66,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.89,
       "max_price": 10.32,
       "max_price_date": "2026-08-23",
       "on_current_list": false
     },
+    "EAD": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 5.83,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.83,
+      "max_price": 5.83,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
+    "ECC": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 2.48,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.48,
+      "max_price": 2.48,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "EFR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.5,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.24,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.2,
       "max_price": 10.73,
       "max_price_date": "2026-08-09",
-      "on_current_list": false
+      "on_current_list": true
     },
     "EFT": {
       "first_seen_date": "2026-09-06",
       "first_seen_price": 10.65,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.26,
       "max_price": 10.67,
       "max_price_date": "2026-11-08",
       "on_current_list": false
@@ -984,7 +1047,7 @@
     "EFTY": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 15.02,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 15.02,
       "max_price": 15.02,
       "max_price_date": "2026-05-22",
@@ -993,17 +1056,26 @@
     "EH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.78,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.71,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.6,
       "max_price": 10.26,
       "max_price_date": "2026-05-29",
       "on_current_list": false
     },
+    "EHI": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 5.02,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.02,
+      "max_price": 5.02,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "EHTH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 1.58,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.2794,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.27,
       "max_price": 1.81,
       "max_price_date": "2026-06-14",
       "on_current_list": false
@@ -1011,17 +1083,17 @@
     "EIC": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 10.1,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.49,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.54,
       "max_price": 10.1,
       "max_price_date": "2026-08-16",
-      "on_current_list": false
+      "on_current_list": true
     },
     "EIG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 43.9,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 41.37,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 40.33,
       "max_price": 52.08,
       "max_price_date": "2026-10-25",
       "on_current_list": true
@@ -1029,8 +1101,8 @@
     "EJH": {
       "first_seen_date": "2026-11-15",
       "first_seen_price": 1.135,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.02,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.2407,
       "max_price": 1.25,
       "max_price_date": "2026-12-06",
       "on_current_list": false
@@ -1038,8 +1110,8 @@
     "ELA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 23.85,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.83,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.09,
       "max_price": 27.79,
       "max_price_date": "2026-06-28",
       "on_current_list": true
@@ -1047,8 +1119,8 @@
     "ELE": {
       "first_seen_date": "2026-07-19",
       "first_seen_price": 14.44,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 13.87,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.29,
       "max_price": 22.25,
       "max_price_date": "2026-08-23",
       "on_current_list": false
@@ -1056,8 +1128,8 @@
     "ELMD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 38.22,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 21.39,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 22.83,
       "max_price": 45.65,
       "max_price_date": "2026-07-12",
       "on_current_list": true
@@ -1065,8 +1137,8 @@
     "ELTK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.375,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.22,
       "max_price": 9.415,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -1074,53 +1146,53 @@
     "EML": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 21.04,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 30.03,
-      "max_price": 33.02,
-      "max_price_date": "2026-12-06",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 34.45,
+      "max_price": 34.45,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "EMPD": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 2.89,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.15,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.74,
       "max_price": 3.29,
       "max_price_date": "2026-09-06",
-      "on_current_list": true
+      "on_current_list": false
     },
     "EPSN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.19,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.25,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.09,
       "max_price": 6.46,
       "max_price_date": "2026-11-01",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ERC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.99,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.01,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.09,
       "max_price": 9.3,
       "max_price_date": "2026-08-23",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ERH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.17,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.3,
       "max_price": 12.1691,
       "max_price_date": "2026-07-12",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ERII": {
       "first_seen_date": "2026-11-08",
       "first_seen_price": 7.15,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.15,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.95,
       "max_price": 7.35,
       "max_price_date": "2026-12-06",
       "on_current_list": true
@@ -1128,8 +1200,8 @@
     "ESCA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 18.7,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 20.27,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 19.67,
       "max_price": 22.6,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -1137,17 +1209,17 @@
     "ESEA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 65.21,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 61.85,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 60.61,
       "max_price": 78.94,
       "max_price_date": "2026-08-02",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ESOA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 17.47,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.16,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.11,
       "max_price": 18.94,
       "max_price_date": "2026-06-28",
       "on_current_list": false
@@ -1155,8 +1227,8 @@
     "ETD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 19.74,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 14.02,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 13.97,
       "max_price": 23.71,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -1164,26 +1236,26 @@
     "ETO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 30.12,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 28.36,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 28.12,
       "max_price": 32.1,
       "max_price_date": "2026-08-16",
-      "on_current_list": false
+      "on_current_list": true
     },
     "EVF": {
       "first_seen_date": "2026-09-06",
       "first_seen_price": 4.94,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.81,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.809,
       "max_price": 4.95,
       "max_price_date": "2026-09-13",
-      "on_current_list": false
+      "on_current_list": true
     },
     "EVG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.67,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.91,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.75,
       "max_price": 10.91,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -1191,8 +1263,8 @@
     "EVI": {
       "first_seen_date": "2026-09-13",
       "first_seen_price": 15.9,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.5,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 18.12,
       "max_price": 21.25,
       "max_price_date": "2026-11-01",
       "on_current_list": false
@@ -1200,8 +1272,8 @@
     "EVN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.57,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.95,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.81,
       "max_price": 11.18,
       "max_price_date": "2026-07-05",
       "on_current_list": false
@@ -1209,8 +1281,8 @@
     "FATN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.78,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.46,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.49,
       "max_price": 7.96,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -1218,8 +1290,8 @@
     "FBIO": {
       "first_seen_date": "2026-06-14",
       "first_seen_price": 2.77,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.81,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.83,
       "max_price": 3.36,
       "max_price_date": "2026-07-19",
       "on_current_list": true
@@ -1227,26 +1299,26 @@
     "FC": {
       "first_seen_date": "2026-11-15",
       "first_seen_price": 14.54,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.34,
       "max_price": 14.54,
       "max_price_date": "2026-11-15",
-      "on_current_list": false
+      "on_current_list": true
     },
     "FEIM": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 68.01,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 80.32,
-      "max_price": 88.43,
-      "max_price_date": "2026-09-27",
-      "on_current_list": true
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 102.79,
+      "max_price": 102.79,
+      "max_price_date": "2026-12-20",
+      "on_current_list": false
     },
     "FF": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 5.59,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.83,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.09,
       "max_price": 5.71,
       "max_price_date": "2026-10-25",
       "on_current_list": true
@@ -1254,8 +1326,8 @@
     "FIEE": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 6.11,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.78,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.5501,
       "max_price": 6.11,
       "max_price_date": "2026-05-24",
       "on_current_list": false
@@ -1263,17 +1335,17 @@
     "FINS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.65,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.33,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.14,
       "max_price": 12.92,
       "max_price_date": "2026-05-31",
-      "on_current_list": false
+      "on_current_list": true
     },
     "FLXS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 56.21,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 63.2,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 59.07,
       "max_price": 89.37,
       "max_price_date": "2026-09-27",
       "on_current_list": true
@@ -1287,11 +1359,20 @@
       "max_price_date": "2026-05-31",
       "on_current_list": false
     },
+    "FOR": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 19.32,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 19.32,
+      "max_price": 19.32,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "FPH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.9,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.03,
       "max_price": 5.46,
       "max_price_date": "2026-06-28",
       "on_current_list": true
@@ -1299,8 +1380,8 @@
     "FPI": {
       "first_seen_date": "2026-08-02",
       "first_seen_price": 9.35,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.15,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.68,
       "max_price": 11.24,
       "max_price_date": "2026-10-04",
       "on_current_list": false
@@ -1308,8 +1389,8 @@
     "FRA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.05,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.82,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.01,
       "max_price": 11.19,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -1317,8 +1398,8 @@
     "FRPH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 22.63,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.91,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 17.14,
       "max_price": 25.38,
       "max_price_date": "2026-06-28",
       "on_current_list": false
@@ -1326,8 +1407,8 @@
     "FSI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.59,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.83,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.65,
       "max_price": 6.82,
       "max_price_date": "2026-06-28",
       "on_current_list": true
@@ -1335,8 +1416,8 @@
     "FSSL": {
       "first_seen_date": "2026-11-08",
       "first_seen_price": 11.89,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.34,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.25,
       "max_price": 11.89,
       "max_price_date": "2026-11-08",
       "on_current_list": false
@@ -1344,17 +1425,17 @@
     "FSTR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 38.11,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 39.07,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 38.3,
       "max_price": 44.77,
       "max_price_date": "2026-06-28",
-      "on_current_list": true
+      "on_current_list": false
     },
     "FT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.05,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.2,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.29,
       "max_price": 8.1,
       "max_price_date": "2026-07-05",
       "on_current_list": false
@@ -1362,8 +1443,8 @@
     "FTF": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.86,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.22,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.26,
       "max_price": 5.88,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -1371,8 +1452,8 @@
     "FTK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 19.92,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 22.74,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 24.88,
       "max_price": 35.83,
       "max_price_date": "2026-08-16",
       "on_current_list": false
@@ -1380,8 +1461,8 @@
     "FUBO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.75,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.87,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.34,
       "max_price": 11.53,
       "max_price_date": "2026-09-13",
       "on_current_list": true
@@ -1389,16 +1470,16 @@
     "FVRR": {
       "first_seen_date": "2026-11-01",
       "first_seen_price": 8.39,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.32,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.91,
       "max_price": 8.39,
       "max_price_date": "2026-11-01",
-      "on_current_list": false
+      "on_current_list": true
     },
     "FWDI": {
       "first_seen_date": "2026-07-05",
       "first_seen_price": 4.81,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 2.65,
       "max_price": 8.42,
       "max_price_date": "2026-09-27",
@@ -1407,26 +1488,26 @@
     "GASS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.92,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.95,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.03,
       "max_price": 9.92,
       "max_price_date": "2026-05-22",
-      "on_current_list": false
+      "on_current_list": true
     },
     "GENC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 14.15,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 18.56,
-      "max_price": 19.02,
-      "max_price_date": "2026-08-23",
-      "on_current_list": true
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 19.26,
+      "max_price": 19.26,
+      "max_price_date": "2026-12-20",
+      "on_current_list": false
     },
     "GEVO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 1.77,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.48,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.7,
       "max_price": 1.9,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -1434,8 +1515,8 @@
     "GF": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.78,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.81,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.76,
       "max_price": 12.21,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -1443,8 +1524,8 @@
     "GGN": {
       "first_seen_date": "2026-09-20",
       "first_seen_price": 5.55,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.7,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.71,
       "max_price": 5.55,
       "max_price_date": "2026-09-20",
       "on_current_list": false
@@ -1452,17 +1533,17 @@
     "GILT": {
       "first_seen_date": "2026-11-15",
       "first_seen_price": 5.59,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.945,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.29,
       "max_price": 5.59,
       "max_price_date": "2026-11-15",
-      "on_current_list": false
+      "on_current_list": true
     },
     "GLAS": {
       "first_seen_date": "2026-07-19",
       "first_seen_price": 10.79,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.78,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.34,
       "max_price": 10.79,
       "max_price_date": "2026-07-19",
       "on_current_list": false
@@ -1470,8 +1551,8 @@
     "GLO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.87,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.09,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.05,
       "max_price": 6.14,
       "max_price_date": "2026-07-05",
       "on_current_list": false
@@ -1479,8 +1560,8 @@
     "GLOO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.61,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.04,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.14,
       "max_price": 5.61,
       "max_price_date": "2026-05-22",
       "on_current_list": false
@@ -1488,8 +1569,8 @@
     "GLQ": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.47,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.94,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.86,
       "max_price": 8.71,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -1497,44 +1578,44 @@
     "GLU": {
       "first_seen_date": "2026-09-13",
       "first_seen_price": 18.9501,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.11,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 17.65,
       "max_price": 18.9501,
       "max_price_date": "2026-09-13",
-      "on_current_list": false
+      "on_current_list": true
     },
     "GLV": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.22,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.59,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.41,
       "max_price": 6.56,
       "max_price_date": "2026-07-05",
-      "on_current_list": false
+      "on_current_list": true
     },
     "GNK": {
       "first_seen_date": "2026-11-22",
       "first_seen_price": 22.5,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 23.23,
-      "max_price": 23.23,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 24.1,
+      "max_price": 24.1,
+      "max_price_date": "2026-12-20",
       "on_current_list": false
     },
     "GROY": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 3.14,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.69,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.63,
       "max_price": 3.44,
       "max_price_date": "2026-08-23",
-      "on_current_list": false
+      "on_current_list": true
     },
     "GRRR": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 14.58,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.38,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.39,
       "max_price": 20.48,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -1542,8 +1623,8 @@
     "GSM": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.29,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.27,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.42,
       "max_price": 4.67,
       "max_price_date": "2026-09-06",
       "on_current_list": false
@@ -1551,17 +1632,17 @@
     "GUT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.24,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.01,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.35,
       "max_price": 6.85,
       "max_price_date": "2026-07-12",
-      "on_current_list": false
+      "on_current_list": true
     },
     "HBB": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 19.61,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 29.25,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 28.66,
       "max_price": 37.99,
       "max_price_date": "2026-10-04",
       "on_current_list": true
@@ -1569,8 +1650,8 @@
     "HCAT": {
       "first_seen_date": "2026-11-08",
       "first_seen_price": 1.46,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.31,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.28,
       "max_price": 1.46,
       "max_price_date": "2026-11-08",
       "on_current_list": false
@@ -1578,35 +1659,44 @@
     "HIPO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 26.2,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 34.81,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 34.19,
       "max_price": 38.44,
       "max_price_date": "2026-10-25",
+      "on_current_list": true
+    },
+    "HIX": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 3.25,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.25,
+      "max_price": 3.25,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "HLP": {
       "first_seen_date": "2026-07-05",
       "first_seen_price": 0.752,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.98,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.14,
       "max_price": 4.12,
       "max_price_date": "2026-11-15",
-      "on_current_list": false
+      "on_current_list": true
     },
     "HMH": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 19.65,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.22,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 12.52,
       "max_price": 20.45,
       "max_price_date": "2026-08-16",
-      "on_current_list": false
+      "on_current_list": true
     },
     "HNNA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.3,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.02,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.92,
       "max_price": 10.38,
       "max_price_date": "2026-09-20",
       "on_current_list": true
@@ -1614,8 +1704,8 @@
     "HNRG": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 16.16,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.0,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.63,
       "max_price": 16.6,
       "max_price_date": "2026-09-06",
       "on_current_list": false
@@ -1623,8 +1713,8 @@
     "HNST": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.41,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.58,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.77,
       "max_price": 5.95,
       "max_price_date": "2026-09-06",
       "on_current_list": false
@@ -1632,8 +1722,8 @@
     "HOFT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 13.44,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 12.58,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 12.61,
       "max_price": 17.1,
       "max_price_date": "2026-06-28",
       "on_current_list": false
@@ -1641,8 +1731,8 @@
     "HOUR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.02,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.19,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.27,
       "max_price": 2.19,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -1650,8 +1740,8 @@
     "HRTG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 22.88,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 30.09,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 30.49,
       "max_price": 36.82,
       "max_price_date": "2026-10-25",
       "on_current_list": true
@@ -1659,17 +1749,17 @@
     "HTD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 25.44,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 21.6,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 21.59,
       "max_price": 26.08,
       "max_price_date": "2026-07-26",
-      "on_current_list": false
+      "on_current_list": true
     },
     "HTLD": {
       "first_seen_date": "2026-08-02",
       "first_seen_price": 12.23,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.02,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.87,
       "max_price": 12.84,
       "max_price_date": "2026-08-23",
       "on_current_list": true
@@ -1677,35 +1767,44 @@
     "HTLM": {
       "first_seen_date": "2026-06-07",
       "first_seen_price": 2.14,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.06,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.0,
       "max_price": 2.14,
       "max_price_date": "2026-06-07",
       "on_current_list": false
     },
+    "HUCK": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 2.97,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.97,
+      "max_price": 2.97,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "IAF": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.54,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.2624,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.0,
       "max_price": 13.47,
       "max_price_date": "2026-08-30",
-      "on_current_list": false
+      "on_current_list": true
     },
     "IBEX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 32.02,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 62.11,
-      "max_price": 62.11,
-      "max_price_date": "2026-12-14",
-      "on_current_list": false
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 62.54,
+      "max_price": 62.54,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "IBTA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 32.22,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 54.09,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 56.68,
       "max_price": 58.11,
       "max_price_date": "2026-11-08",
       "on_current_list": false
@@ -1713,8 +1812,8 @@
     "ICCC": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 10.05,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 13.73,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 13.14,
       "max_price": 13.73,
       "max_price_date": "2026-12-14",
       "on_current_list": true
@@ -1722,26 +1821,35 @@
     "ICHR": {
       "first_seen_date": "2026-12-14",
       "first_seen_price": 25.85,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 25.85,
-      "max_price": 25.85,
-      "max_price_date": "2026-12-14",
-      "on_current_list": true
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 31.88,
+      "max_price": 31.88,
+      "max_price_date": "2026-12-20",
+      "on_current_list": false
     },
     "IGA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.8262,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.79,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.7,
       "max_price": 10.67,
       "max_price_date": "2026-09-20",
       "on_current_list": false
     },
+    "IGR": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 10.84,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.84,
+      "max_price": 10.84,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "IIIV": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 20.02,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 19.69,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 19.88,
       "max_price": 21.69,
       "max_price_date": "2026-07-05",
       "on_current_list": true
@@ -1749,26 +1857,26 @@
     "IMMR": {
       "first_seen_date": "2026-07-26",
       "first_seen_price": 6.52,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.88,
-      "max_price": 7.71,
-      "max_price_date": "2026-09-06",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.43,
+      "max_price": 9.43,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "IMPP": {
       "first_seen_date": "2026-05-31",
       "first_seen_price": 5.11,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.19,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.95,
       "max_price": 5.79,
       "max_price_date": "2026-09-13",
-      "on_current_list": false
+      "on_current_list": true
     },
     "INFU": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 9.66,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 14.69,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.2,
       "max_price": 15.2,
       "max_price_date": "2026-12-06",
       "on_current_list": true
@@ -1776,8 +1884,8 @@
     "INNV": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.2,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.16,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.69,
       "max_price": 11.56,
       "max_price_date": "2026-07-26",
       "on_current_list": false
@@ -1785,8 +1893,8 @@
     "INR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 14.51,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.98,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.84,
       "max_price": 15.38,
       "max_price_date": "2026-08-30",
       "on_current_list": false
@@ -1794,8 +1902,8 @@
     "INTT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 18.74,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.37,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 12.56,
       "max_price": 18.8,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -1803,8 +1911,8 @@
     "JAKK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 22.18,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 33.65,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 32.83,
       "max_price": 35.93,
       "max_price_date": "2026-11-15",
       "on_current_list": true
@@ -1812,8 +1920,8 @@
     "JBSS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 76.71,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 58.33,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 57.66,
       "max_price": 87.17,
       "max_price_date": "2026-07-12",
       "on_current_list": true
@@ -1821,26 +1929,26 @@
     "JLHL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 19.5,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.75,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 14.37,
       "max_price": 44.8,
       "max_price_date": "2026-06-07",
-      "on_current_list": false
+      "on_current_list": true
     },
     "JMM": {
       "first_seen_date": "2026-09-06",
       "first_seen_price": 5.787,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.51,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.4986,
       "max_price": 5.787,
       "max_price_date": "2026-09-06",
-      "on_current_list": false
+      "on_current_list": true
     },
     "JOUT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 43.56,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 30.375,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 24.98,
       "max_price": 48.22,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -1848,8 +1956,8 @@
     "JRS": {
       "first_seen_date": "2026-09-06",
       "first_seen_price": 8.17,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.48,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.34,
       "max_price": 8.17,
       "max_price_date": "2026-09-06",
       "on_current_list": false
@@ -1857,8 +1965,8 @@
     "JRSH": {
       "first_seen_date": "2026-06-21",
       "first_seen_price": 4.47,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.32,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.13,
       "max_price": 7.42,
       "max_price_date": "2026-12-06",
       "on_current_list": true
@@ -1866,8 +1974,8 @@
     "JYNT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.95,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.32,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.37,
       "max_price": 9.58,
       "max_price_date": "2026-06-14",
       "on_current_list": true
@@ -1875,8 +1983,8 @@
     "KE": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 24.6,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.58,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 19.34,
       "max_price": 28.79,
       "max_price_date": "2026-10-04",
       "on_current_list": true
@@ -1884,8 +1992,8 @@
     "KELYA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.66,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.55,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.95,
       "max_price": 17.28,
       "max_price_date": "2026-08-30",
       "on_current_list": true
@@ -1893,26 +2001,35 @@
     "KGEI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.87,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.19,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.28,
       "max_price": 7.28,
       "max_price_date": "2026-10-25",
-      "on_current_list": false
+      "on_current_list": true
+    },
+    "KMRK": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 1.36,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.36,
+      "max_price": 1.36,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "KODK": {
       "first_seen_date": "2026-10-25",
       "first_seen_price": 9.36,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.23,
-      "max_price": 9.36,
-      "max_price_date": "2026-10-25",
-      "on_current_list": true
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.2,
+      "max_price": 10.2,
+      "max_price_date": "2026-12-20",
+      "on_current_list": false
     },
     "KRMD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.1,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.19,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.64,
       "max_price": 4.49,
       "max_price_date": "2026-07-05",
       "on_current_list": true
@@ -1920,8 +2037,8 @@
     "KRT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 26.55,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 37.42,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 36.04,
       "max_price": 54.58,
       "max_price_date": "2026-10-11",
       "on_current_list": true
@@ -1929,17 +2046,17 @@
     "KXIN": {
       "first_seen_date": "2026-09-20",
       "first_seen_price": 1.45,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.14,
-      "max_price": 3.44,
-      "max_price_date": "2026-12-06",
-      "on_current_list": false
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.96,
+      "max_price": 4.96,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "LAKE": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.43,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.68,
       "max_price": 12.36,
       "max_price_date": "2026-07-05",
       "on_current_list": true
@@ -1947,8 +2064,8 @@
     "LE": {
       "first_seen_date": "2026-06-21",
       "first_seen_price": 12.44,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.37,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.16,
       "max_price": 13.12,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -1956,17 +2073,26 @@
     "LEGH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 22.99,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 28.91,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 26.63,
       "max_price": 30.01,
       "max_price_date": "2026-12-06",
+      "on_current_list": true
+    },
+    "LEO": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 5.56,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.56,
+      "max_price": 5.56,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "LFMD": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 4.19,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.35,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.8,
       "max_price": 4.89,
       "max_price_date": "2026-06-07",
       "on_current_list": false
@@ -1974,8 +2100,8 @@
     "LFVN": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 5.61,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.58,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.61,
       "max_price": 9.97,
       "max_price_date": "2026-06-07",
       "on_current_list": false
@@ -1983,8 +2109,8 @@
     "LGCL": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 1.83,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.9148,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.92,
       "max_price": 3.15,
       "max_price_date": "2026-09-13",
       "on_current_list": false
@@ -1992,8 +2118,8 @@
     "LGCY": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 11.04,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.7,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.33,
       "max_price": 12.14,
       "max_price_date": "2026-07-19",
       "on_current_list": true
@@ -2001,17 +2127,17 @@
     "LGI": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 18.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 15.71,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.67,
       "max_price": 18.74,
       "max_price_date": "2026-07-12",
-      "on_current_list": false
+      "on_current_list": true
     },
     "LIEN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.89,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.5,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.29,
       "max_price": 10.24,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -2019,8 +2145,8 @@
     "LMB": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 71.36,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 55.97,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 57.94,
       "max_price": 81.26,
       "max_price_date": "2026-06-28",
       "on_current_list": false
@@ -2028,8 +2154,8 @@
     "LNN": {
       "first_seen_date": "2026-11-22",
       "first_seen_price": 94.64,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 94.35,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 90.71,
       "max_price": 94.64,
       "max_price_date": "2026-11-22",
       "on_current_list": true
@@ -2037,8 +2163,8 @@
     "LNSR": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 8.2,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.38,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.4,
       "max_price": 8.68,
       "max_price_date": "2026-08-23",
       "on_current_list": true
@@ -2046,8 +2172,8 @@
     "LNZA": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 6.34,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.48,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.64,
       "max_price": 6.34,
       "max_price_date": "2026-08-16",
       "on_current_list": false
@@ -2055,8 +2181,8 @@
     "LOAN": {
       "first_seen_date": "2026-06-28",
       "first_seen_price": 4.45,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.47,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.51,
       "max_price": 4.66,
       "max_price_date": "2026-07-05",
       "on_current_list": false
@@ -2064,8 +2190,8 @@
     "LODE": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.82,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.15,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.07,
       "max_price": 4.77,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -2073,8 +2199,8 @@
     "LPTH": {
       "first_seen_date": "2026-06-07",
       "first_seen_price": 14.93,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.05,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.27,
       "max_price": 15.17,
       "max_price_date": "2026-08-16",
       "on_current_list": true
@@ -2082,17 +2208,17 @@
     "LSE": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.7274,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.65,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.3801,
       "max_price": 5.6,
       "max_price_date": "2026-08-23",
-      "on_current_list": false
+      "on_current_list": true
     },
     "LTRX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.08,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.8,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.18,
       "max_price": 8.45,
       "max_price_date": "2026-05-29",
       "on_current_list": true
@@ -2100,16 +2226,16 @@
     "LWAY": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 25.17,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 19.79,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 20.01,
       "max_price": 31.95,
       "max_price_date": "2026-07-19",
-      "on_current_list": true
+      "on_current_list": false
     },
     "LXFR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 16.23,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 17.35,
       "max_price": 19.08,
       "max_price_date": "2026-06-21",
@@ -2118,8 +2244,8 @@
     "LZ": {
       "first_seen_date": "2026-06-07",
       "first_seen_price": 5.74,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.28,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.12,
       "max_price": 7.87,
       "max_price_date": "2026-08-02",
       "on_current_list": true
@@ -2127,7 +2253,7 @@
     "MAGH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.76,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 6.76,
       "max_price": 6.76,
       "max_price_date": "2026-05-22",
@@ -2136,25 +2262,25 @@
     "MAKO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.11,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.42,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.51,
       "max_price": 10.54,
       "max_price_date": "2026-08-23",
-      "on_current_list": false
+      "on_current_list": true
     },
     "MAMA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 14.81,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.56,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.03,
       "max_price": 19.94,
       "max_price_date": "2026-06-28",
-      "on_current_list": false
+      "on_current_list": true
     },
     "MAMK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 13.16,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 13.16,
       "max_price": 13.16,
       "max_price_date": "2026-05-22",
@@ -2163,8 +2289,8 @@
     "MBUU": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 27.57,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 19.42,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 19.08,
       "max_price": 29.5,
       "max_price_date": "2026-08-23",
       "on_current_list": true
@@ -2172,8 +2298,8 @@
     "MCHX": {
       "first_seen_date": "2026-11-15",
       "first_seen_price": 1.41,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.96,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.15,
       "max_price": 1.41,
       "max_price_date": "2026-11-15",
       "on_current_list": false
@@ -2181,11 +2307,11 @@
     "MCI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 17.37,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 15.8,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.4,
       "max_price": 19.74,
       "max_price_date": "2026-08-30",
-      "on_current_list": false
+      "on_current_list": true
     },
     "MCR": {
       "first_seen_date": "2026-05-22",
@@ -2199,7 +2325,7 @@
     "MCTA": {
       "first_seen_date": "2026-08-02",
       "first_seen_price": 29.355,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 29.355,
       "max_price": 29.355,
       "max_price_date": "2026-08-02",
@@ -2208,8 +2334,8 @@
     "MDXG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.62,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.86,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.92,
       "max_price": 4.77,
       "max_price_date": "2026-09-20",
       "on_current_list": false
@@ -2217,25 +2343,25 @@
     "MFI": {
       "first_seen_date": "2026-07-05",
       "first_seen_price": 9.11,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.8506,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.64,
       "max_price": 9.65,
       "max_price_date": "2026-08-23",
-      "on_current_list": false
+      "on_current_list": true
     },
     "MFM": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.33,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.9,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.84,
       "max_price": 5.58,
       "max_price_date": "2026-07-19",
-      "on_current_list": false
+      "on_current_list": true
     },
     "MGPI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 18.05,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 17.12,
       "max_price": 18.46,
       "max_price_date": "2026-05-29",
@@ -2244,8 +2370,8 @@
     "MITK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 16.03,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 16.75,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 18.16,
       "max_price": 19.43,
       "max_price_date": "2026-08-16",
       "on_current_list": true
@@ -2253,8 +2379,8 @@
     "MLR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 46.56,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 44.06,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 42.28,
       "max_price": 57.2,
       "max_price_date": "2026-08-23",
       "on_current_list": false
@@ -2262,8 +2388,8 @@
     "MMI": {
       "first_seen_date": "2026-11-15",
       "first_seen_price": 24.66,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 21.9,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 21.11,
       "max_price": 24.66,
       "max_price_date": "2026-11-15",
       "on_current_list": true
@@ -2271,17 +2397,26 @@
     "MMT": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 4.49,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 15.94,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.96,
       "max_price": 16.21,
       "max_price_date": "2026-11-22",
-      "on_current_list": false
+      "on_current_list": true
+    },
+    "MMU": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 8.72,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.72,
+      "max_price": 8.72,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "MOV": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 28.45,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 27.58,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 27.02,
       "max_price": 39.58,
       "max_price_date": "2026-06-28",
       "on_current_list": true
@@ -2289,8 +2424,8 @@
     "MPTI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 83.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 66.7,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 67.82,
       "max_price": 98.61,
       "max_price_date": "2026-06-14",
       "on_current_list": true
@@ -2298,44 +2433,53 @@
     "MPV": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 16.94,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 14.15,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 13.97,
       "max_price": 17.48,
       "max_price_date": "2026-05-29",
-      "on_current_list": false
+      "on_current_list": true
     },
     "MRTN": {
       "first_seen_date": "2026-10-25",
       "first_seen_price": 11.78,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.62,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.53,
       "max_price": 12.22,
       "max_price_date": "2026-12-06",
+      "on_current_list": true
+    },
+    "MSD": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 6.33,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.33,
+      "max_price": 6.33,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "MTA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.79,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.8,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.73,
       "max_price": 11.14,
       "max_price_date": "2026-08-23",
-      "on_current_list": false
+      "on_current_list": true
     },
     "MTC": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 2.88,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.87,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.75,
       "max_price": 6.89,
       "max_price_date": "2026-09-20",
-      "on_current_list": false
+      "on_current_list": true
     },
     "MTRX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.73,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.53,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.95,
       "max_price": 13.98,
       "max_price_date": "2026-06-21",
       "on_current_list": true
@@ -2343,17 +2487,17 @@
     "MUX": {
       "first_seen_date": "2026-07-19",
       "first_seen_price": 16.37,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.79,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.96,
       "max_price": 20.78,
       "max_price_date": "2026-08-23",
-      "on_current_list": false
+      "on_current_list": true
     },
     "MVST": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 0.8385,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.2518,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.25,
       "max_price": 0.8385,
       "max_price_date": "2026-08-16",
       "on_current_list": false
@@ -2361,8 +2505,8 @@
     "MYGN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.82,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.275,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.96,
       "max_price": 6.18,
       "max_price_date": "2026-07-19",
       "on_current_list": false
@@ -2370,8 +2514,8 @@
     "NATR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 21.85,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.28,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.08,
       "max_price": 21.85,
       "max_price_date": "2026-05-22",
       "on_current_list": true
@@ -2379,8 +2523,8 @@
     "NAZ": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.7893,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.18,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.54,
       "max_price": 13.33,
       "max_price_date": "2026-06-07",
       "on_current_list": false
@@ -2388,8 +2532,8 @@
     "NC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 48.99,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 29.53,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 30.75,
       "max_price": 53.33,
       "max_price_date": "2026-06-14",
       "on_current_list": true
@@ -2397,8 +2541,8 @@
     "NCMI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.99,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.39,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.61,
       "max_price": 4.03,
       "max_price_date": "2026-08-09",
       "on_current_list": false
@@ -2406,26 +2550,35 @@
     "NCSM": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 44.23,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 53.35,
       "max_price": 53.35,
       "max_price_date": "2026-09-13",
       "on_current_list": false
     },
+    "NCZ": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 12.82,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 12.82,
+      "max_price": 12.82,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "NEGG": {
       "first_seen_date": "2026-05-31",
       "first_seen_price": 18.57,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.61,
       "max_price": 18.7,
       "max_price_date": "2026-08-16",
-      "on_current_list": false
+      "on_current_list": true
     },
     "NEOV": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.07,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.78,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.45,
       "max_price": 3.68,
       "max_price_date": "2026-09-13",
       "on_current_list": false
@@ -2433,8 +2586,8 @@
     "NEPH": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 4.625,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.74,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.09,
       "max_price": 4.625,
       "max_price_date": "2026-08-16",
       "on_current_list": false
@@ -2442,26 +2595,26 @@
     "NEXN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.28,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.75,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.1,
       "max_price": 10.9,
       "max_price_date": "2026-08-09",
-      "on_current_list": false
+      "on_current_list": true
     },
     "NFE": {
       "first_seen_date": "2026-11-22",
       "first_seen_price": 3.7,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.54,
-      "max_price": 4.8,
-      "max_price_date": "2026-12-06",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.95,
+      "max_price": 4.95,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "NHS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.28,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.19,
       "max_price": 6.4,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -2469,8 +2622,8 @@
     "NL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.05,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.6,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.53,
       "max_price": 7.6,
       "max_price_date": "2026-12-14",
       "on_current_list": false
@@ -2478,8 +2631,8 @@
     "NMAX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.56,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.53,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.83,
       "max_price": 11.39,
       "max_price_date": "2026-09-13",
       "on_current_list": false
@@ -2487,8 +2640,8 @@
     "NODK": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 15.3,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 14.32,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 14.28,
       "max_price": 15.33,
       "max_price_date": "2026-11-08",
       "on_current_list": false
@@ -2496,8 +2649,8 @@
     "NPKI": {
       "first_seen_date": "2026-09-27",
       "first_seen_price": 11.72,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.22,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.74,
       "max_price": 11.79,
       "max_price_date": "2026-10-04",
       "on_current_list": true
@@ -2505,17 +2658,26 @@
     "NRDS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.35,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.7,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.89,
       "max_price": 10.93,
       "max_price_date": "2026-10-25",
       "on_current_list": false
     },
+    "NRO": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 2.54,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.54,
+      "max_price": 2.54,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
+    },
     "NSLR": {
       "first_seen_date": "2026-07-05",
       "first_seen_price": 11.79,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.75,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.12,
       "max_price": 11.79,
       "max_price_date": "2026-07-05",
       "on_current_list": true
@@ -2523,8 +2685,8 @@
     "NTGR": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 25.79,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 20.41,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 21.98,
       "max_price": 25.99,
       "max_price_date": "2026-05-31",
       "on_current_list": true
@@ -2532,8 +2694,8 @@
     "NTIC": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 8.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.15,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.73,
       "max_price": 8.63,
       "max_price_date": "2026-07-05",
       "on_current_list": true
@@ -2541,8 +2703,8 @@
     "NTWK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.23,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.0,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.01,
       "max_price": 7.86,
       "max_price_date": "2026-10-25",
       "on_current_list": false
@@ -2550,8 +2712,8 @@
     "NUS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.93,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.28,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.18,
       "max_price": 6.0,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -2559,8 +2721,8 @@
     "NWPX": {
       "first_seen_date": "2026-09-20",
       "first_seen_price": 101.33,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 85.84,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 87.18,
       "max_price": 105.99,
       "max_price_date": "2026-10-04",
       "on_current_list": true
@@ -2568,26 +2730,26 @@
     "OBE": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.11,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.97,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.51,
       "max_price": 12.97,
       "max_price_date": "2026-09-13",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ODC": {
       "first_seen_date": "2026-11-22",
       "first_seen_price": 68.27,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 71.45,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 65.79,
       "max_price": 71.45,
       "max_price_date": "2026-12-14",
-      "on_current_list": false
+      "on_current_list": true
     },
     "OFLX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 29.61,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 23.32,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 20.75,
       "max_price": 31.71,
       "max_price_date": "2026-06-28",
       "on_current_list": true
@@ -2595,8 +2757,8 @@
     "OGG": {
       "first_seen_date": "2026-10-11",
       "first_seen_price": 2.83,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.02,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.9,
       "max_price": 2.83,
       "max_price_date": "2026-10-11",
       "on_current_list": false
@@ -2604,17 +2766,17 @@
     "OIA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.01,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.05,
       "max_price": 6.24,
       "max_price_date": "2026-07-05",
-      "on_current_list": false
+      "on_current_list": true
     },
     "OIS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.85,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.49,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.91,
       "max_price": 9.6,
       "max_price_date": "2026-11-01",
       "on_current_list": true
@@ -2622,8 +2784,8 @@
     "OPRX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.94,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.17,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.33,
       "max_price": 9.15,
       "max_price_date": "2026-10-25",
       "on_current_list": false
@@ -2631,26 +2793,26 @@
     "OPTX": {
       "first_seen_date": "2026-12-14",
       "first_seen_price": 7.05,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.05,
-      "max_price": 7.05,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.81,
+      "max_price": 7.81,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "OPXS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.855,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.405,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.57,
       "max_price": 13.41,
       "max_price_date": "2026-07-05",
-      "on_current_list": true
+      "on_current_list": false
     },
     "ORMP": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.99,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.9,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.58,
       "max_price": 5.03,
       "max_price_date": "2026-08-30",
       "on_current_list": true
@@ -2658,8 +2820,8 @@
     "OSG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.61,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.06,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.56,
       "max_price": 6.67,
       "max_price_date": "2026-06-28",
       "on_current_list": true
@@ -2667,8 +2829,8 @@
     "OWLT": {
       "first_seen_date": "2026-08-23",
       "first_seen_price": 5.2,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.86,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.85,
       "max_price": 5.2,
       "max_price_date": "2026-08-23",
       "on_current_list": true
@@ -2676,8 +2838,8 @@
     "OXLC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.63,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.56,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.05,
       "max_price": 9.98,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -2685,8 +2847,8 @@
     "PAL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.07,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.09,
       "max_price": 8.35,
       "max_price_date": "2026-06-14",
       "on_current_list": false
@@ -2694,8 +2856,8 @@
     "PAYS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.72,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 13.57,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 14.94,
       "max_price": 15.37,
       "max_price_date": "2026-10-11",
       "on_current_list": true
@@ -2703,8 +2865,8 @@
     "PBYI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.08,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.35,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.54,
       "max_price": 11.02,
       "max_price_date": "2026-10-25",
       "on_current_list": false
@@ -2712,17 +2874,17 @@
     "PCN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.7,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.9,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.98,
       "max_price": 11.87,
       "max_price_date": "2026-07-05",
-      "on_current_list": false
+      "on_current_list": true
     },
     "PCYO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.04,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.15,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.92,
       "max_price": 11.43,
       "max_price_date": "2026-08-30",
       "on_current_list": true
@@ -2730,8 +2892,8 @@
     "PDEX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 63.52,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 66.78,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 73.16,
       "max_price": 73.41,
       "max_price_date": "2026-09-06",
       "on_current_list": true
@@ -2739,8 +2901,8 @@
     "PDS": {
       "first_seen_date": "2026-07-05",
       "first_seen_price": 75.69,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 87.36,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 94.1,
       "max_price": 94.29,
       "max_price_date": "2026-10-25",
       "on_current_list": false
@@ -2748,8 +2910,8 @@
     "PED": {
       "first_seen_date": "2026-08-30",
       "first_seen_price": 13.28,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 12.44,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.75,
       "max_price": 16.64,
       "max_price_date": "2026-11-01",
       "on_current_list": true
@@ -2757,7 +2919,7 @@
     "PERF": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 1.72,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 1.99,
       "max_price": 1.99,
       "max_price_date": "2026-10-25",
@@ -2766,8 +2928,8 @@
     "PESI": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 8.95,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.41,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.93,
       "max_price": 18.77,
       "max_price_date": "2026-09-13",
       "on_current_list": false
@@ -2775,8 +2937,8 @@
     "PFL": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 7.71,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.51,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.47,
       "max_price": 7.87,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -2784,8 +2946,8 @@
     "PFN": {
       "first_seen_date": "2026-09-13",
       "first_seen_price": 6.64,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.91,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.95,
       "max_price": 6.64,
       "max_price_date": "2026-09-13",
       "on_current_list": false
@@ -2793,35 +2955,35 @@
     "PGP": {
       "first_seen_date": "2026-09-13",
       "first_seen_price": 8.51,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.46,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.6,
       "max_price": 8.51,
       "max_price_date": "2026-09-13",
-      "on_current_list": false
+      "on_current_list": true
     },
     "PHAR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.6,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.625,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.17,
       "max_price": 13.86,
       "max_price_date": "2026-07-12",
-      "on_current_list": false
+      "on_current_list": true
     },
     "PHK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.525,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.82,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.86,
       "max_price": 4.72,
       "max_price_date": "2026-08-09",
-      "on_current_list": false
+      "on_current_list": true
     },
     "PHOE": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 17.01,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.3506,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 20.5,
       "max_price": 31.32,
       "max_price_date": "2026-07-19",
       "on_current_list": false
@@ -2829,8 +2991,8 @@
     "PHR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.92,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.09,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.23,
       "max_price": 12.7,
       "max_price_date": "2026-10-25",
       "on_current_list": false
@@ -2838,8 +3000,8 @@
     "PKE": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 34.6,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 25.25,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 25.08,
       "max_price": 38.2,
       "max_price_date": "2026-08-16",
       "on_current_list": true
@@ -2856,17 +3018,17 @@
     "PLX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.1,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.37,
-      "max_price": 3.37,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.67,
+      "max_price": 3.67,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "PNRG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 259.24,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 232.42,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 233.02,
       "max_price": 259.24,
       "max_price_date": "2026-05-22",
       "on_current_list": true
@@ -2874,8 +3036,8 @@
     "POCI": {
       "first_seen_date": "2026-10-11",
       "first_seen_price": 4.58,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.99,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.11,
       "max_price": 5.23,
       "max_price_date": "2026-11-15",
       "on_current_list": false
@@ -2883,8 +3045,8 @@
     "PPIH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 31.24,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 32.63,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 31.28,
       "max_price": 32.63,
       "max_price_date": "2026-12-14",
       "on_current_list": false
@@ -2892,8 +3054,8 @@
     "PRPO": {
       "first_seen_date": "2026-08-23",
       "first_seen_price": 30.45,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 21.0,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 24.01,
       "max_price": 30.45,
       "max_price_date": "2026-08-23",
       "on_current_list": false
@@ -2901,20 +3063,20 @@
     "PSEC": {
       "first_seen_date": "2026-10-11",
       "first_seen_price": 1.72,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.17,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.23,
       "max_price": 1.72,
       "max_price_date": "2026-10-11",
-      "on_current_list": true
+      "on_current_list": false
     },
     "PSIX": {
       "first_seen_date": "2026-11-08",
       "first_seen_price": 39.16,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 32.49,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 36.68,
       "max_price": 39.16,
       "max_price_date": "2026-11-08",
-      "on_current_list": true
+      "on_current_list": false
     },
     "PTNM": {
       "first_seen_date": "2026-05-22",
@@ -2928,17 +3090,26 @@
     "PUBM": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.36,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 22.76,
-      "max_price": 22.76,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 24.21,
+      "max_price": 24.21,
+      "max_price_date": "2026-12-20",
       "on_current_list": false
+    },
+    "PWP": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 7.9,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.9,
+      "max_price": 7.9,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "QH": {
       "first_seen_date": "2026-05-31",
       "first_seen_price": 7.73,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.4406,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.52,
       "max_price": 11.31,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -2946,8 +3117,8 @@
     "QNST": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.29,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 21.61,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 21.3,
       "max_price": 21.61,
       "max_price_date": "2026-12-14",
       "on_current_list": false
@@ -2955,8 +3126,8 @@
     "QTTB": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.8,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.37,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.33,
       "max_price": 15.97,
       "max_price_date": "2026-08-23",
       "on_current_list": false
@@ -2964,8 +3135,8 @@
     "QUIK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 20.11,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.57,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 13.69,
       "max_price": 21.9,
       "max_price_date": "2026-06-21",
       "on_current_list": true
@@ -2973,8 +3144,8 @@
     "RCKY": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 49.23,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 48.45,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 45.92,
       "max_price": 51.99,
       "max_price_date": "2026-11-15",
       "on_current_list": true
@@ -2982,17 +3153,17 @@
     "RCS": {
       "first_seen_date": "2026-09-13",
       "first_seen_price": 5.03,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.74,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.6,
       "max_price": 5.08,
       "max_price_date": "2026-11-01",
-      "on_current_list": false
+      "on_current_list": true
     },
     "REFI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.3,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.06,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.77,
       "max_price": 11.48,
       "max_price_date": "2026-05-29",
       "on_current_list": true
@@ -3000,8 +3171,8 @@
     "REI": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 1.3,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.942,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.9872,
       "max_price": 1.53,
       "max_price_date": "2026-09-13",
       "on_current_list": true
@@ -3009,8 +3180,8 @@
     "REPX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 38.6,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 35.25,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 35.6,
       "max_price": 54.18,
       "max_price_date": "2026-10-25",
       "on_current_list": false
@@ -3018,8 +3189,8 @@
     "RIGL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 29.01,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 40.81,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 38.11,
       "max_price": 51.31,
       "max_price_date": "2026-11-01",
       "on_current_list": false
@@ -3027,8 +3198,8 @@
     "RLGT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.34,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.48,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.41,
       "max_price": 10.11,
       "max_price_date": "2026-12-06",
       "on_current_list": true
@@ -3036,8 +3207,8 @@
     "RMR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 20.21,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 16.36,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 16.23,
       "max_price": 21.37,
       "max_price_date": "2026-06-14",
       "on_current_list": false
@@ -3045,8 +3216,8 @@
     "RNGR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 16.21,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.82,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.08,
       "max_price": 17.39,
       "max_price_date": "2026-08-16",
       "on_current_list": true
@@ -3054,8 +3225,8 @@
     "ROOT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 57.38,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 37.65,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 38.75,
       "max_price": 64.36,
       "max_price_date": "2026-07-12",
       "on_current_list": true
@@ -3063,8 +3234,8 @@
     "RR": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 1.8,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.56,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.6934,
       "max_price": 1.83,
       "max_price_date": "2026-08-30",
       "on_current_list": false
@@ -3072,17 +3243,17 @@
     "RSKD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.76,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.06,
-      "max_price": 10.06,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 10.8,
+      "max_price": 10.8,
+      "max_price_date": "2026-12-20",
       "on_current_list": false
     },
     "SAMG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.66,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.45,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.05,
       "max_price": 11.66,
       "max_price_date": "2026-05-22",
       "on_current_list": true
@@ -3090,44 +3261,44 @@
     "SANG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.6,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.68,
-      "max_price": 4.876,
-      "max_price_date": "2026-10-04",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.98,
+      "max_price": 4.98,
+      "max_price_date": "2026-12-20",
       "on_current_list": false
     },
     "SBC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.07,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.42,
-      "max_price": 6.42,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.46,
+      "max_price": 6.46,
+      "max_price_date": "2026-12-20",
       "on_current_list": false
     },
     "SBI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.75,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.91,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.84,
       "max_price": 7.85,
       "max_price_date": "2026-06-28",
-      "on_current_list": false
+      "on_current_list": true
     },
     "SCD": {
       "first_seen_date": "2026-08-02",
       "first_seen_price": 15.48,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 14.45,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 14.53,
       "max_price": 15.85,
       "max_price_date": "2026-08-16",
-      "on_current_list": false
+      "on_current_list": true
     },
     "SCHL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 40.71,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 35.23,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 33.02,
       "max_price": 46.96,
       "max_price_date": "2026-07-19",
       "on_current_list": false
@@ -3135,8 +3306,8 @@
     "SCOR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.41,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 3.095,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.84,
       "max_price": 8.02,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -3144,8 +3315,8 @@
     "SCSC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 44.09,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 41.47,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 44.65,
       "max_price": 61.73,
       "max_price_date": "2026-10-04",
       "on_current_list": true
@@ -3153,17 +3324,17 @@
     "SCZM": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.03,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.52,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.52,
       "max_price": 9.94,
       "max_price_date": "2026-09-06",
-      "on_current_list": false
+      "on_current_list": true
     },
     "SD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 15.3,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 11.02,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.0,
       "max_price": 15.3,
       "max_price_date": "2026-05-22",
       "on_current_list": true
@@ -3171,8 +3342,8 @@
     "SDHC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.69,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 7.44,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.05,
       "max_price": 15.44,
       "max_price_date": "2026-07-19",
       "on_current_list": false
@@ -3180,8 +3351,8 @@
     "SEG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 24.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 19.13,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 18.89,
       "max_price": 28.25,
       "max_price_date": "2026-08-09",
       "on_current_list": false
@@ -3189,8 +3360,8 @@
     "SELF": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.25,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.79,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.7,
       "max_price": 5.55,
       "max_price_date": "2026-08-23",
       "on_current_list": true
@@ -3198,8 +3369,8 @@
     "SENEA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 139.04,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 35.69,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 35.5,
       "max_price": 199.84,
       "max_price_date": "2026-08-30",
       "on_current_list": false
@@ -3207,8 +3378,8 @@
     "SENEB": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 142.49,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 36.14,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 34.9,
       "max_price": 195.39,
       "max_price_date": "2026-08-23",
       "on_current_list": false
@@ -3216,8 +3387,8 @@
     "SGC": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 14.08,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 14.16,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 13.79,
       "max_price": 14.16,
       "max_price_date": "2026-12-14",
       "on_current_list": true
@@ -3225,8 +3396,8 @@
     "SIF": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 19.75,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 19.07,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 21.67,
       "max_price": 28.09,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -3234,8 +3405,8 @@
     "SIGA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.68,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.8,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.86,
       "max_price": 4.76,
       "max_price_date": "2026-05-29",
       "on_current_list": true
@@ -3243,16 +3414,16 @@
     "SILC": {
       "first_seen_date": "2026-08-02",
       "first_seen_price": 39.83,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 42.29,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 53.28,
       "max_price": 60.03,
       "max_price_date": "2026-10-04",
-      "on_current_list": false
+      "on_current_list": true
     },
     "SLP": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 15.37,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 18.5,
       "max_price": 18.5,
       "max_price_date": "2026-10-04",
@@ -3261,8 +3432,8 @@
     "SMID": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 29.45,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 27.8,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 29.685,
       "max_price": 32.42,
       "max_price_date": "2026-05-29",
       "on_current_list": true
@@ -3270,8 +3441,8 @@
     "SMPL": {
       "first_seen_date": "2026-07-19",
       "first_seen_price": 11.08,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 12.86,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 12.59,
       "max_price": 12.86,
       "max_price_date": "2026-12-14",
       "on_current_list": false
@@ -3279,8 +3450,8 @@
     "SND": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.91,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.17,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.47,
       "max_price": 5.45,
       "max_price_date": "2026-06-07",
       "on_current_list": true
@@ -3288,17 +3459,17 @@
     "SNDL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 1.45,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.32,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.29,
       "max_price": 1.49,
       "max_price_date": "2026-05-29",
-      "on_current_list": false
+      "on_current_list": true
     },
     "SNFCA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.35,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.38,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.6,
       "max_price": 9.93,
       "max_price_date": "2026-06-28",
       "on_current_list": true
@@ -3306,8 +3477,8 @@
     "SPCB": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 11.02,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.81,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.13,
       "max_price": 12.15,
       "max_price_date": "2026-07-12",
       "on_current_list": false
@@ -3315,8 +3486,8 @@
     "SPIR": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 21.16,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.85,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.31,
       "max_price": 24.1,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -3324,8 +3495,8 @@
     "SPRC": {
       "first_seen_date": "2026-09-20",
       "first_seen_price": 4.51,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.6894,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.368,
       "max_price": 4.72,
       "max_price_date": "2026-10-04",
       "on_current_list": false
@@ -3333,8 +3504,8 @@
     "SPT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.82,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.235,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.27,
       "max_price": 12.86,
       "max_price_date": "2026-10-25",
       "on_current_list": true
@@ -3342,17 +3513,17 @@
     "SPXX": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 18.04,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.19,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 16.9,
       "max_price": 19.26,
       "max_price_date": "2026-08-30",
-      "on_current_list": false
+      "on_current_list": true
     },
     "SRG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.46,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.23,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.19,
       "max_price": 2.72,
       "max_price_date": "2026-05-29",
       "on_current_list": true
@@ -3369,7 +3540,7 @@
     "SSTI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.78,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 8.24,
       "max_price": 9.08,
       "max_price_date": "2026-07-05",
@@ -3378,8 +3549,8 @@
     "STRS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 28.92,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 17.25,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 17.79,
       "max_price": 29.27,
       "max_price_date": "2026-06-28",
       "on_current_list": false
@@ -3387,8 +3558,8 @@
     "STRT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 72.44,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 59.21,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 57.51,
       "max_price": 87.89,
       "max_price_date": "2026-08-02",
       "on_current_list": false
@@ -3396,8 +3567,8 @@
     "SVCO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.74,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.75,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.22,
       "max_price": 13.35,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -3405,35 +3576,35 @@
     "SWBI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 15.47,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 16.16,
-      "max_price": 16.49,
-      "max_price_date": "2026-12-06",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 17.49,
+      "max_price": 17.49,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "SWVL": {
       "first_seen_date": "2026-12-06",
       "first_seen_price": 4.21,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.54,
-      "max_price": 4.54,
-      "max_price_date": "2026-12-14",
-      "on_current_list": false
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.59,
+      "max_price": 4.59,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "TATT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 37.07,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 41.84,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 44.36,
       "max_price": 47.6,
       "max_price_date": "2026-07-05",
-      "on_current_list": false
+      "on_current_list": true
     },
     "TBLA": {
       "first_seen_date": "2026-09-20",
       "first_seen_price": 3.6,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.93,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.9,
       "max_price": 3.6,
       "max_price_date": "2026-09-20",
       "on_current_list": true
@@ -3441,7 +3612,7 @@
     "TBPH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 16.37,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 17.03,
       "max_price": 17.63,
       "max_price_date": "2026-06-28",
@@ -3450,8 +3621,8 @@
     "TCI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 36.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 47.02,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 43.49,
       "max_price": 49.93,
       "max_price_date": "2026-11-01",
       "on_current_list": true
@@ -3459,17 +3630,26 @@
     "TCMD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 24.9,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 28.08,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 28.97,
       "max_price": 31.35,
       "max_price_date": "2026-07-05",
+      "on_current_list": true
+    },
+    "TEI": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 5.82,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.82,
+      "max_price": 5.82,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "TG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.82,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.61,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.49,
       "max_price": 8.89,
       "max_price_date": "2026-08-09",
       "on_current_list": false
@@ -3477,17 +3657,17 @@
     "TGE": {
       "first_seen_date": "2026-10-04",
       "first_seen_price": 1.11,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.28,
-      "max_price": 2.28,
-      "max_price_date": "2026-12-14",
-      "on_current_list": false
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 3.6,
+      "max_price": 3.6,
+      "max_price_date": "2026-12-20",
+      "on_current_list": true
     },
     "TGEN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.74,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.82,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.08,
       "max_price": 6.37,
       "max_price_date": "2026-05-29",
       "on_current_list": true
@@ -3495,8 +3675,8 @@
     "THRM": {
       "first_seen_date": "2026-10-04",
       "first_seen_price": 31.3,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 27.03,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 27.05,
       "max_price": 31.3,
       "max_price_date": "2026-10-04",
       "on_current_list": false
@@ -3504,7 +3684,7 @@
     "TLRY": {
       "first_seen_date": "2026-09-20",
       "first_seen_price": 3.99,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 1.86,
       "max_price": 4.13,
       "max_price_date": "2026-09-27",
@@ -3513,17 +3693,17 @@
     "TLS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.64,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.02,
-      "max_price": 10.02,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.56,
+      "max_price": 11.56,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "TRAK": {
       "first_seen_date": "2026-11-22",
       "first_seen_price": 5.89,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.8,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.49,
       "max_price": 5.89,
       "max_price_date": "2026-11-22",
       "on_current_list": true
@@ -3531,8 +3711,8 @@
     "TRC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 19.25,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 16.32,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.94,
       "max_price": 19.59,
       "max_price_date": "2026-05-29",
       "on_current_list": true
@@ -3540,17 +3720,17 @@
     "TRNS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 73.02,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 106.38,
-      "max_price": 106.38,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 108.21,
+      "max_price": 108.21,
+      "max_price_date": "2026-12-20",
       "on_current_list": false
     },
     "TRT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 13.82,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.42,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.77,
       "max_price": 15.83,
       "max_price_date": "2026-06-21",
       "on_current_list": false
@@ -3558,17 +3738,17 @@
     "TRUP": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 21.98,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 37.94,
-      "max_price": 37.94,
-      "max_price_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 38.61,
+      "max_price": 38.61,
+      "max_price_date": "2026-12-20",
       "on_current_list": false
     },
     "TSSI": {
       "first_seen_date": "2026-08-16",
       "first_seen_price": 9.68,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.27,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.73,
       "max_price": 10.24,
       "max_price_date": "2026-10-04",
       "on_current_list": true
@@ -3576,8 +3756,8 @@
     "TTGT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.82,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.63,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.65,
       "max_price": 4.82,
       "max_price_date": "2026-05-22",
       "on_current_list": true
@@ -3585,8 +3765,8 @@
     "TWIN": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 15.99,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 22.77,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 22.89,
       "max_price": 24.54,
       "max_price_date": "2026-08-16",
       "on_current_list": false
@@ -3594,8 +3774,8 @@
     "TXO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 13.71,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 12.02,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 11.98,
       "max_price": 15.44,
       "max_price_date": "2026-09-13",
       "on_current_list": true
@@ -3603,17 +3783,17 @@
     "TYG": {
       "first_seen_date": "2026-10-18",
       "first_seen_price": 39.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 33.81,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 35.27,
       "max_price": 39.0,
       "max_price_date": "2026-10-18",
-      "on_current_list": false
+      "on_current_list": true
     },
     "TYGO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.16,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.3324,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.4891,
       "max_price": 4.16,
       "max_price_date": "2026-05-22",
       "on_current_list": false
@@ -3621,8 +3801,8 @@
     "UEIC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.04,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 4.545,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 4.6,
       "max_price": 5.67,
       "max_price_date": "2026-10-04",
       "on_current_list": true
@@ -3630,7 +3810,7 @@
     "UFI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 4.04,
-      "last_seen_date": "2026-12-14",
+      "last_seen_date": "2026-12-20",
       "last_seen_price": 5.22,
       "max_price": 8.03,
       "max_price_date": "2026-08-23",
@@ -3639,20 +3819,20 @@
     "ULBI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 6.44,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 15.36,
-      "max_price": 15.7,
-      "max_price_date": "2026-12-06",
-      "on_current_list": true
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 15.93,
+      "max_price": 15.93,
+      "max_price_date": "2026-12-20",
+      "on_current_list": false
     },
     "USAS": {
       "first_seen_date": "2026-11-01",
       "first_seen_price": 2.87,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.91,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.03,
       "max_price": 3.09,
       "max_price_date": "2026-11-08",
-      "on_current_list": false
+      "on_current_list": true
     },
     "USEG": {
       "first_seen_date": "2026-05-22",
@@ -3666,8 +3846,8 @@
     "USIO": {
       "first_seen_date": "2026-06-21",
       "first_seen_price": 1.82,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 1.785,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.8,
       "max_price": 3.14,
       "max_price_date": "2026-10-25",
       "on_current_list": true
@@ -3675,8 +3855,8 @@
     "USPH": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 61.96,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 96.33,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 97.65,
       "max_price": 99.49,
       "max_price_date": "2026-11-08",
       "on_current_list": false
@@ -3684,8 +3864,8 @@
     "UTMD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 64.51,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 70.87,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 69.63,
       "max_price": 74.54,
       "max_price_date": "2026-10-11",
       "on_current_list": true
@@ -3693,8 +3873,8 @@
     "VENU": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.77,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 0.955,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.05,
       "max_price": 3.86,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -3702,17 +3882,17 @@
     "VFF": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.6,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 2.28,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.19,
       "max_price": 3.17,
       "max_price_date": "2026-09-27",
-      "on_current_list": false
+      "on_current_list": true
     },
     "VHC": {
       "first_seen_date": "2026-05-31",
       "first_seen_price": 17.45,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 10.13,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.98,
       "max_price": 17.45,
       "max_price_date": "2026-05-31",
       "on_current_list": false
@@ -3720,8 +3900,8 @@
     "VHI": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.47,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 18.31,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 17.0,
       "max_price": 18.31,
       "max_price_date": "2026-12-14",
       "on_current_list": true
@@ -3729,17 +3909,17 @@
     "VINP": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.03,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.71,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.51,
       "max_price": 11.54,
       "max_price_date": "2026-10-11",
-      "on_current_list": false
+      "on_current_list": true
     },
     "VIRC": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 5.98,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.355,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.075,
       "max_price": 6.52,
       "max_price_date": "2026-09-06",
       "on_current_list": true
@@ -3747,8 +3927,8 @@
     "VITL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.13,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.01,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.65,
       "max_price": 13.55,
       "max_price_date": "2026-07-19",
       "on_current_list": false
@@ -3756,8 +3936,8 @@
     "VLT": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.45,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 8.61,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 8.55,
       "max_price": 10.535,
       "max_price_date": "2026-07-12",
       "on_current_list": false
@@ -3765,8 +3945,8 @@
     "VMD": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 9.65,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.11,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.28,
       "max_price": 12.31,
       "max_price_date": "2026-07-12",
       "on_current_list": true
@@ -3774,8 +3954,8 @@
     "VNDA": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 5.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.82,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.18,
       "max_price": 5.82,
       "max_price_date": "2026-12-14",
       "on_current_list": true
@@ -3783,8 +3963,8 @@
     "VPG": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 68.59,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 47.83,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 54.18,
       "max_price": 72.72,
       "max_price_date": "2026-08-16",
       "on_current_list": true
@@ -3792,8 +3972,8 @@
     "VRTS": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 143.62,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 105.84,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 100.33,
       "max_price": 169.03,
       "max_price_date": "2026-08-16",
       "on_current_list": true
@@ -3801,17 +3981,17 @@
     "VTN": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 10.91,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 9.68,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.6399,
       "max_price": 11.43,
       "max_price_date": "2026-08-09",
-      "on_current_list": false
+      "on_current_list": true
     },
     "VTS": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 18.12,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 12.7,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 12.18,
       "max_price": 18.76,
       "max_price_date": "2026-09-13",
       "on_current_list": true
@@ -3819,8 +3999,8 @@
     "WEA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 10.455,
-      "last_seen_date": "2026-11-08",
-      "last_seen_price": 9.76,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 9.68,
       "max_price": 10.68,
       "max_price_date": "2026-07-12",
       "on_current_list": false
@@ -3828,8 +4008,8 @@
     "WFCF": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 12.89,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 13.5,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 13.61,
       "max_price": 16.21,
       "max_price_date": "2026-11-01",
       "on_current_list": true
@@ -3837,8 +4017,8 @@
     "WGO": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 29.78,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 27.87,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 21.61,
       "max_price": 32.16,
       "max_price_date": "2026-08-09",
       "on_current_list": true
@@ -3846,8 +4026,8 @@
     "WHG": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 16.0,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 15.85,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 14.24,
       "max_price": 19.98,
       "max_price_date": "2026-07-05",
       "on_current_list": true
@@ -3855,17 +4035,17 @@
     "WIA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.08,
-      "last_seen_date": "2026-11-22",
-      "last_seen_price": 7.47,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.46,
       "max_price": 8.135,
       "max_price_date": "2026-05-31",
-      "on_current_list": false
+      "on_current_list": true
     },
     "WIW": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 8.43,
-      "last_seen_date": "2026-11-22",
-      "last_seen_price": 7.81,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 7.74,
       "max_price": 8.51,
       "max_price_date": "2026-05-29",
       "on_current_list": false
@@ -3873,8 +4053,8 @@
     "XFOR": {
       "first_seen_date": "2026-08-09",
       "first_seen_price": 4.64,
-      "last_seen_date": "2026-11-08",
-      "last_seen_price": 3.18,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 2.75,
       "max_price": 4.64,
       "max_price_date": "2026-08-09",
       "on_current_list": false
@@ -3882,17 +4062,26 @@
     "XMAX": {
       "first_seen_date": "2026-08-23",
       "first_seen_price": 8.61,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 6.69,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.5,
       "max_price": 8.93,
       "max_price_date": "2026-08-30",
+      "on_current_list": true
+    },
+    "XPEL": {
+      "first_seen_date": "2026-12-20",
+      "first_seen_price": 35.41,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 35.41,
+      "max_price": 35.41,
+      "max_price_date": "2026-12-20",
       "on_current_list": true
     },
     "XPER": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 7.75,
-      "last_seen_date": "2026-12-14",
-      "last_seen_price": 5.6,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 5.81,
       "max_price": 8.2,
       "max_price_date": "2026-07-05",
       "on_current_list": true
@@ -3900,8 +4089,8 @@
     "XTNT": {
       "first_seen_date": "2026-05-24",
       "first_seen_price": 0.48,
-      "last_seen_date": "2026-11-08",
-      "last_seen_price": 0.2894,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.193,
       "max_price": 0.48,
       "max_price_date": "2026-05-24",
       "on_current_list": false
@@ -3909,8 +4098,8 @@
     "YDDL": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 3.45,
-      "last_seen_date": "2026-11-22",
-      "last_seen_price": 0.91,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.8001,
       "max_price": 3.45,
       "max_price_date": "2026-05-22",
       "on_current_list": false
@@ -3918,17 +4107,17 @@
     "YELP": {
       "first_seen_date": "2026-09-27",
       "first_seen_price": 18.03,
-      "last_seen_date": "2026-11-22",
-      "last_seen_price": 18.19,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 17.71,
       "max_price": 19.99,
       "max_price_date": "2026-10-25",
-      "on_current_list": false
+      "on_current_list": true
     },
     "YTRA": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 0.933,
-      "last_seen_date": "2026-11-08",
-      "last_seen_price": 0.84,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 1.01,
       "max_price": 1.05,
       "max_price_date": "2026-09-13",
       "on_current_list": false
@@ -3936,21 +4125,21 @@
     "ZJK": {
       "first_seen_date": "2026-05-22",
       "first_seen_price": 2.7,
-      "last_seen_date": "2026-12-06",
-      "last_seen_price": 1.13,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 0.9147,
       "max_price": 2.88,
       "max_price_date": "2026-05-31",
-      "on_current_list": false
+      "on_current_list": true
     },
     "ZTR": {
       "first_seen_date": "2026-08-23",
       "first_seen_price": 6.76,
-      "last_seen_date": "2026-11-08",
-      "last_seen_price": 6.53,
+      "last_seen_date": "2026-12-20",
+      "last_seen_price": 6.23,
       "max_price": 6.84,
       "max_price_date": "2026-08-30",
-      "on_current_list": false
+      "on_current_list": true
     }
   },
-  "updated_at": "2026-12-14T07:30:01+00:00"
+  "updated_at": "2026-12-20T21:01:41+00:00"
 }
