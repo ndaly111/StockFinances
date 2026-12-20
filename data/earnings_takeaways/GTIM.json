@@ -1,33 +1,35 @@
 {
  "ticker": "GTIM",
- "updated": "2026-12-20T05:41Z",
+ "updated": "2026-12-20T09:38Z",
  "last": {
   "date": "2026-12-17",
   "timing": "post",
   "move_pct": -15.8,
   "basis": "close",
-  "verdict": "The $2 Bambino deal is lifting Good Times burgers, but Bad Daddy's keeps shrinking, and the full-year profit gain came from cost cuts.",
+  "verdict": "Good Times burgers are accelerating on cheap deals, but Bad Daddy's is still shrinking, and the quarter ended in a small loss.",
   "takeaways": [
    {
-    "label": "Good Times momentum",
-    "text": "Same-store sales rose 3.5% in the fourth quarter, up from 0.6% in the third. Restaurant margin hit 10.0% versus 8.6%. A $3 Bacon Bambino has just launched, and management cites strong early first-quarter trends."
+    "label": "Good Times accelerating",
+    "text": "Good Times same-store sales rose 3.5% in the quarter, up from 0.6% the prior quarter. Management says first-quarter trends are strong, and a $3 Bacon Bambino has launched systemwide."
    },
    {
-    "label": "Bad Daddy's still shrinking",
-    "text": "Same-store sales fell 1.3% in the quarter and 1.4% for the year. Three restaurants closed during the year, leaving 35 company-owned. Management is only 'evaluating' value promotions, with nothing launched yet."
+    "label": "Bad Daddy's still sliding",
+    "text": "Bad Daddy's same-store sales fell 1.3% in the quarter and 1.4% for the year. It now has 35 company restaurants, down from 38. Management is only 'evaluating' value offers."
    },
    {
-    "label": "Profit up on cost cuts",
-    "text": "Full-year adjusted EBITDA rose to $5.3 million from $4.3 million as labor, food and overhead costs fell. Fourth-quarter adjusted EBITDA was $0.3 million, against a $0.1 million loss a year earlier."
+    "label": "Full-year profit up",
+    "text": "Adjusted EBITDA rose to $5.3 million from $4.3 million on lower labor and food costs, despite revenue falling 6.3% to $132.7 million."
    },
    {
-    "label": "Smaller, thinly profitable",
-    "text": "Fourth-quarter revenue fell 7% to $31.6 million, and the quarter ended in a $0.5 million net loss. Cash is $3.7 million against $0.3 million of debt."
+    "label": "Weak final quarter",
+    "text": "The fourth quarter lost $0.5 million, with adjusted EBITDA of just $0.3 million. That is below the earlier promise of higher fourth-quarter profit than last year's, though last year's quarter was slightly negative."
    }
   ],
   "transcript_read": false,
   "sources": [
-   "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm"
+   "https://www.sec.gov/Archives/edgar/data/825324/000121465926015578/ex99_1.htm",
+   "https://finviz.com/news/435001/good-times-restaurants-reports-results-for-the-fiscal-2026-fourth-quarter-and-fiscal-year-ended-september-29-2026",
+   "https://finviz.com/news/435076/good-times-restaurants-posts-q4-loss-as-its-small-burger-brand-accelerates-and-bad-daddys-keeps-sliding"
   ]
  },
  "history": [
