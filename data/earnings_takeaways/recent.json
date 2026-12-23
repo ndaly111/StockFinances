@@ -1,30 +1,4 @@
 {
- "updated": "2026-12-23T01:08Z",
- "reports": [
-  {
-   "ticker": "CCL",
-   "date": "2026-12-18",
-   "move_pct": 6.5,
-   "basis": "close",
-   "verdict": "Carnival beat its own forecast and raised its dividend 33%, but 2027 profit guidance of about $2.50 a share came in light.",
-   "takeaways": [
-    {
-     "label": "2027 outlook",
-     "text": "Carnival guided 2027 adjusted earnings to about $2.50 a share, up from $2.28 this year, with ticket pricing up about 2.8% and only 0.5% more capacity."
-    },
-    {
-     "label": "Weak first quarter",
-     "text": "First-quarter earnings are guided to just $0.07 a share, with pricing down 0.9%. Management blamed spring booking disruption and a failed air charter provider. Pricing should improve from the second quarter, with second-half growth well above 4%."
-    },
-    {
-     "label": "Demand stays strong",
-     "text": "About two-thirds of 2027 is already booked at record levels. Customer deposits hit a record $7.7 billion, up over $400 million from a year earlier."
-    },
-    {
-     "label": "Cash returned, debt down",
-     "text": "The quarterly dividend rises from $0.15 to $0.20. Debt fell $3.6 billion this year to $23 billion, and Carnival aims to return over 40% of operating cash flow."
-    }
-   ]
-  }
- ]
+ "updated": "2026-12-23T05:46Z",
+ "reports": []
 }
