@@ -1,13 +1,25 @@
                                                     Concept  PeriodEnd                                                                                                              Dims        Value
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                    srt:ProductOrServiceAxis:us-gaap:ProductMember 8.548300e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                                    srt:ProductOrServiceAxis:us-gaap:ProductMember 4.484700e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                                    srt:ProductOrServiceAxis:us-gaap:ProductMember 3.496000e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                                    srt:ProductOrServiceAxis:us-gaap:ProductMember 2.894900e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                      srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 2.104800e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                      srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 1.904000e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                      srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 1.661400e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                      srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 6.870000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                                                                   1.065310e+11
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                                                                                   6.388700e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                                                                                   5.157400e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                                                                                   3.581900e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                  srt:StatementGeographicalAxis:srt:AmericasMember; srt:ProductOrServiceAxis:us-gaap:ProductMember 9.310000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01               srt:StatementGeographicalAxis:srt:AsiaPacificMember; srt:ProductOrServiceAxis:us-gaap:ProductMember 7.112400e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                  srt:StatementGeographicalAxis:us-gaap:EMEAMember; srt:ProductOrServiceAxis:us-gaap:ProductMember 5.049000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                    srt:ProductOrServiceAxis:us-gaap:ProductMember 8.548300e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01    srt:StatementGeographicalAxis:srt:AmericasMember; srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 1.167100e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01 srt:StatementGeographicalAxis:srt:AsiaPacificMember; srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 2.671000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01    srt:StatementGeographicalAxis:us-gaap:EMEAMember; srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 6.706000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                      srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 2.104800e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                  srt:StatementGeographicalAxis:srt:AmericasMember 2.098100e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                               srt:StatementGeographicalAxis:srt:AsiaPacificMember 7.379500e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                  srt:StatementGeographicalAxis:us-gaap:EMEAMember 1.175500e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                                                                   1.065310e+11
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                  srt:StatementGeographicalAxis:srt:AmericasMember; srt:ProductOrServiceAxis:us-gaap:ProductMember 7.908000e+09
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02               srt:StatementGeographicalAxis:srt:AsiaPacificMember; srt:ProductOrServiceAxis:us-gaap:ProductMember 3.359600e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                  srt:StatementGeographicalAxis:us-gaap:EMEAMember; srt:ProductOrServiceAxis:us-gaap:ProductMember 3.343000e+09
@@ -32,56 +44,45 @@ us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03          
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                               srt:StatementGeographicalAxis:srt:AsiaPacificMember 2.842200e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                                  srt:StatementGeographicalAxis:us-gaap:EMEAMember 8.182000e+09
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                                                                                   5.157400e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                  srt:StatementGeographicalAxis:srt:AmericasMember; srt:ProductOrServiceAxis:us-gaap:ProductMember 3.591000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29               srt:StatementGeographicalAxis:srt:AsiaPacificMember; srt:ProductOrServiceAxis:us-gaap:ProductMember 2.327200e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                  srt:StatementGeographicalAxis:us-gaap:EMEAMember; srt:ProductOrServiceAxis:us-gaap:ProductMember 2.086000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                                    srt:ProductOrServiceAxis:us-gaap:ProductMember 2.894900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29    srt:StatementGeographicalAxis:srt:AmericasMember; srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 4.688000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29 srt:StatementGeographicalAxis:srt:AsiaPacificMember; srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 6.480000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29    srt:StatementGeographicalAxis:us-gaap:EMEAMember; srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 1.534000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                      srt:ProductOrServiceAxis:avgo:SubscriptionsandServicesMember 6.870000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                                  srt:StatementGeographicalAxis:srt:AmericasMember 8.279000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                               srt:StatementGeographicalAxis:srt:AsiaPacificMember 2.392000e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                                  srt:StatementGeographicalAxis:us-gaap:EMEAMember 3.620000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                                                                                   3.581900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                      us-gaap:BusinessAcquisitionAxis:avgo:VMwareAcquisitionMember 1.238400e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                      us-gaap:BusinessAcquisitionAxis:avgo:VMwareAcquisitionMember 1.238400e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                           us-gaap:StatementBusinessSegmentsAxis:avgo:SemiconductorSolutionsMember 7.489700e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                           us-gaap:StatementBusinessSegmentsAxis:avgo:SemiconductorSolutionsMember 3.685800e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                           us-gaap:StatementBusinessSegmentsAxis:avgo:SemiconductorSolutionsMember 3.009600e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                           us-gaap:StatementBusinessSegmentsAxis:avgo:SemiconductorSolutionsMember 2.818200e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                           us-gaap:StatementBusinessSegmentsAxis:avgo:InfrastructureSoftwareMember 3.163400e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                           us-gaap:StatementBusinessSegmentsAxis:avgo:InfrastructureSoftwareMember 2.702900e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                           us-gaap:StatementBusinessSegmentsAxis:avgo:InfrastructureSoftwareMember 2.147800e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                           us-gaap:StatementBusinessSegmentsAxis:avgo:InfrastructureSoftwareMember 7.637000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                                                                   1.065310e+11
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                                                                                   6.388700e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                                                                                   5.157400e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                                                                                   3.581900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                                          srt:StatementGeographicalAxis:country:US 1.650600e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                                          srt:StatementGeographicalAxis:country:US 1.288700e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                                          srt:StatementGeographicalAxis:country:US 6.975000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                   srt:StatementGeographicalAxis:avgo:ChinaincludingHongKongMember 1.115500e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                   srt:StatementGeographicalAxis:avgo:ChinaincludingHongKongMember 1.048300e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                   srt:StatementGeographicalAxis:avgo:ChinaincludingHongKongMember 1.153300e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                                          srt:StatementGeographicalAxis:country:SG 1.079600e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                                          srt:StatementGeographicalAxis:country:SG 9.559000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                                          srt:StatementGeographicalAxis:country:SG 4.479000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                          srt:StatementGeographicalAxis:country:TW 2.579300e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                          srt:StatementGeographicalAxis:country:SG 2.189500e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                                          srt:StatementGeographicalAxis:country:US 1.844900e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                   srt:StatementGeographicalAxis:avgo:ChinaincludingHongKongMember 1.447000e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-11-01                                                srt:StatementGeographicalAxis:avgo:AllOtherGeographiesMemberMember 2.592400e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                                          srt:StatementGeographicalAxis:country:TW 6.451000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                                          srt:StatementGeographicalAxis:country:SG 1.079600e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                                          srt:StatementGeographicalAxis:country:US 1.650600e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                   srt:StatementGeographicalAxis:avgo:ChinaincludingHongKongMember 1.115500e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-02                                                srt:StatementGeographicalAxis:avgo:AllOtherGeographiesMemberMember 1.897900e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                                          srt:StatementGeographicalAxis:country:SG 9.559000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                                          srt:StatementGeographicalAxis:country:US 1.288700e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                   srt:StatementGeographicalAxis:avgo:ChinaincludingHongKongMember 1.048300e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-11-03                                                srt:StatementGeographicalAxis:avgo:AllOtherGeographiesMemberMember 1.864500e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2023-10-29                                                srt:StatementGeographicalAxis:avgo:AllOtherGeographiesMemberMember 1.283200e+10
+                                us-gaap:OperatingIncomeLoss 2026-11-01                                                                                                                   5.474200e+10
                                 us-gaap:OperatingIncomeLoss 2025-11-02                                                                                                                   2.548400e+10
                                 us-gaap:OperatingIncomeLoss 2024-11-03                                                                                                                   1.346300e+10
-                                us-gaap:OperatingIncomeLoss 2023-10-29                                                                                                                   1.620700e+10
+                                us-gaap:OperatingIncomeLoss 2026-11-01                                           us-gaap:StatementBusinessSegmentsAxis:avgo:SemiconductorSolutionsMember 4.568800e+10
                                 us-gaap:OperatingIncomeLoss 2025-11-02                                           us-gaap:StatementBusinessSegmentsAxis:avgo:SemiconductorSolutionsMember 2.123200e+10
                                 us-gaap:OperatingIncomeLoss 2024-11-03                                           us-gaap:StatementBusinessSegmentsAxis:avgo:SemiconductorSolutionsMember 1.675900e+10
-                                us-gaap:OperatingIncomeLoss 2023-10-29                                           us-gaap:StatementBusinessSegmentsAxis:avgo:SemiconductorSolutionsMember 1.648600e+10
+                                us-gaap:OperatingIncomeLoss 2026-11-01                                           us-gaap:StatementBusinessSegmentsAxis:avgo:InfrastructureSoftwareMember 2.571200e+10
                                 us-gaap:OperatingIncomeLoss 2025-11-02                                           us-gaap:StatementBusinessSegmentsAxis:avgo:InfrastructureSoftwareMember 2.076500e+10
                                 us-gaap:OperatingIncomeLoss 2024-11-03                                           us-gaap:StatementBusinessSegmentsAxis:avgo:InfrastructureSoftwareMember 1.397700e+10
-                                us-gaap:OperatingIncomeLoss 2023-10-29                                           us-gaap:StatementBusinessSegmentsAxis:avgo:InfrastructureSoftwareMember 5.639000e+09
+                                us-gaap:OperatingIncomeLoss 2026-11-01                                                                                                                   5.474200e+10
                                 us-gaap:OperatingIncomeLoss 2025-11-02                                                                                                                   2.548400e+10
                                 us-gaap:OperatingIncomeLoss 2024-11-03                                                                                                                   1.346300e+10
-                                us-gaap:OperatingIncomeLoss 2023-10-29                                                                                                                   1.620700e+10
+                                        us-gaap:GrossProfit 2026-11-01                                                                                                                   7.301300e+10
                                         us-gaap:GrossProfit 2025-11-02                                                                                                                   4.329400e+10
                                         us-gaap:GrossProfit 2024-11-03                                                                                                                   3.250900e+10
-                                        us-gaap:GrossProfit 2023-10-29                                                                                                                   2.469000e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-02                                                                    srt:ProductOrServiceAxis:us-gaap:ProductMember 2.427900e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-03                                                                    srt:ProductOrServiceAxis:us-gaap:ProductMember 1.117300e+10
 us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-02                                                                    srt:ProductOrServiceAxis:us-gaap:ProductMember 5.530100e+10
