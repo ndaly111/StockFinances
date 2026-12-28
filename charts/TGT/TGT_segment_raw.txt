@@ -47,67 +47,67 @@ us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2024-02-03 us-gaap:S
                                 us-gaap:OperatingIncomeLoss 2026-01-31                                                                   5.117000e+09
                                 us-gaap:OperatingIncomeLoss 2025-02-01                                                                   5.566000e+09
                                 us-gaap:OperatingIncomeLoss 2024-02-03                                                                   5.707000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                                                                   2.706700e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                                                                   2.527000e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                                                                   7.904900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                                                                   7.432700e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31          srt:ProductOrServiceAxis:tgt:ApparelAndAccessoriesMember 3.691000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01          srt:ProductOrServiceAxis:tgt:ApparelAndAccessoriesMember 3.838000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31          srt:ProductOrServiceAxis:tgt:ApparelAndAccessoriesMember 1.162900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01          srt:ProductOrServiceAxis:tgt:ApparelAndAccessoriesMember 1.163500e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                         srt:ProductOrServiceAxis:tgt:BeautyMember 3.525000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                         srt:ProductOrServiceAxis:tgt:BeautyMember 3.232000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                         srt:ProductOrServiceAxis:tgt:BeautyMember 1.056200e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                         srt:ProductOrServiceAxis:tgt:BeautyMember 9.729000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31            srt:ProductOrServiceAxis:us-gaap:FoodAndBeverageMember 6.406000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01            srt:ProductOrServiceAxis:us-gaap:FoodAndBeverageMember 6.008000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31            srt:ProductOrServiceAxis:us-gaap:FoodAndBeverageMember 1.866100e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01            srt:ProductOrServiceAxis:us-gaap:FoodAndBeverageMember 1.749900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                      srt:ProductOrServiceAxis:tgt:HardlinesMember 4.046000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                      srt:ProductOrServiceAxis:tgt:HardlinesMember 3.190000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                      srt:ProductOrServiceAxis:tgt:HardlinesMember 1.146100e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                      srt:ProductOrServiceAxis:tgt:HardlinesMember 9.786000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31        srt:ProductOrServiceAxis:tgt:HomeFurnishingsAndDecorMember 4.007000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01        srt:ProductOrServiceAxis:tgt:HomeFurnishingsAndDecorMember 3.908000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31        srt:ProductOrServiceAxis:tgt:HomeFurnishingsAndDecorMember 1.091200e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01        srt:ProductOrServiceAxis:tgt:HomeFurnishingsAndDecorMember 1.078900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31            srt:ProductOrServiceAxis:tgt:HouseholdEssentialsMember 4.747000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01            srt:ProductOrServiceAxis:tgt:HouseholdEssentialsMember 4.542000e+09
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31            srt:ProductOrServiceAxis:tgt:HouseholdEssentialsMember 1.393400e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01            srt:ProductOrServiceAxis:tgt:HouseholdEssentialsMember 1.332100e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                   srt:ProductOrServiceAxis:tgt:OtherProductMember 2.700000e+07
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                   srt:ProductOrServiceAxis:tgt:OtherProductMember 3.400000e+07
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                   srt:ProductOrServiceAxis:tgt:OtherProductMember 1.320000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                   srt:ProductOrServiceAxis:tgt:OtherProductMember 1.170000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                    srt:ProductOrServiceAxis:us-gaap:ProductMember 2.644900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                    srt:ProductOrServiceAxis:us-gaap:ProductMember 2.475200e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                    srt:ProductOrServiceAxis:us-gaap:ProductMember 7.729100e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                    srt:ProductOrServiceAxis:us-gaap:ProductMember 7.287600e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31             srt:ProductOrServiceAxis:tgt:AdvertisingRevenueMember 2.960000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01             srt:ProductOrServiceAxis:tgt:AdvertisingRevenueMember 2.410000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31             srt:ProductOrServiceAxis:tgt:AdvertisingRevenueMember 8.210000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01             srt:ProductOrServiceAxis:tgt:AdvertisingRevenueMember 6.210000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31        srt:ProductOrServiceAxis:tgt:CreditCardProfitSharingMember 1.530000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01        srt:ProductOrServiceAxis:tgt:CreditCardProfitSharingMember 1.190000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31        srt:ProductOrServiceAxis:tgt:CreditCardProfitSharingMember 4.220000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01        srt:ProductOrServiceAxis:tgt:CreditCardProfitSharingMember 3.950000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31              srt:ProductOrServiceAxis:tgt:OtherOtherRevenueMember 1.690000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01              srt:ProductOrServiceAxis:tgt:OtherOtherRevenueMember 1.580000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31              srt:ProductOrServiceAxis:tgt:OtherOtherRevenueMember 5.150000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01              srt:ProductOrServiceAxis:tgt:OtherOtherRevenueMember 4.350000e+08
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                                                                   2.706700e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                                                                   2.527000e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31                                                                   7.904900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01                                                                   7.432700e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 2.706700e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 2.527000e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-10-31 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 7.904900e+10
-us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-11-01 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 7.432700e+10
-                                us-gaap:OperatingIncomeLoss 2026-10-31                                                                   1.672000e+09
-                                us-gaap:OperatingIncomeLoss 2025-11-01                                                                   9.480000e+08
-                                us-gaap:OperatingIncomeLoss 2026-10-31                                                                   5.367000e+09
-                                us-gaap:OperatingIncomeLoss 2025-11-01                                                                   3.737000e+09
-                                us-gaap:OperatingIncomeLoss 2026-10-31 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 1.672000e+09
-                                us-gaap:OperatingIncomeLoss 2025-11-01 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 9.480000e+08
-                                us-gaap:OperatingIncomeLoss 2026-10-31 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 5.367000e+09
-                                us-gaap:OperatingIncomeLoss 2025-11-01 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 3.737000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                                                                   2.653900e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                                                                   2.521100e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                                                                   5.198200e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                                                                   4.905700e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01          srt:ProductOrServiceAxis:tgt:ApparelAndAccessoriesMember 4.090000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02          srt:ProductOrServiceAxis:tgt:ApparelAndAccessoriesMember 4.086000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01          srt:ProductOrServiceAxis:tgt:ApparelAndAccessoriesMember 7.937000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02          srt:ProductOrServiceAxis:tgt:ApparelAndAccessoriesMember 7.797000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                         srt:ProductOrServiceAxis:tgt:BeautyMember 3.639000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                         srt:ProductOrServiceAxis:tgt:BeautyMember 3.396000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                         srt:ProductOrServiceAxis:tgt:BeautyMember 7.037000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                         srt:ProductOrServiceAxis:tgt:BeautyMember 6.498000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01            srt:ProductOrServiceAxis:us-gaap:FoodAndBeverageMember 5.991000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02            srt:ProductOrServiceAxis:us-gaap:FoodAndBeverageMember 5.588000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01            srt:ProductOrServiceAxis:us-gaap:FoodAndBeverageMember 1.225500e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02            srt:ProductOrServiceAxis:us-gaap:FoodAndBeverageMember 1.149000e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                      srt:ProductOrServiceAxis:tgt:HardlinesMember 3.894000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                      srt:ProductOrServiceAxis:tgt:HardlinesMember 3.522000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                      srt:ProductOrServiceAxis:tgt:HardlinesMember 7.415000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                      srt:ProductOrServiceAxis:tgt:HardlinesMember 6.597000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01        srt:ProductOrServiceAxis:tgt:HomeFurnishingsAndDecorMember 3.668000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02        srt:ProductOrServiceAxis:tgt:HomeFurnishingsAndDecorMember 3.662000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01        srt:ProductOrServiceAxis:tgt:HomeFurnishingsAndDecorMember 6.906000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02        srt:ProductOrServiceAxis:tgt:HomeFurnishingsAndDecorMember 6.880000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01            srt:ProductOrServiceAxis:tgt:HouseholdEssentialsMember 4.617000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02            srt:ProductOrServiceAxis:tgt:HouseholdEssentialsMember 4.422000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01            srt:ProductOrServiceAxis:tgt:HouseholdEssentialsMember 9.187000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02            srt:ProductOrServiceAxis:tgt:HouseholdEssentialsMember 8.779000e+09
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                   srt:ProductOrServiceAxis:tgt:OtherProductMember 4.800000e+07
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                   srt:ProductOrServiceAxis:tgt:OtherProductMember 4.300000e+07
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                   srt:ProductOrServiceAxis:tgt:OtherProductMember 1.040000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                   srt:ProductOrServiceAxis:tgt:OtherProductMember 8.300000e+07
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                    srt:ProductOrServiceAxis:us-gaap:ProductMember 2.594700e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                    srt:ProductOrServiceAxis:us-gaap:ProductMember 2.471900e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                    srt:ProductOrServiceAxis:us-gaap:ProductMember 5.084100e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                    srt:ProductOrServiceAxis:us-gaap:ProductMember 4.812400e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01             srt:ProductOrServiceAxis:tgt:AdvertisingRevenueMember 2.790000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02             srt:ProductOrServiceAxis:tgt:AdvertisingRevenueMember 2.170000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01             srt:ProductOrServiceAxis:tgt:AdvertisingRevenueMember 5.250000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02             srt:ProductOrServiceAxis:tgt:AdvertisingRevenueMember 3.790000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01        srt:ProductOrServiceAxis:tgt:CreditCardProfitSharingMember 1.390000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02        srt:ProductOrServiceAxis:tgt:CreditCardProfitSharingMember 1.340000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01        srt:ProductOrServiceAxis:tgt:CreditCardProfitSharingMember 2.690000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02        srt:ProductOrServiceAxis:tgt:CreditCardProfitSharingMember 2.750000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01              srt:ProductOrServiceAxis:tgt:OtherOtherRevenueMember 1.740000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02              srt:ProductOrServiceAxis:tgt:OtherOtherRevenueMember 1.410000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01              srt:ProductOrServiceAxis:tgt:OtherOtherRevenueMember 3.470000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02              srt:ProductOrServiceAxis:tgt:OtherOtherRevenueMember 2.790000e+08
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                                                                   2.653900e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                                                                   2.521100e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01                                                                   5.198200e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02                                                                   4.905700e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 2.653900e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 2.521100e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2026-08-01 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 5.198200e+10
+us-gaap:RevenueFromContractWithCustomerExcludingAssessedTax 2025-08-02 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 4.905700e+10
+                                us-gaap:OperatingIncomeLoss 2026-08-01                                                                   2.560000e+09
+                                us-gaap:OperatingIncomeLoss 2025-08-02                                                                   1.317000e+09
+                                us-gaap:OperatingIncomeLoss 2026-08-01                                                                   3.695000e+09
+                                us-gaap:OperatingIncomeLoss 2025-08-02                                                                   2.789000e+09
+                                us-gaap:OperatingIncomeLoss 2026-08-01 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 2.560000e+09
+                                us-gaap:OperatingIncomeLoss 2025-08-02 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 1.317000e+09
+                                us-gaap:OperatingIncomeLoss 2026-08-01 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 3.695000e+09
+                                us-gaap:OperatingIncomeLoss 2025-08-02 us-gaap:StatementBusinessSegmentsAxis:tgt:ReportableSegmentMember 2.789000e+09

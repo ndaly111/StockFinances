@@ -68,83 +68,83 @@ us-gaap:OperatingIncomeLoss 2024-01-28                                          
         us-gaap:GrossProfit 2026-01-25                                                                                                                                          1.534630e+11
         us-gaap:GrossProfit 2025-01-26                                                                                                                                          9.785800e+10
         us-gaap:GrossProfit 2024-01-28                                                                                                                                          4.430100e+10
-           us-gaap:Revenues 2026-10-25                                                                                                                                          1.158440e+11
-           us-gaap:Revenues 2025-10-26                                                                                                                                          5.700600e+10
-           us-gaap:Revenues 2026-10-25                                                                                                                                          2.936810e+11
-           us-gaap:Revenues 2025-10-26                                                                                                                                          1.478110e+11
-           us-gaap:Revenues 2026-10-25 us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 1.059700e+11
-           us-gaap:Revenues 2026-10-25             us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 9.874000e+09
-           us-gaap:Revenues 2026-10-25                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 1.158440e+11
-           us-gaap:Revenues 2025-10-26 us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 5.090800e+10
-           us-gaap:Revenues 2025-10-26             us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 6.098000e+09
-           us-gaap:Revenues 2025-10-26                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 5.700600e+10
-           us-gaap:Revenues 2026-10-25 us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 2.688200e+11
-           us-gaap:Revenues 2026-10-25             us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 2.486100e+10
-           us-gaap:Revenues 2026-10-25                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 2.936810e+11
-           us-gaap:Revenues 2025-10-26 us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 1.318280e+11
-           us-gaap:Revenues 2025-10-26             us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 1.598300e+10
-           us-gaap:Revenues 2025-10-26                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 1.478110e+11
-           us-gaap:Revenues 2026-10-25                                                                                                 srt:StatementGeographicalAxis:country:US 7.289900e+10
-           us-gaap:Revenues 2025-10-26                                                                                                 srt:StatementGeographicalAxis:country:US 3.917700e+10
-           us-gaap:Revenues 2026-10-25                                                                                                 srt:StatementGeographicalAxis:country:US 1.967420e+11
-           us-gaap:Revenues 2025-10-26                                                                                                 srt:StatementGeographicalAxis:country:US 9.775900e+10
-           us-gaap:Revenues 2026-10-25                                                                                                 srt:StatementGeographicalAxis:country:TW 3.029500e+10
-           us-gaap:Revenues 2025-10-26                                                                                                 srt:StatementGeographicalAxis:country:TW 1.375100e+10
-           us-gaap:Revenues 2026-10-25                                                                                                 srt:StatementGeographicalAxis:country:TW 6.928600e+10
-           us-gaap:Revenues 2025-10-26                                                                                                 srt:StatementGeographicalAxis:country:TW 3.030100e+10
-           us-gaap:Revenues 2026-10-25                                                                          srt:StatementGeographicalAxis:nvda:ChinaIncludingHongKongMember 1.105000e+10
-           us-gaap:Revenues 2025-10-26                                                                          srt:StatementGeographicalAxis:nvda:ChinaIncludingHongKongMember 2.973000e+09
-           us-gaap:Revenues 2026-10-25                                                                          srt:StatementGeographicalAxis:nvda:ChinaIncludingHongKongMember 2.348000e+10
-           us-gaap:Revenues 2025-10-26                                                                          srt:StatementGeographicalAxis:nvda:ChinaIncludingHongKongMember 1.661700e+10
-           us-gaap:Revenues 2026-10-25                                                                                  srt:StatementGeographicalAxis:nvda:OtherCountriesMember 1.600000e+09
-           us-gaap:Revenues 2025-10-26                                                                                  srt:StatementGeographicalAxis:nvda:OtherCountriesMember 1.105000e+09
-           us-gaap:Revenues 2026-10-25                                                                                  srt:StatementGeographicalAxis:nvda:OtherCountriesMember 4.173000e+09
-           us-gaap:Revenues 2025-10-26                                                                                  srt:StatementGeographicalAxis:nvda:OtherCountriesMember 3.134000e+09
-           us-gaap:Revenues 2026-10-25                                                                                                                                          1.158440e+11
-           us-gaap:Revenues 2025-10-26                                                                                                                                          5.700600e+10
-           us-gaap:Revenues 2026-10-25                                                                                                                                          2.936810e+11
-           us-gaap:Revenues 2025-10-26                                                                                                                                          1.478110e+11
-           us-gaap:Revenues 2026-10-25                                                                                           srt:ProductOrServiceAxis:nvda:DataCenterMember 1.076100e+11
-           us-gaap:Revenues 2025-10-26                                                                                           srt:ProductOrServiceAxis:nvda:DataCenterMember 5.121500e+10
-           us-gaap:Revenues 2026-10-25                                                                                           srt:ProductOrServiceAxis:nvda:DataCenterMember 2.718790e+11
-           us-gaap:Revenues 2025-10-26                                                                                           srt:ProductOrServiceAxis:nvda:DataCenterMember 1.314230e+11
-           us-gaap:Revenues 2026-10-25                                                                                           srt:ProductOrServiceAxis:nvda:HyperscaleMember 6.013600e+10
-           us-gaap:Revenues 2025-10-26                                                                                           srt:ProductOrServiceAxis:nvda:HyperscaleMember 3.514000e+10
-           us-gaap:Revenues 2026-10-25                                                                                           srt:ProductOrServiceAxis:nvda:HyperscaleMember 1.518970e+11
-           us-gaap:Revenues 2025-10-26                                                                                           srt:ProductOrServiceAxis:nvda:HyperscaleMember 8.156800e+10
-           us-gaap:Revenues 2026-10-25                                                                         srt:ProductOrServiceAxis:nvda:AICloudsIndustrialEnterpriseMember 4.747400e+10
-           us-gaap:Revenues 2025-10-26                                                                         srt:ProductOrServiceAxis:nvda:AICloudsIndustrialEnterpriseMember 1.607500e+10
-           us-gaap:Revenues 2026-10-25                                                                         srt:ProductOrServiceAxis:nvda:AICloudsIndustrialEnterpriseMember 1.199820e+11
-           us-gaap:Revenues 2025-10-26                                                                         srt:ProductOrServiceAxis:nvda:AICloudsIndustrialEnterpriseMember 4.985500e+10
-           us-gaap:Revenues 2026-10-25                                                                                        srt:ProductOrServiceAxis:nvda:EdgeComputingMember 8.234000e+09
-           us-gaap:Revenues 2025-10-26                                                                                        srt:ProductOrServiceAxis:nvda:EdgeComputingMember 5.791000e+09
-           us-gaap:Revenues 2026-10-25                                                                                        srt:ProductOrServiceAxis:nvda:EdgeComputingMember 2.180200e+10
-           us-gaap:Revenues 2025-10-26                                                                                        srt:ProductOrServiceAxis:nvda:EdgeComputingMember 1.638800e+10
-           us-gaap:Revenues 2026-10-25                                                                                                                                          1.158440e+11
-           us-gaap:Revenues 2025-10-26                                                                                                                                          5.700600e+10
-           us-gaap:Revenues 2026-10-25                                                                                                                                          2.936810e+11
-           us-gaap:Revenues 2025-10-26                                                                                                                                          1.478110e+11
-us-gaap:OperatingIncomeLoss 2026-10-25                                                                                                                                          7.752000e+10
-us-gaap:OperatingIncomeLoss 2025-10-26                                                                                                                                          3.601000e+10
-us-gaap:OperatingIncomeLoss 2026-10-25                                                                                                                                          1.947910e+11
-us-gaap:OperatingIncomeLoss 2025-10-26                                                                                                                                          8.608800e+10
-us-gaap:OperatingIncomeLoss 2026-10-25 us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 7.533600e+10
-us-gaap:OperatingIncomeLoss 2026-10-25             us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 5.336000e+09
-us-gaap:OperatingIncomeLoss 2026-10-25                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 8.067200e+10
-us-gaap:OperatingIncomeLoss 2025-10-26 us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 3.572100e+10
-us-gaap:OperatingIncomeLoss 2025-10-26             us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 2.546000e+09
-us-gaap:OperatingIncomeLoss 2025-10-26                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 3.826700e+10
-us-gaap:OperatingIncomeLoss 2026-10-25 us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 1.913670e+11
-us-gaap:OperatingIncomeLoss 2026-10-25             us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 1.217600e+10
-us-gaap:OperatingIncomeLoss 2026-10-25                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 2.035430e+11
-us-gaap:OperatingIncomeLoss 2025-10-26 us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 8.613900e+10
-us-gaap:OperatingIncomeLoss 2025-10-26             us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember; srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 6.428000e+09
-us-gaap:OperatingIncomeLoss 2025-10-26                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 9.256700e+10
-us-gaap:OperatingIncomeLoss 2026-10-25                                                                             srt:ConsolidationItemsAxis:us-gaap:CorporateNonSegmentMember 8.067200e+10
-us-gaap:OperatingIncomeLoss 2025-10-26                                                                             srt:ConsolidationItemsAxis:us-gaap:CorporateNonSegmentMember 3.826700e+10
-us-gaap:OperatingIncomeLoss 2026-10-25                                                                             srt:ConsolidationItemsAxis:us-gaap:CorporateNonSegmentMember 2.035430e+11
-us-gaap:OperatingIncomeLoss 2025-10-26                                                                             srt:ConsolidationItemsAxis:us-gaap:CorporateNonSegmentMember 9.256700e+10
-        us-gaap:GrossProfit 2026-10-25                                                                                                                                          8.667600e+10
-        us-gaap:GrossProfit 2025-10-26                                                                                                                                          4.184900e+10
-        us-gaap:GrossProfit 2026-10-25                                                                                                                                          2.199760e+11
-        us-gaap:GrossProfit 2025-10-26                                                                                                                                          1.023700e+11
+           us-gaap:Revenues 2026-07-26                                                                                                                                          9.622100e+10
+           us-gaap:Revenues 2025-07-27                                                                                                                                          4.674300e+10
+           us-gaap:Revenues 2026-07-26                                                                                                                                          1.778370e+11
+           us-gaap:Revenues 2025-07-27                                                                                                                                          9.080500e+10
+           us-gaap:Revenues 2026-07-26 srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember 8.829900e+10
+           us-gaap:Revenues 2026-07-26             srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember 7.922000e+09
+           us-gaap:Revenues 2026-07-26                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 9.622100e+10
+           us-gaap:Revenues 2025-07-27 srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember 4.133100e+10
+           us-gaap:Revenues 2025-07-27             srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember 5.412000e+09
+           us-gaap:Revenues 2025-07-27                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 4.674300e+10
+           us-gaap:Revenues 2026-07-26 srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember 1.628500e+11
+           us-gaap:Revenues 2026-07-26             srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember 1.498700e+10
+           us-gaap:Revenues 2026-07-26                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 1.778370e+11
+           us-gaap:Revenues 2025-07-27 srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember 8.092000e+10
+           us-gaap:Revenues 2025-07-27             srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember 9.885000e+09
+           us-gaap:Revenues 2025-07-27                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 9.080500e+10
+           us-gaap:Revenues 2026-07-26                                                                                                 srt:StatementGeographicalAxis:country:US 6.007400e+10
+           us-gaap:Revenues 2025-07-27                                                                                                 srt:StatementGeographicalAxis:country:US 3.289700e+10
+           us-gaap:Revenues 2026-07-26                                                                                                 srt:StatementGeographicalAxis:country:US 1.238430e+11
+           us-gaap:Revenues 2025-07-27                                                                                                 srt:StatementGeographicalAxis:country:US 5.858200e+10
+           us-gaap:Revenues 2026-07-26                                                                                                 srt:StatementGeographicalAxis:country:TW 2.698500e+10
+           us-gaap:Revenues 2025-07-27                                                                                                 srt:StatementGeographicalAxis:country:TW 8.902000e+09
+           us-gaap:Revenues 2026-07-26                                                                                                 srt:StatementGeographicalAxis:country:TW 3.899100e+10
+           us-gaap:Revenues 2025-07-27                                                                                                 srt:StatementGeographicalAxis:country:TW 1.655000e+10
+           us-gaap:Revenues 2026-07-26                                                                          srt:StatementGeographicalAxis:nvda:ChinaIncludingHongKongMember 7.880000e+09
+           us-gaap:Revenues 2025-07-27                                                                          srt:StatementGeographicalAxis:nvda:ChinaIncludingHongKongMember 3.985000e+09
+           us-gaap:Revenues 2026-07-26                                                                          srt:StatementGeographicalAxis:nvda:ChinaIncludingHongKongMember 1.243000e+10
+           us-gaap:Revenues 2025-07-27                                                                          srt:StatementGeographicalAxis:nvda:ChinaIncludingHongKongMember 1.364400e+10
+           us-gaap:Revenues 2026-07-26                                                                                  srt:StatementGeographicalAxis:nvda:OtherCountriesMember 1.282000e+09
+           us-gaap:Revenues 2025-07-27                                                                                  srt:StatementGeographicalAxis:nvda:OtherCountriesMember 9.590000e+08
+           us-gaap:Revenues 2026-07-26                                                                                  srt:StatementGeographicalAxis:nvda:OtherCountriesMember 2.573000e+09
+           us-gaap:Revenues 2025-07-27                                                                                  srt:StatementGeographicalAxis:nvda:OtherCountriesMember 2.029000e+09
+           us-gaap:Revenues 2026-07-26                                                                                                                                          9.622100e+10
+           us-gaap:Revenues 2025-07-27                                                                                                                                          4.674300e+10
+           us-gaap:Revenues 2026-07-26                                                                                                                                          1.778370e+11
+           us-gaap:Revenues 2025-07-27                                                                                                                                          9.080500e+10
+           us-gaap:Revenues 2026-07-26                                                                                           srt:ProductOrServiceAxis:nvda:DataCenterMember 8.902300e+10
+           us-gaap:Revenues 2025-07-27                                                                                           srt:ProductOrServiceAxis:nvda:DataCenterMember 4.109600e+10
+           us-gaap:Revenues 2026-07-26                                                                                           srt:ProductOrServiceAxis:nvda:DataCenterMember 1.642690e+11
+           us-gaap:Revenues 2025-07-27                                                                                           srt:ProductOrServiceAxis:nvda:DataCenterMember 8.020800e+10
+           us-gaap:Revenues 2026-07-26                                                                                           srt:ProductOrServiceAxis:nvda:HyperscaleMember 4.871000e+10
+           us-gaap:Revenues 2025-07-27                                                                                           srt:ProductOrServiceAxis:nvda:HyperscaleMember 2.416800e+10
+           us-gaap:Revenues 2026-07-26                                                                                           srt:ProductOrServiceAxis:nvda:HyperscaleMember 9.176100e+10
+           us-gaap:Revenues 2025-07-27                                                                                           srt:ProductOrServiceAxis:nvda:HyperscaleMember 4.642800e+10
+           us-gaap:Revenues 2026-07-26                                                                         srt:ProductOrServiceAxis:nvda:AICloudsIndustrialEnterpriseMember 4.031300e+10
+           us-gaap:Revenues 2025-07-27                                                                         srt:ProductOrServiceAxis:nvda:AICloudsIndustrialEnterpriseMember 1.692800e+10
+           us-gaap:Revenues 2026-07-26                                                                         srt:ProductOrServiceAxis:nvda:AICloudsIndustrialEnterpriseMember 7.250800e+10
+           us-gaap:Revenues 2025-07-27                                                                         srt:ProductOrServiceAxis:nvda:AICloudsIndustrialEnterpriseMember 3.378000e+10
+           us-gaap:Revenues 2026-07-26                                                                                        srt:ProductOrServiceAxis:nvda:EdgeComputingMember 7.198000e+09
+           us-gaap:Revenues 2025-07-27                                                                                        srt:ProductOrServiceAxis:nvda:EdgeComputingMember 5.647000e+09
+           us-gaap:Revenues 2026-07-26                                                                                        srt:ProductOrServiceAxis:nvda:EdgeComputingMember 1.356800e+10
+           us-gaap:Revenues 2025-07-27                                                                                        srt:ProductOrServiceAxis:nvda:EdgeComputingMember 1.059700e+10
+           us-gaap:Revenues 2026-07-26                                                                                                                                          9.622100e+10
+           us-gaap:Revenues 2025-07-27                                                                                                                                          4.674300e+10
+           us-gaap:Revenues 2026-07-26                                                                                                                                          1.778370e+11
+           us-gaap:Revenues 2025-07-27                                                                                                                                          9.080500e+10
+us-gaap:OperatingIncomeLoss 2026-07-26                                                                                                                                          6.373400e+10
+us-gaap:OperatingIncomeLoss 2025-07-27                                                                                                                                          2.844000e+10
+us-gaap:OperatingIncomeLoss 2026-07-26                                                                                                                                          1.172700e+11
+us-gaap:OperatingIncomeLoss 2025-07-27                                                                                                                                          5.007800e+10
+us-gaap:OperatingIncomeLoss 2026-07-26 srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember 6.269600e+10
+us-gaap:OperatingIncomeLoss 2026-07-26             srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember 3.899000e+09
+us-gaap:OperatingIncomeLoss 2026-07-26                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 6.659500e+10
+us-gaap:OperatingIncomeLoss 2025-07-27 srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember 2.836300e+10
+us-gaap:OperatingIncomeLoss 2025-07-27             srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember 2.242000e+09
+us-gaap:OperatingIncomeLoss 2025-07-27                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 3.060500e+10
+us-gaap:OperatingIncomeLoss 2026-07-26 srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember 1.160310e+11
+us-gaap:OperatingIncomeLoss 2026-07-26             srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember 6.840000e+09
+us-gaap:OperatingIncomeLoss 2026-07-26                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 1.228710e+11
+us-gaap:OperatingIncomeLoss 2025-07-27 srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:ComputeAndNetworkingSegmentMember 5.041700e+10
+us-gaap:OperatingIncomeLoss 2025-07-27             srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember; us-gaap:StatementBusinessSegmentsAxis:nvda:GraphicsSegmentMember 3.882000e+09
+us-gaap:OperatingIncomeLoss 2025-07-27                                                                               srt:ConsolidationItemsAxis:us-gaap:OperatingSegmentsMember 5.429900e+10
+us-gaap:OperatingIncomeLoss 2026-07-26                                                                             srt:ConsolidationItemsAxis:us-gaap:CorporateNonSegmentMember 6.659500e+10
+us-gaap:OperatingIncomeLoss 2025-07-27                                                                             srt:ConsolidationItemsAxis:us-gaap:CorporateNonSegmentMember 3.060500e+10
+us-gaap:OperatingIncomeLoss 2026-07-26                                                                             srt:ConsolidationItemsAxis:us-gaap:CorporateNonSegmentMember 1.228710e+11
+us-gaap:OperatingIncomeLoss 2025-07-27                                                                             srt:ConsolidationItemsAxis:us-gaap:CorporateNonSegmentMember 5.429900e+10
+        us-gaap:GrossProfit 2026-07-26                                                                                                                                          7.214200e+10
+        us-gaap:GrossProfit 2025-07-27                                                                                                                                          3.385300e+10
+        us-gaap:GrossProfit 2026-07-26                                                                                                                                          1.332990e+11
+        us-gaap:GrossProfit 2025-07-27                                                                                                                                          6.052100e+10
